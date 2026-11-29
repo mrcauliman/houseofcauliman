@@ -1189,7 +1189,7 @@ a{color:inherit;text-decoration:none}
 <script>
 const characters = [
   "The Builder","The Whale","The Degen","The Diamond Hand","The Paper Hand","The Maxi",
-  "The Lurker","The Influencer","The Bag Holder","The Early One","The Skeptic","The Founder",
+  "The Lurker","The Influencer","The Bag Holder","EARLY EYES","The Skeptic","The Founder",
   "The Chad","The Rug Survivor","The Chart Addict","The Ledger Nerd","The Night Shift","The Operator",
   "The Last Buyer","The Exit Liquidity","The Moon Boy","The Panic Seller","The Market Maker",
   "The Liquidity Hunter","The Airdrop Farmer","The Meme Lord","The Thread Guy","The Reply Guy",
@@ -1240,7 +1240,34 @@ function isVerifiedCard09Release(data, now = Date.now()){
     releasedAt >= card09ReleaseIdentity.notBefore && releasedAt <= now;
 }
 
+// The server release flag is authoritative. It is checked before any holder UI is enabled.
+const card10ReleaseIdentity = Object.freeze({
+  metadataUri:"ipfs://QmRWCG4rqhwZWtppFtARWtaxBoXM7gULeD3f6CJqHE7nAP",
+  imageUrl:"https://api.houseofcauliman.com/holder/the52/10/media",
+  imageSha256:"96cf9842d5425f18921937666c02dbee3838256749bbd0f04b7f6a4fb0e03bbb",
+  notBefore:Date.parse("2026-11-29T08:30:01.241Z")
+});
+const card10PlannedDayStart = Date.parse("2026-11-29T08:00:00Z"); // Sunday in Pacific time, not an activation time
+const card10PlannedDayEnd = Date.parse("2026-11-30T08:00:00Z");
+
+function isVerifiedCard10Release(data, expected, now = Date.now()){
+  if(!expected || !/^ipfs:\/\/[A-Za-z0-9]+$/.test(expected.metadataUri || "") ||
+     !/^https:\/\//.test(expected.imageUrl || "") ||
+     !/^[0-9a-f]{64}$/.test(expected.imageSha256 || "") ||
+     !Number.isSafeInteger(expected.notBefore) ||
+     expected.notBefore < card10PlannedDayStart || expected.notBefore >= card10PlannedDayEnd) return false;
+  const value = data?.releasedAt;
+  if(typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/.test(value)) return false;
+  const ms = Date.parse(value);
+  if(!Number.isFinite(ms) || new Date(ms).toISOString() !== (value.length === 20 ? value.slice(0,-1)+".000Z" : value)) return false;
+  return data.released === true &&
+    data.metadataUri === expected.metadataUri && data.imageUrl === expected.imageUrl &&
+    data.mintedSupply === 68 &&
+    ms >= expected.notBefore && ms < card10PlannedDayEnd && ms <= now;
+}
+
 const cards = {
+  "10": { name:"EARLY EYES", label:"10 EARLY EYES", releaseDate:"Sunday, November 29", ordinal:"tenth", unlockImage:`${API}/holder/the52/10/holder-media` },
   "09": { name:"The Bag Holder", label:"09 THE BAG HOLDER", releaseDate:"Sunday, November 22", ordinal:"ninth", unlockImage:`${API}/holder/the52/09/holder-media` },
   "08": { name:"The Influencer", label:"08 THE INFLUENCER", releaseDate:"Sunday, November 15", ordinal:"eighth", unlockImage:`${API}/holder/the52/08/holder-media` },
   "07": { name:"The Lurker", label:"07 THE LURKER", releaseDate:"Sunday, November 8", ordinal:"seventh", unlockImage:`${API}/holder/the52/07/holder-media` },
@@ -1789,6 +1816,11 @@ async function loadCardRelease(num){
     if(!response.ok) throw new Error(`Release lookup failed: ${response.status}`);
 
     const data = await response.json();
+
+    if(num === "10" && !isVerifiedCard10Release(data, card10ReleaseIdentity)){
+      collectionState.cards[num].releaseLoaded = data?.released === false;
+      return;
+    }
 
     if(num === "09" && !isVerifiedCard09Release(data)){
       // Don't consume images, supply or market/holder state from a missing,
