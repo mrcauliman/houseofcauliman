@@ -883,6 +883,31 @@ a{color:inherit;text-decoration:none}
 .nft-acceptance-guide a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}
 
 
+/* Compact subscriber claim help. */
+.claim-help{margin:16px 0 12px;text-align:center;}
+.claim-help-trigger,.claim-help summary{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:8px 18px;border:1px solid rgba(212,164,74,.65);border-radius:12px;
+  background:rgba(212,164,74,.11);color:var(--text);font:inherit;font-weight:700;cursor:pointer;
+}
+.claim-help summary::-webkit-details-marker{display:none;}
+.claim-help-trigger:hover,.claim-help summary:hover{border-color:var(--accent);}
+.claim-help [hidden]{display:none!important;}
+.claim-help-hint{margin:6px 0 0;color:var(--muted);font-size:.85rem;}
+#claimGuideDialog{
+  box-sizing:border-box;width:min(560px,calc(100% - 32px));max-height:calc(100vh - 32px);
+  max-height:calc(100dvh - 32px);overflow:auto;overscroll-behavior:contain;padding:12px 16px 16px;
+  border:1px solid rgba(212,164,74,.55);border-radius:16px;background:#081423;color:var(--text);
+}
+#claimGuideDialog:not([open]){display:none;}
+#claimGuideDialog::backdrop{background:rgba(0,0,0,.72);}
+#claimGuideDialog .nft-acceptance-guide{margin:0;padding:0;border:0;background:none;}
+.claim-help-close{display:flex;justify-content:flex-end;margin:0 0 4px;}
+.claim-help-close button{min-height:44px;padding:0 12px;border:1px solid rgba(212,164,74,.55);border-radius:8px;background:transparent;color:var(--text);font:inherit;cursor:pointer;}
+.claim-help-trigger:focus-visible,.claim-help summary:focus-visible,.claim-help-close button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+@media(max-width:600px){
+  #claimGuideDialog{position:fixed;inset:auto 0 0;width:100%;max-width:none;max-height:86vh;max-height:86dvh;margin:0;padding-bottom:calc(16px + env(safe-area-inset-bottom));border-radius:16px 16px 0 0;}
+}
 /* Collector controls are scoped to the existing holder popup. */
 .collector-pack { margin-top:8px; }
 .collector-file { display:flex; align-items:center; justify-content:space-between; gap:8px; padding-top:8px; }
@@ -974,7 +999,10 @@ a{color:inherit;text-decoration:none}
     </div>
   </div>
 
-  <aside class="nft-acceptance-guide" id="accept-your-nfts" aria-labelledby="nftAcceptanceTitle">
+  <div class="claim-help" id="accept-your-nfts">
+    <details id="claimGuideFallback">
+      <summary id="claimGuideTrigger">How to claim your NFT</summary>
+      <div class="nft-acceptance-guide" id="claimGuideContent">
     <h3 id="nftAcceptanceTitle">How to claim your subscriber NFT</h3>
     <ol>
       <li>Under <a href="#walletBar"><strong>Wallet</strong></a>, connect Xaman with the wallet you registered for THE 52. If it’s already connected, check that it’s the right wallet.</li>
@@ -984,7 +1012,63 @@ a{color:inherit;text-decoration:none}
     </ol>
     <p><strong>Requests is empty?</strong> That’s normal for a claim opened by link or QR code. Start on this page instead of waiting for a notification. An offer shown under <strong>Events → All</strong> may be the offer being created, not proof you accepted it.</p>
     <p><strong>Can’t start the claim?</strong> Check that you connected the registered wallet. If you still can’t claim, use <a href="#issueReport">Subscriber Delivery Help</a>. Don’t register again or sign an unfamiliar request.</p>
-  </aside>
+  </div>
+    </details>
+    <p class="claim-help-hint">Open your card and tap <strong>Accept in Xaman</strong>.</p>
+  </div>
+  <dialog id="claimGuideDialog" aria-labelledby="nftAcceptanceTitle">
+    <form method="dialog" class="claim-help-close"><button type="submit" autofocus>Close</button></form>
+  </dialog>
+  <script>
+  (() => {
+    const fallback = document.getElementById("claimGuideFallback");
+    const trigger = document.getElementById("claimGuideTrigger");
+    const dialog = document.getElementById("claimGuideDialog");
+    const content = document.getElementById("claimGuideContent");
+    let button = null;
+    const openFromLink = () => {
+      if (location.hash !== "#accept-your-nfts") return;
+      if (!button) {
+        fallback.open = true;
+        return;
+      }
+      openGuide();
+    };
+    const openGuide = () => {
+      if (dialog.open) return;
+      try {
+        dialog.showModal();
+      } catch {
+        fallback.append(content);
+        fallback.hidden = false;
+        fallback.open = true;
+        button.remove();
+        button = null;
+        trigger.focus({preventScroll:true});
+      }
+    };
+    if (typeof dialog.showModal === "function") {
+      button = document.createElement("button");
+      button.type = "button";
+      button.className = "claim-help-trigger";
+      button.textContent = trigger.textContent;
+      button.setAttribute("aria-haspopup", "dialog");
+      button.setAttribute("aria-controls", dialog.id);
+      fallback.before(button);
+      fallback.hidden = true;
+      dialog.append(content);
+      button.addEventListener("click", openGuide);
+      dialog.addEventListener("close", () => {
+        if (button && !dialog.open && document.activeElement === document.body) button.focus({preventScroll:true});
+      });
+      for (const link of content.querySelectorAll('a[href^="#"]')) {
+        link.addEventListener("click", () => dialog.close());
+      }
+    }
+    addEventListener("hashchange", openFromLink);
+    openFromLink();
+  })();
+  </script>
 
   <div class="holder-access-layout">
   <div class="wallet-actions" id="walletBar">
