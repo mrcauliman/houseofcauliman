@@ -810,7 +810,14 @@
         <p class="lead">Explore the platforms, brands, tools, collections, and media built inside the House.</p>
         <div class="grid">
 
-
+          <article class="card house-services-card" id="house-security-card" style="border-color:rgba(85,170,255,.55);background:linear-gradient(145deg,#0b223c,#07101e 65%,#070b12);">
+            <div class="topline"><span class="role">House Professional Services</span><span class="badge utility-live">NOW ACCEPTING INQUIRIES</span></div>
+            <img class="card-logo" src="/assets/house-security-shield.webp" alt="House Security &amp; Engineering shield" width="128" height="128" loading="lazy">
+            <h3>SECURITY &amp; ENGINEERING</h3>
+            <div class="verb">Review. Strengthen. Launch.</div>
+            <p class="copy">Professional XRPL security code reviews, architecture assessment, Mainnet-readiness analysis, and remediation guidance, delivered through a defined engagement.</p>
+            <div class="card-actions"><button type="button" class="btn" id="hoc-service-details" aria-haspopup="dialog" style="cursor:pointer;color:inherit">View Service Details</button><a class="btn" href="/services/">Enter Service Hub</a></div>
+          </article>
           <article class="card wide-card" id="monolith-card">
             <div class="wide-card-copy">
               <div class="topline"><span class="role">Platform</span><span class="badge utility-live">UTILITY LIVE</span></div>
@@ -1196,5 +1203,35 @@
 
 
   <script>(function(){var el=document.getElementById('press-scroll'),h=document.getElementById('press-hint');if(!el)return;function u(){var end=el.scrollTop+el.clientHeight>=el.scrollHeight-4;el.classList.toggle('at-end',end);if(h)h.classList.toggle('hidden',end||el.scrollHeight<=el.clientHeight+4);}el.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u();})();</script>
-</body>
+
+<style>
+#hoc-services-dialog{border:1px solid rgba(88,169,255,.65);border-radius:24px;color:#eef5ff;background:linear-gradient(145deg,#10253c,#050913);box-shadow:0 30px 100px #000;padding:0;max-width:590px;width:calc(100% - 30px)}
+#hoc-services-dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(9px)}
+#hoc-services-dialog .service-pop-body{padding:28px}#hoc-services-dialog h2{color:#e7f2ff;letter-spacing:.03em;margin:0 0 13px}
+#hoc-services-dialog p,#hoc-services-dialog li{line-height:1.65;color:#bacbe0}#hoc-services-dialog li{margin:5px 0}
+#hoc-services-dialog .service-pop-close{float:right;cursor:pointer;background:transparent;color:#fff;border:1px solid #47678b;border-radius:10px;padding:5px 11px;font-size:1.2rem}
+#hoc-services-dialog .service-pop-identity{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+#hoc-services-dialog .service-pop-identity img{width:72px;height:72px;object-fit:contain}
+</style>
+<dialog id="hoc-services-dialog" aria-labelledby="hoc-services-dialog-title">
+ <div class="service-pop-body">
+ <button type="button" class="service-pop-close" aria-label="Close service details">×</button>
+ <div class="service-pop-identity"><img src="/assets/house-security-shield.webp" alt=""><span class="role">HOUSE PROFESSIONAL SERVICES</span></div>
+ <h2 id="hoc-services-dialog-title">Security &amp; Engineering</h2>
+ <p>Technical code and architecture reviews built around XRPL projects, payment flows, authorization controls, and launch-readiness concerns.</p>
+ <p><strong>XRPL Security Review · $2,500 starting fixed scope</strong></p>
+ <ul><li>Agreed source-code snapshot and critical-path review</li><li>Findings with evidence, severity, and remediation recommendations</li><li>One scoped fix verification pass</li></ul>
+ <p>This is not an independent certification or external penetration test. Review and payment terms are agreed before work starts.</p>
+ <a class="btn" href="/services/">Open Professional Service Hub</a>
+ </div>
+</dialog>
+<script>
+(function(){
+ const d=document.getElementById('hoc-services-dialog'),b=document.getElementById('hoc-service-details');
+ if(!d||!b)return;
+ b.addEventListener('click',()=>d.showModal());
+ d.querySelector('.service-pop-close').addEventListener('click',()=>d.close());
+ d.addEventListener('click',e=>{if(e.target===d)d.close()});
+})();
+</script></body>
 </html>
