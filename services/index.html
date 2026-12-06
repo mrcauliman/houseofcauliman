@@ -32,11 +32,45 @@ textarea{min-height:130px;resize:vertical}.terms{grid-column:1/-1;font-size:.84r
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.84rem}
 @media(max-width:800px){.hero,.grid.two{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.hero-brand{min-height:190px}.hero-brand img{max-width:180px}.hero{gap:20px;padding-top:45px}}
 @media(max-width:560px){.grid,.steps,form{grid-template-columns:1fr}.field,.field.full{grid-column:1/-1}.navlinks{gap:12px}.wrap{padding:0 17px 54px}.panel{padding:20px}.hero{padding-top:35px}h1{font-size:2.8rem}}
+</style><style id="house-security-identity-theme">
+:root{--bg:#02070e;--panel:#090f18;--panel2:#141c27;--line:#314152;--text:#f3f4f7;--muted:#b8c2d0;--blue:#1999f5;--cyan:#73caff;--gold:#c4cbd6}
+body{background:radial-gradient(ellipse at 50% -8%,rgba(16,80,137,.45),transparent 35%),radial-gradient(ellipse at 5% 24%,rgba(7,45,74,.32),transparent 38%),#02060b}
+nav{background:rgba(2,7,13,.96);border-bottom-color:rgba(140,176,205,.22)}
+.identity-banner{position:relative;margin:25px auto 0;overflow:hidden;border:1px solid rgba(121,155,187,.45);border-radius:26px;min-height:545px;background:radial-gradient(circle at 50% 23%,rgba(29,121,210,.22),transparent 36%),linear-gradient(147deg,#101a26,#05090e 44%,#0b1622 85%,#05080e);box-shadow:inset 0 0 0 1px rgba(255,255,255,.035),0 35px 80px rgba(0,0,0,.4)}
+.identity-banner:before{content:"";position:absolute;inset:-22% -12% auto;transform:rotate(-12deg);height:190px;border-bottom:1px solid rgba(68,163,250,.55);box-shadow:0 10px 65px rgba(20,124,228,.13);background:linear-gradient(160deg,rgba(74,132,183,.11),transparent)}
+.identity-banner:after{content:"";position:absolute;inset:auto -10% -12%;height:190px;transform:rotate(-8deg);border-top:1px solid rgba(68,163,250,.45);background:radial-gradient(ellipse at center,rgba(21,99,159,.12),transparent 80%);pointer-events:none}
+.identity-inner{position:relative;z-index:1;text-align:center;padding:38px 25px 44px}
+.identity-emblem img{display:block;object-fit:contain;width:200px;height:200px;margin:0 auto;filter:drop-shadow(0 0 18px rgba(36,150,255,.32))}
+.identity-house{font:500 clamp(1.5rem,3.7vw,2.9rem)/1.1 Georgia,"Times New Roman",serif;letter-spacing:.13em;color:#eef2f7;text-shadow:0 2px 1px #0b1119,0 0 24px rgba(255,255,255,.14)}
+.identity-main{font-size:clamp(1.6rem,4.25vw,3.65rem);font-weight:950;line-height:1.08;letter-spacing:.04em;color:#eff3f9;text-shadow:0 2px 1px #516070,0 4px 4px #000}
+.identity-rule{height:2px;margin:18px auto;max-width:530px;background:linear-gradient(90deg,transparent,#a4b9c8 28%,#219ef3 50%,#a4b9c8 72%,transparent);box-shadow:0 0 16px #1599f0}
+.identity-rule.thin{height:1px;margin:14px auto 18px}
+.identity-services{font-size:clamp(1rem,2.2vw,1.7rem);font-weight:500;letter-spacing:.4em;color:#dde4ed}
+.identity-disciplines{font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;color:#b8c9dc;line-height:2}
+.identity-disciplines span{color:#20a9ff;padding:0 10px}
+.hero{padding-top:45px}.hero-brand{min-height:290px;border-color:#3b536c;background:linear-gradient(160deg,rgba(30,47,66,.6),rgba(5,12,21,.85))}
+.hero-verification{width:100%}.hero-verification h2{font-size:1.65rem}.hero-verify-mark{font-size:.78rem;letter-spacing:.26em;color:#82cafa;margin-bottom:20px}
+.hero-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:25px;padding-top:17px;border-top:1px solid rgba(160,189,210,.18)}.hero-metrics strong{display:block;font-size:1.2rem;color:#eef3fb}.hero-metrics small{display:block;font-size:.7rem;color:#aabacb}
+.panel{border-color:rgba(117,153,185,.35);background:linear-gradient(145deg,rgba(25,35,49,.92),rgba(5,11,18,.98));box-shadow:0 15px 40px rgba(0,0,0,.28)}
+.btn{background:linear-gradient(135deg,#1e77bb,#10426e);border-color:#5aaddf}.btn.secondary{background:rgba(10,23,39,.45);border-color:#516b82}
+.payment{background:linear-gradient(140deg,#172739,#070f1b);border-color:#536c84}
+@media(max-width:750px){.identity-banner{min-height:0}.identity-emblem img{width:145px;height:145px}.identity-inner{padding:25px 13px 30px}.identity-services{letter-spacing:.22em}.identity-disciplines span{padding:0 3px}.hero{padding-top:30px}}
 </style></head>
 <body>
 <nav><div class="navin"><a href="/" class="wordmark">HOUSE OF CAULIMAN</a><div class="navlinks"><a href="#services">Services</a><a href="#process">Process</a><a href="#intake">Request Review</a></div></div></nav>
 <main class="wrap">
-<section class="hero"><div><p class="eyebrow">House professional services / security &amp; engineering</p><h1>Technical confidence starts with evidence.</h1><p class="lead">Focused security code reviews and architecture assessments for teams building on XRPL. We examine sensitive transaction paths, validate claims against code, and deliver actionable findings before real funds are at risk.</p><div class="actions"><a href="#intake" class="btn">Request a Technical Review</a><a href="#services" class="btn secondary">Explore Services</a></div><p class="muted small">Clear scope. Documented findings. No claims of guaranteed security or certification.</p></div><div class="hero-brand"><img src="/assets/house-security-shield.webp" width="128" height="128" alt="House of Cauliman Security and Engineering approved shield emblem"></div></section>
+<section class="identity-banner" aria-label="House of Cauliman Security and Engineering Services brand">
+<div class="identity-inner">
+<div class="identity-emblem"><img src="/assets/house-security-shield.webp" alt="Metallic XRPL shield with laurel wreath" width="230" height="230"></div>
+<div class="identity-house">HOUSE OF CAULIMAN</div>
+<div class="identity-rule"></div>
+<div class="identity-main">SECURITY &amp; ENGINEERING</div>
+<div class="identity-services">S E R V I C E S</div>
+<div class="identity-rule thin"></div>
+<div class="identity-disciplines">CODE REVIEW <span>•</span> SECURITY ASSESSMENT <span>•</span> XRPL ARCHITECTURE <span>•</span> MAINNET READINESS</div>
+</div>
+</section>
+<section class="hero"><div><p class="eyebrow">House professional services / security &amp; engineering</p><h1>Technical confidence starts with evidence.</h1><p class="lead">Focused security code reviews and architecture assessments for teams building on XRPL. We examine sensitive transaction paths, validate claims against code, and deliver actionable findings before real funds are at risk.</p><div class="actions"><a href="#intake" class="btn">Request a Technical Review</a><a href="#services" class="btn secondary">Explore Services</a></div><p class="muted small">Clear scope. Documented findings. No claims of guaranteed security or certification.</p></div><div class="hero-brand"><div class="hero-verification"><div class="hero-verify-mark">HOC / SE</div><p class="eyebrow">Security assessment</p><h2>Security work you can verify.</h2><p class="muted">A clear technical scope, documented findings, and remediation review, with authorization and accountability at every stage.</p><div class="hero-metrics"><div><strong>XRPL</strong><small>Network focus</small></div><div><strong>100%</strong><small>Scoped reviews</small></div><div><strong>$XRP</strong><small>Payments</small></div></div></div></div></section>
 <section class="section" id="services"><div class="section-head"><p class="eyebrow">Services</p><h2>Security reviews for the systems you actually operate.</h2><p class="muted">Each engagement begins with an agreed source snapshot and written boundaries. Our review focuses on high-impact risk and practical remediation.</p></div>
 <div class="grid">
 <article class="panel"><p class="eyebrow">Flagship offering</p><h3>XRPL Security Code Review</h3><div class="price">$2,500</div><p class="muted small">USD-denominated service fee, payable exclusively in $XRP at an agreed, documented conversion rate.</p><ul><li>XRPL transaction and wallet integration logic</li><li>Escrow, multisig and credential flows as applicable</li><li>Authentication and backend authorization</li><li>Severity-ranked written findings</li><li>One agreed remediation verification pass</li></ul><a class="btn" href="#intake">Request Scope</a></article>
