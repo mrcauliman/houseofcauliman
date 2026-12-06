@@ -909,6 +909,10 @@ app.use(
 app.use("/admin", adminAuth.router);
 app.use("/admin", adminAuth.gate);
 
+const professionalServices = require("./professional-services").createProfessionalServices({ pool });
+app.use("/professional-services", professionalServices.publicRouter);
+app.use("/admin/professional-services", professionalServices.adminRouter);
+
 app.use("/admin", createAdminRouter({ pool, sendConfirmationEmail }));
 
 app.get("/admin/admin-client.js", (req, res) => {
