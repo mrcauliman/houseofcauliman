@@ -462,14 +462,6 @@
       margin-top:18px;
     }.hero-card .btnrow + p{
       margin:9px 0 0 !important;
-    }.hero-card .btnrow .btn:nth-child(2){
-      border-color:rgba(212,164,74,.55);
-      color:#f5d894;
-      background:linear-gradient(
-        135deg,
-        rgba(212,164,74,.16),
-        rgba(212,164,74,.05)
-      );
     }.section > h2,
     .panel > h2{
       text-shadow:0 0 18px rgba(212,164,74,.14);
@@ -798,7 +790,7 @@ html,body{
   border-color:rgba(212,164,74,.43);
 }
 #house .hero-card .logo{width:var(--house-mark);height:auto;max-width:100%;aspect-ratio:1;display:block;object-fit:contain;background:#08090d;border-color:rgba(212,164,74,.40);box-shadow:0 18px 42px #0009,0 0 28px rgba(56,144,255,.19)}
-#house .hero-card .btn:not(:nth-child(2)),.card a.btn{
+#house .hero-card .btn,.card a.btn{
   border-color:rgba(113,183,255,.51);
   background:linear-gradient(135deg,rgba(30,98,183,.36),rgba(13,39,77,.40));
 }
@@ -850,6 +842,19 @@ html,body{
   #projects>.lead{font-size:.82rem}
 }
 </style>
+<style id="house-enrollment-accent">
+#members a.enrollment-cta{
+  color:#1b1205;
+  background:linear-gradient(135deg,#ffe3a1,#e5ad48);
+  border-color:#ffd98a;
+  box-shadow:0 6px 20px rgba(234,171,69,.20);
+}
+#members a.enrollment-cta:hover,#members a.enrollment-cta:focus-visible{
+  background:#ffe8b6;
+  color:#1b1205;
+}
+#members a.enrollment-cta:focus-visible{outline:2px solid #9dcaff;outline-offset:3px}
+</style>
 </head>
 <body>
   <div class="house-top">
@@ -876,7 +881,6 @@ html,body{
         <p class="mission">One House. Multiple products. Shared direction. Platforms, education, brands, intellectual property, media, and interactive entertainment built to reinforce the ecosystem.</p>
         <div class="btnrow">
           <a class="btn" href="#projects">Explore the House</a>
-          <a class="btn" href="https://x.com/i/chat/group_join/g2047849753178968188/l2OyD5KTmb" target="_blank" rel="noopener">Join The House 𝕏Chat</a>
           <a class="btn" href="#members">Members</a>
         </div>
       </div>
@@ -1157,7 +1161,7 @@ html,body{
         </div>
 
         <div class="btnrow">
-          <a class="btn" href="/nft-enrollment/">Subscriber NFT Enrollment</a>
+          <a class="btn enrollment-cta" href="/nft-enrollment/">Subscriber NFT Enrollment</a>
         </div>
       </section>
 
