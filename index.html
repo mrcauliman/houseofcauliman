@@ -819,6 +819,37 @@ html,body{
   #house .hero-card .logo{margin:0 auto 17px;border-radius:clamp(24px,7vw,36px)}
 }
 </style>
+<style id="house-compact-intro">
+#house.hero{padding:18px 14px 6px}
+#house .hero-card{--house-mark:164px;column-gap:24px;padding:18px 23px;}
+#house .hero-card h1{font-size:clamp(2rem,4vw,3.52rem);line-height:1.02}
+#house .hero-card .kicker{margin-top:8px;font-size:clamp(.9rem,1.5vw,1.15rem);line-height:1.36}
+#house .hero-card .mission{margin-top:8px;font-size:.87rem;line-height:1.42}
+#house .hero-card .btnrow{margin-top:12px;gap:7px}
+#house .hero-card .btnrow .btn{padding:8px 11px}
+#house+.wrap{padding-top:11px}
+#projects.section{margin-top:0}
+#projects>.lead{margin:5px 0 9px;line-height:1.38}
+@media(max-width:760px){
+  #house.hero{padding:10px 11px 5px}
+  #house .hero-card{
+    --house-mark:clamp(77px,24vw,108px);
+    display:grid;grid-template-columns:var(--house-mark) minmax(0,1fr);
+    gap:7px 11px;padding:12px;text-align:left;
+    background:radial-gradient(ellipse 48% 112px at 15% 55px,#08090d 35%,rgba(8,9,13,.92) 62%,transparent 100%),
+               radial-gradient(ellipse at 97% 0,rgba(51,132,242,.34),transparent 60%),
+               linear-gradient(160deg,#0a1424,#050910 57%,#030509);
+  }
+  #house .hero-card .logo{grid-row:1;grid-column:1;margin:0;border-radius:17px}
+  #house .hero-card h1{grid-row:1;grid-column:2;font-size:clamp(1.33rem,6.25vw,2.35rem);letter-spacing:.085em}
+  #house .hero-card .kicker,#house .hero-card .mission,#house .hero-card .btnrow{grid-column:1/-1;margin:0}
+  #house .hero-card .kicker{font-size:.9rem}
+  #house .hero-card .mission{font-size:.8rem}
+  #house .hero-card .btnrow{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:5px}
+  #house .hero-card .btnrow .btn{width:auto;padding:7px 8px;font-size:.63rem;letter-spacing:.06em;min-height:34px;text-align:center}
+  #projects>.lead{font-size:.82rem}
+}
+</style>
 </head>
 <body>
   <div class="house-top">
@@ -853,15 +884,6 @@ html,body{
 
     <div class="wrap">
 
-      <article class="card house-services-card" id="house-security-card" aria-labelledby="house-service-title">
-        <div class="wide-card-copy">
-          <div class="topline"><span class="role">House Professional Services</span><span class="badge utility-live">NOW ACCEPTING INQUIRIES</span></div>
-          <h3 id="house-service-title">SECURITY &amp; ENGINEERING</h3>
-          <p class="copy">XRPL code reviews, architecture assessments, Mainnet readiness, and remediation guidance.</p>
-          <div class="card-actions"><a class="btn" href="/services/">Enter Service Hub</a></div>
-        </div>
-        <img class="service-full-art" src="/assets/house-security-engineering-banner.webp" alt="House of Cauliman Security &amp; Engineering Services" width="1536" height="864" loading="lazy">
-      </article>
 
       <section id="projects" class="section">
         <h2>Apps &amp; Utilities</h2>
@@ -881,6 +903,16 @@ html,body{
             </div>
             <img class="wide-card-media" src="/assets/banners/monolith-scene.webp" width="1774" height="887" alt="Massive MONOLITH wall of digital real estate tiles" />
           </article>
+
+          <article class="card house-services-card" id="house-security-card" aria-labelledby="house-service-title">
+        <div class="wide-card-copy">
+          <div class="topline"><span class="role">House Professional Services</span><span class="badge utility-live">NOW ACCEPTING INQUIRIES</span></div>
+          <h3 id="house-service-title">SECURITY &amp; ENGINEERING</h3>
+          <p class="copy">XRPL code reviews, architecture assessments, Mainnet readiness, and remediation guidance.</p>
+          <div class="card-actions"><a class="btn" href="/services/">Enter Service Hub</a></div>
+        </div>
+        <img class="service-full-art" src="/assets/house-security-engineering-banner.webp" alt="House of Cauliman Security &amp; Engineering Services" width="1536" height="864" loading="lazy">
+      </article>
 
           <article class="card wide-card" id="blackbook-card">
             <div class="wide-card-copy">
