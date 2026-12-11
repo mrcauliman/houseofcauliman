@@ -779,7 +779,41 @@
 #house-security-card .service-full-art{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;object-position:center;padding:0}
 #house-security-card .card-actions{margin-top:2px}
 @media(max-width:840px){#house-security-card{grid-template-columns:minmax(0,1fr)}#house-security-card .service-full-art{order:-1}#house-security-card .wide-card-copy{padding:12px 14px 15px}}
-</style></head>
+</style>
+<style id="house-ledger-blue-refresh">
+/* The House: near-black surfaces, ledger-blue light, original gold details. */
+html,body{
+  background:radial-gradient(ellipse at 50% 0,rgba(28,104,201,.27),transparent 37rem),
+             radial-gradient(ellipse at 95% 32%,rgba(18,73,157,.09),transparent 35rem),
+             #03050a;
+}
+.house-top{background:rgba(3,7,14,.96);border-bottom-color:rgba(91,168,255,.25)}
+.house-nav{background:rgba(7,18,34,.77);box-shadow:none}
+#house .hero-card{
+  --house-mark:246px;
+  grid-template-columns:var(--house-mark) minmax(0,1fr);
+  background:radial-gradient(ellipse at 73% 0,rgba(53,136,241,.29),transparent 63%),
+             radial-gradient(ellipse at 0% 56%,rgba(18,71,154,.19),transparent 49%),
+             linear-gradient(145deg,#0b1c34 0%,#050a12 63%,#030509 100%);
+  border-color:rgba(212,164,74,.43);
+}
+#house .hero-card .logo{width:var(--house-mark);height:auto;max-width:100%;aspect-ratio:1;display:block;object-fit:contain}
+#house .hero-card .btn:not(:nth-child(2)),.card a.btn{
+  border-color:rgba(113,183,255,.51);
+  background:linear-gradient(135deg,rgba(30,98,183,.36),rgba(13,39,77,.40));
+}
+.panel:not(.battlefield-feature),#members{
+  background:radial-gradient(ellipse at 18% 0,rgba(42,119,221,.16),transparent 60%),linear-gradient(155deg,#0b1729,#050912 65%,#03060b);
+}
+.grid>.card{
+  background:radial-gradient(ellipse at 16% 0,rgba(42,119,221,.19),transparent 58%),linear-gradient(145deg,#0b1729,#060a13 54%,#04070d);
+}
+@media(max-width:760px){
+  #house .hero-card{--house-mark:clamp(172px,56vw,238px);grid-template-columns:none;}
+  #house .hero-card .logo{margin:0 auto 17px;border-radius:clamp(24px,7vw,36px)}
+}
+</style>
+</head>
 <body>
   <div class="house-top">
   <nav class="house-nav" aria-label="House sections">
