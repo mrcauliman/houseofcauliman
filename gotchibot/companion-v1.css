@@ -1,0 +1,19 @@
+.companion{margin:0 auto clamp(36px,7vw,100px);scroll-margin-top:18px;--gb-light:#b3e1ff;--gb-soft:#bdd0e4;--gb-line:#3b5674;--gb-paper:#d4ecff}
+.companion-mast{position:relative;isolation:isolate;overflow:hidden;padding:clamp(25px,6vw,77px);background:#10366d;border-block:1px solid #467dbc}
+.companion-mast::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(108deg,#102a4e 4%,#153b71 60%,transparent 92%),repeating-linear-gradient(132deg,#305c91 0 2px,#153870 2px 30px)}
+.companion-mast::after{content:"";position:absolute;top:0;bottom:0;right:7%;width:6px;transform:skew(-18deg);background:#7dbfff80;box-shadow:18px 0 0 #7dbfff55,36px 0 0 #7dbfff30;z-index:-1}
+.companion-tag,.companion-no{font:750 .75rem/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.085em;color:var(--gb-paper)}
+.companion-tag span{display:inline-block;margin-inline:.38em;color:#83c8ff}
+.companion h2{font-size:clamp(2.25rem,7vw,6.5rem);line-height:.91;letter-spacing:-.065em;color:#f5faff;margin:.28em 0 .25em;font-weight:900}
+.companion-intro{font-size:clamp(1.03rem,1.9vw,1.3rem);font-weight:580;max-width:44ch;line-height:1.45;color:#e0effe}
+.companion-roles{margin:0;padding:0;list-style:none;border-top:0}
+.companion-roles li{display:grid;grid-template-columns:2.4rem minmax(140px,.8fr) minmax(0,1.35fr);align-items:baseline;gap:clamp(10px,2.3vw,31px);padding:clamp(17px,3.2vw,36px) clamp(12px,4.5vw,57px);border-bottom:1px solid var(--gb-line);background:linear-gradient(90deg,#0d1b2f,#091321 76%)}
+.companion-roles h3{font-size:clamp(1.23rem,2.7vw,2rem);letter-spacing:-.035em;line-height:1.03;margin:0;color:#f0f7ff;font-weight:840}
+.companion-no{color:var(--gb-light)}
+.companion-roles p,.companion-note{color:var(--gb-soft)}
+.companion-roles p{max-width:52ch}
+.companion-roles .companion-example{color:#e9f5ff;font-size:1.04em;font-weight:730;margin-bottom:4px}
+.companion-note{padding:15px clamp(12px,4.5vw,57px) 0;font-size:.88rem}
+.companion-note strong{color:#c7e8ff}
+@media(max-width:650px){.companion-mast::after{right:1%;opacity:.55}.companion-roles li{grid-template-columns:1.6rem minmax(0,1fr);gap:7px 9px}.companion-roles li>div{grid-column:2}.companion-note{padding-bottom:107px}}
+@media print{.gb-space,.gb-pause,.skip{display:none!important}.companion-mast,.companion-roles li{background:#fff!important}.companion-mast::before,.companion-mast::after{display:none}.companion *{color:#16263a!important}.companion-roles li{break-inside:avoid}.companion-note{padding-bottom:0}}
