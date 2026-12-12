@@ -768,6 +768,16 @@
  #augur-battlefield .battlefield-art{grid-row:1}
  #augur-battlefield .wide-card-copy{padding:21px 16px 24px}
 }
+
+/* LEDGER RUN artwork keeps the original square framing, including both wordmarks. */
+#ledger-run{grid-template-columns:minmax(0,61fr) minmax(0,39fr);height:auto;min-height:0;background:radial-gradient(ellipse at 19% 22%,#172d4b 0%,#0b1628 52%,#071020 100%)}
+#ledger-run .wide-card-copy{padding:clamp(18px,4vw,44px);gap:12px}
+#ledger-run .ledger-run-art{margin:0;display:grid;place-items:center;min-width:0;background:#071325}
+#ledger-run .ledger-run-art img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:760px){#ledger-run{grid-template-columns:minmax(0,1fr)}
+ #ledger-run .ledger-run-art{grid-row:1}
+ #ledger-run .wide-card-copy{grid-row:2;padding:21px 16px 24px}
+}
 </style>
   <link rel="icon" href="/assets/favicons/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png" />
@@ -1152,7 +1162,9 @@ html,body{
               <p class="copy">COM-RAD takes the lead in LEDGER RUN, the live mobile-first 3D endless runner from RAD GARLINGTON. $RAD is the project’s live memecoin on XRPL and its intended in-game token. LEDGER RUN is live with free play; free plays are trial runs and do not trigger token burns, and there are no prizes or token payouts.</p>
               <a class="btn" href="https://radxrp.com/#ledger-run" target="_blank" rel="noopener">Explore LEDGER RUN</a>
             </div>
-            <img class="wide-card-media is-mark" src="/assets/COM-RAD-front.png" width="1254" height="1254" alt="COM-RAD, the character starring in LEDGER RUN" />
+            <figure class="ledger-run-art">
+              <img src="/assets/banners/ledger-run-card-v1.webp" width="1024" height="1024" alt="LEDGER RUN artwork showing COM-RAD sprinting toward the viewer on a blue track through the mountains" loading="lazy" decoding="async">
+            </figure>
           </article>
         </div>
       </section>
