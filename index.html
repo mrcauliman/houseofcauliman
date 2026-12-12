@@ -784,7 +784,7 @@
 .house-feature-pair :is(#augur-battlefield,#ledger-run) .wide-card-copy{min-width:0;height:auto;padding:clamp(14px,2.6vw,28px);gap:8px}
 .house-feature-pair :is(#augur-battlefield,#ledger-run) :is(.battlefield-art,.ledger-run-art){position:relative;isolation:isolate;width:100%;aspect-ratio:16/9;align-self:center;height:auto;overflow:hidden}
 .house-feature-pair :is(#augur-battlefield,#ledger-run) :is(.battlefield-art,.ledger-run-art) img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:contain}
-.house-feature-pair .ledger-run-art::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,18,35,.65),rgba(5,18,35,.25),rgba(5,18,35,.65)),url('/assets/banners/ledger-run-card-v1.webp') center 57%/cover;filter:blur(19px);transform:scale(1.14);z-index:-1}
+.house-feature-pair #ledger-run .ledger-run-art img{object-fit:cover;object-position:center}
 @media(max-width:760px){
  .house-feature-pair :is(#augur-battlefield,#ledger-run){grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
  .house-feature-pair :is(#augur-battlefield,#ledger-run) :is(.battlefield-art,.ledger-run-art){grid-row:1}
@@ -1187,7 +1187,7 @@ html,body{
               <a class="btn" href="https://radxrp.com/#ledger-run" target="_blank" rel="noopener">Explore LEDGER RUN</a>
             </div>
             <figure class="ledger-run-art">
-              <img src="/assets/banners/ledger-run-card-v1.webp" width="1024" height="1024" alt="LEDGER RUN artwork showing COM-RAD sprinting toward the viewer on a blue track through the mountains" loading="lazy" decoding="async">
+              <img src="/assets/banners/ledger-run-card-v2.webp" width="1440" height="810" alt="COM-RAD in his blue patterned RAD tie sprinting along a glowing LEDGER RUN track in the mountains" loading="lazy" decoding="async">
             </figure>
           </article>
         </div>
