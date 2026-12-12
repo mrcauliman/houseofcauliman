@@ -778,6 +778,30 @@
  #ledger-run .ledger-run-art{grid-row:1}
  #ledger-run .wide-card-copy{grid-row:2;padding:21px 16px 24px}
 }
+/* Keep the two House feature cards on the compact Battlefield footprint. */
+.house-feature-pair{display:grid;grid-auto-rows:1fr}
+.house-feature-pair :is(#augur-battlefield,#ledger-run){grid-template-columns:minmax(0,42fr) minmax(0,58fr);height:100%;min-height:0}
+.house-feature-pair :is(#augur-battlefield,#ledger-run) .wide-card-copy{min-width:0;height:auto;padding:clamp(14px,2.6vw,28px);gap:8px}
+.house-feature-pair :is(#augur-battlefield,#ledger-run) :is(.battlefield-art,.ledger-run-art){position:relative;isolation:isolate;width:100%;aspect-ratio:16/9;align-self:center;height:auto;overflow:hidden}
+.house-feature-pair :is(#augur-battlefield,#ledger-run) :is(.battlefield-art,.ledger-run-art) img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:contain}
+.house-feature-pair .ledger-run-art::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,18,35,.65),rgba(5,18,35,.25),rgba(5,18,35,.65)),url('/assets/banners/ledger-run-card-v1.webp') center 57%/cover;filter:blur(19px);transform:scale(1.14);z-index:-1}
+@media(max-width:760px){
+ .house-feature-pair :is(#augur-battlefield,#ledger-run){grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+ .house-feature-pair :is(#augur-battlefield,#ledger-run) :is(.battlefield-art,.ledger-run-art){grid-row:1}
+ .house-feature-pair :is(#augur-battlefield,#ledger-run) .wide-card-copy{grid-row:2;justify-content:flex-start;padding:16px 16px 18px;gap:8px}
+}
+.house-feature-pair #ledger-run .topline{margin-bottom:0}
+@media(min-width:761px) and (max-width:1023px){
+ .house-feature-pair :is(#augur-battlefield,#ledger-run){grid-template-columns:minmax(0,47fr) minmax(0,53fr)}
+ .house-feature-pair :is(#augur-battlefield,#ledger-run) .wide-card-copy{padding:14px 16px;gap:6px}
+}
+@media(max-width:760px){
+ .house-feature-pair :is(#augur-battlefield,#ledger-run) .wide-card-copy{padding:13px 15px 11px;gap:6px}
+}
+@media(max-width:360px){
+ .house-feature-pair :is(#augur-battlefield,#ledger-run) .wide-card-copy{padding:11px 12px 8px;gap:5px}
+ .house-feature-pair :is(#augur-battlefield,#ledger-run) .copy{line-height:1.4}
+}
 </style>
   <link rel="icon" href="/assets/favicons/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png" />
@@ -1142,7 +1166,7 @@ html,body{
             <img class="wide-card-media" src="/assets/banners/nftitans-scene.webp" width="1600" height="900" alt="NFTITANS" />
           </article>
         </div>
-        <div class="wide-stack">
+        <div class="wide-stack house-feature-pair">
           <article class="wide-card battlefield-feature" id="augur-battlefield">
             <div class="wide-card-copy">
               <p class="bf-kicker">AUGUR BATTLEFIELD • LIVE</p>
