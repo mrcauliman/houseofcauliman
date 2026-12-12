@@ -17,8 +17,8 @@
   <link rel="stylesheet" href="./gotchibot-v1.css">
   <meta name="color-scheme" content="dark">
   <style>html,body{background:#091321;color:#f2f7ff}body{margin:0}</style>
-  <link rel="stylesheet" href="/gotchibot/free-walk-v3.css">
-  <script src="/gotchibot/free-walk-v3.js" defer></script>
+  <link rel="stylesheet" href="/gotchibot/patrol-v4.css">
+  <script src="/gotchibot/patrol-v4.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -28,8 +28,10 @@
       <button class="gb-pause" type="button" hidden>Pause motion</button>
   </header>
   <div class="gb-space" aria-hidden="true">
-    <img class="gb-standing" src="/gotchibot/assets/gotchibot-standing-v3.webp" width="320" height="480" fetchpriority="high" alt="">
-    <img class="gb-free-walker" width="192" height="288" alt="">
+    <div class="gb-actor" data-phase="hold">
+      <img class="gb-standing" src="/gotchibot/assets/gotchibot-standing-v3.webp" width="320" height="480" fetchpriority="high" alt="">
+      <img class="gb-motion" width="192" height="288" alt="">
+    </div>
   </div>
   <main id="main">
     <section class="wrap hero" aria-labelledby="title">
