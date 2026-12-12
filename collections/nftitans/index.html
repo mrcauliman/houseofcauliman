@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFTITANS | Enter the Colosseum</title>
+<meta name="description" content="Step through the Colosseum gates and enter the NFTITANS gallery from House of Cauliman.">
+<meta name="theme-color" content="#080b11">
+<link rel="canonical" href="https://houseofcauliman.com/collections/nftitans/">
+<link rel="icon" href="/assets/favicons/nftitans/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/favicons/nftitans/apple-touch-icon.png">
+<meta property="og:title" content="NFTITANS | Enter the Colosseum">
+<meta property="og:description" content="Enter the NFTITANS gallery from House of Cauliman.">
+<meta property="og:url" content="https://houseofcauliman.com/collections/nftitans/">
+<meta property="og:image" content="https://houseofcauliman.com/assets/banners/nftitans-scene.webp">
+<style>
+:root{color-scheme:dark;background:#080b11;color:#f7f1e4;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;min-width:0}
+.entrance{min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;position:relative;isolation:isolate;overflow:hidden;background:#080b11}
+.art,.shade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.art{object-fit:cover;object-position:50% 50%;z-index:-3}
+.shade{z-index:-2;background:linear-gradient(180deg,rgba(4,7,11,.82),rgba(4,7,11,.48) 25%,rgba(4,7,11,.11) 53%,rgba(4,7,11,.59) 78%,#080b11 100%),radial-gradient(ellipse at center,transparent 27%,rgba(4,7,11,.61) 100%)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem clamp(1rem,4vw,4rem);font-size:.7rem;font-weight:750;letter-spacing:.15em;text-transform:uppercase;color:#e8dcc6}
+header a{display:inline-flex;align-items:center;min-height:44px;padding:0 .15rem}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid #ffedba;outline-offset:5px}
+header a:hover{color:white;text-decoration:underline;text-underline-offset:.32em}
+main{width:min(100%,80rem);justify-self:center;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:clamp(1rem,6svh,4.75rem) 1rem clamp(.5rem,5svh,3rem);gap:clamp(5rem,25svh,18rem)}
+.wordmark{position:relative;width:min(82vw,56rem);aspect-ratio:4.5;overflow:hidden;margin:0;filter:drop-shadow(0 7px 18px #000)}
+.wordmark img{position:absolute;left:0;top:50%;width:100%;height:auto;transform:translateY(-49%);display:block}
+.desc{font-size:clamp(.66rem,1.5vw,.86rem);color:#f0e8d9;font-weight:700;letter-spacing:.24em;text-transform:uppercase;margin:.55rem 0 0;text-shadow:0 1px 5px #000,0 0 16px #000}
+.actions{padding:.4rem 0;display:grid;justify-items:center;gap:.8rem}
+.gate{display:inline-flex;min-height:58px;gap:1rem;align-items:center;justify-content:center;padding:.9rem 1.5rem;background:#ded1b4;color:#14120f;border:1px solid #f3e2b8;box-shadow:0 0 0 5px #171813cc,0 16px 40px #000a;font-size:.82rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase;transition:background-color .16s ease}
+.gate:hover{background:#fff0cf}
+.gate svg{width:1.1rem;height:1.1rem;flex:none}
+footer{justify-content:center;color:#c8bb9f;font-weight:600;text-align:center}
+@media(max-width:600px){header,footer{padding-block:.75rem;font-size:.62rem;letter-spacing:.115em}main{padding-top:clamp(1rem,8svh,4rem);gap:clamp(7rem,29svh,14rem)}.wordmark{width:92vw}.art{object-position:50% 58%}.shade{background:linear-gradient(180deg,#04070bb8,#04070b66 25%,#04070b00 53%,#04070b92 81%,#080b11 100%)}}
+@media(max-height:500px) and (min-width:601px){main{gap:2.3rem;padding-block:.1rem 1rem}.wordmark{width:min(60vw,34rem)}header,footer{padding-block:.35rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="entrance">
+  <img class="art" src="/collections/nftitans/assets/colosseum-entrance-v1.webp" alt="" fetchpriority="high">
+  <div class="shade" aria-hidden="true"></div>
+  <header><a href="/">House of Cauliman</a><span>The Colosseum</span></header>
+  <main>
+    <div>
+      <h1 class="wordmark"><img src="/collections/nftitans/assets/NFTITANS_logo.webp" width="1536" height="1024" alt="NFTITANS"></h1>
+      <p class="desc">The official collection</p>
+    </div>
+    <div class="actions">
+      <a class="gate" href="/collections/nftitans.html">Enter the Gallery <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+    </div>
+  </main>
+  <footer>House of Cauliman Collection</footer>
+</div>
+</body>
+</html>

@@ -754,7 +754,9 @@
     #continental-wick-card .wide-card-copy,
     #dungeon-house-card .wide-card-copy,
     #nftitans-card .wide-card-copy{grid-column:auto}}.press-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}.press-item a.press-main{display:grid;grid-template-columns:150px 1fr auto;gap:14px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:13px 16px;background:rgba(255,255,255,.035);transition:border-color .2s,background .2s}.press-item a.press-main:hover,.press-item a.press-main:focus-visible{border-color:rgba(61,160,255,.55);background:rgba(61,160,255,.08)}.press-outlet{color:var(--gold);font-size:.7rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase}.press-title{color:var(--text);font-weight:700;line-height:1.4}.press-date{color:var(--soft);font-size:.74rem;letter-spacing:.08em;white-space:nowrap}@media(max-width:760px){.press-item a.press-main{grid-template-columns:1fr;gap:4px}}.press-item.has-also a.press-main{border-radius:16px 16px 0 0}.press-also{display:block;margin:0;padding:7px 16px;border:1px solid var(--line);border-top:0;border-radius:0 0 16px 16px;background:rgba(61,160,255,.06);color:#9fcbff;font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.press-also:hover,.press-also:focus-visible{color:#fff;text-decoration:underline}.press-scroll{position:relative;margin-top:14px;max-height:262px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:rgba(61,160,255,.45) transparent;padding-right:6px;border-radius:16px;-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 44px),transparent)}.press-scroll.at-end{-webkit-mask-image:none;mask-image:none}.press-scroll:focus-visible{outline:2px solid rgba(61,160,255,.7);outline-offset:4px}.press-scroll::-webkit-scrollbar{width:6px}.press-scroll::-webkit-scrollbar-thumb{background:rgba(61,160,255,.45);border-radius:999px}.press-scroll .press-list{margin:0}.press-hint{margin:10px 0 0;color:var(--soft);font-size:.68rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;text-align:center;transition:opacity .2s}.press-hint.hidden{opacity:0}@media(max-width:760px){.press-scroll{max-height:440px}}@media(prefers-reduced-motion:reduce){.press-scroll{scroll-behavior:auto}}
-  </style>
+  #nftitans-card-title{position:relative;width:min(100%,17rem);aspect-ratio:4.5;overflow:hidden}
+#nftitans-card-title img{position:absolute;left:0;top:50%;width:100%;height:auto;display:block;transform:translateY(-49%)}
+</style>
   <link rel="icon" href="/assets/favicons/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png" />
@@ -1107,11 +1109,11 @@ html,body{
           <article class="card wide-card" id="nftitans-card">
             <div class="wide-card-copy">
               <div class="topline"><span class="role">Collection</span><span class="badge active-build">ACTIVE BUILD</span></div>
-              <h3 id="nftitans-card-title">NFTITANS</h3>
+              <h3 id="nftitans-card-title"><img src="/collections/nftitans/assets/NFTITANS_logo.webp" width="1536" height="1024" alt="NFTITANS"></h3>
               <div class="verb">Preserve</div>
               <p class="copy">Premium digital collectibles celebrating builders, creators, and XRP ecosystem culture.</p>
               <div class="card-actions">
-                <a class="btn" href="https://houseofcauliman.com/collections/nftitans.html">View Collection</a>
+                <a class="btn" href="/collections/nftitans/">Enter Collection</a>
                 <a class="btn" href="https://x.com/NFTITANS_XRPL">𝕏 Profile</a>
               </div>
             </div>
