@@ -40,4 +40,4 @@ Dashboard copy that must stay as already chosen:
 | BUILDERS HUB | CENTRAL DE DESENVOLVEDORES | CENTRO DE DESARROLLADORES |
 | OPEN BUILDERS HUB → | ABRIR CENTRAL → | ABRIR CENTRO → |
 
-Use pt-BR, not European Portuguese. Use simplified Chinese for zh-CN. Use Modern Standard Arabic. Keep the layman tone. Where a security or finance sentence is ambiguous, stay close to the English word order rather than adding an explanation.
+Use pt-BR, not European Portuguese. Use simplified Chinese for zh-CN. Use Modern Standard Arabic. Use Swedish (`sv`) for the Swedish catalog. Keep the layman tone. Where a security or finance sentence is ambiguous, stay close to the English word order rather than adding an explanation.

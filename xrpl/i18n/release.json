@@ -10,7 +10,8 @@
     "ko": "unapproved",
     "zh-CN": "unapproved",
     "hi": "unapproved",
-    "ar": "unapproved"
+    "ar": "unapproved",
+    "sv": "unapproved"
   },
   "presentation": {
     "show_review_labels": false

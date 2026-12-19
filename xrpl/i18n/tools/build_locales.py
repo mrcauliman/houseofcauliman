@@ -49,6 +49,7 @@ LANGS = [
     ("zh-CN", "zh-cn", "zh-CN", "ltr", "zh-CN"),
     ("hi", "hi", "hi", "ltr", "hi"),
     ("ar", "ar", "ar", "rtl", "ar"),
+    ("sv", "sv", "sv", "ltr", "sv"),
 ]
 SLUGS = {slug for _lang, slug, _html, _dir, _href in LANGS if slug}
 REVIEW_NOTICE = "Translation under review. This is not a certified XRPL LAYMAN translation."
@@ -75,7 +76,7 @@ def load_release(path=None):
     data = json.loads(path.read_text(encoding="utf-8"))
     languages = data.get("languages")
     if not isinstance(languages, dict) or list(languages) != LANG_ORDER:
-        raise SystemExit("release.json languages must be en, pt-BR, es, fr, de, ja, ko, zh-CN, hi, ar")
+        raise SystemExit("release.json languages must be en, pt-BR, es, fr, de, ja, ko, zh-CN, hi, ar, sv")
     if languages["en"] != "source":
         raise SystemExit("release.json en must be source")
     for lang in LANG_ORDER[1:]:

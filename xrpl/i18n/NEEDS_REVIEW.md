@@ -16,6 +16,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 1 $XRP 基础准备金（base reserve）
 - hi: 1 $XRP आधार रिज़र्व (base reserve)
 - ar: احتياطي أساسي (reserve) قدره 1 $XRP
+- sv: 1 $XRP basreserv
 
 ## `2-which-asset-doesn-t-need-a-trustli.9a866002`
 
@@ -29,6 +30,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 2. 哪种资产不需要信任线（trust line）？
 - hi: 2. किस परिसंपत्ति को ट्रस्टलाइन (trustline) की ज़रूरत नहीं?
 - ar: 2. أي أصل لا يحتاج إلى خط ثقة (trust line)؟
+- sv: 2. Vilket tillgångsslag behöver ingen trustline?
 
 ## `a-callback-is-a-reason-for-the-backe.50625123`
 
@@ -42,6 +44,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 回调（callback）是让后端去获取载荷（payload）结果的理由，不是可以盲目信任的证明。请检查已解析/已签名状态、预期账户和目标网络。对于账本交易，查它的交易哈希，并核对验证、结果以及确切的预期操作。已签名的请求仍可能失败，或在账本上仍无定论。
 - hi: कॉलबैक (callback) बैकएंड के लिए पेलोड (payload) परिणाम लाने का कारण है, आँख मूँदकर भरोसा करने का प्रमाण नहीं। हल हुई/साइन हुई अवस्था, अपेक्षित खाता और इच्छित नेटवर्क जाँचें। लेजर लेनदेन के लिए उसका ट्रांज़ैक्शन हैश देखें और वैलिडेशन (validation), परिणाम तथा ठीक वही इच्छित कार्रवाई सत्यापित करें। साइन किया अनुरोध फिर भी विफल हो सकता है या लेजर पर अनसुलझा रह सकता है।
 - ar: الإشعار الراجع (callback) سبب يدعو النظام الخلفي (backend) إلى جلب نتيجة الحمولة (payload)، وليس دليلاً يُوثق به دون تحقق. تحقق من حالة حسم الطلب وتوقيعه، ومن الحساب المتوقع والشبكة المقصودة. وبالنسبة إلى معاملة على السجل، ابحث عنها باستخدام تجزئتها وتحقق من اعتمادها في السجل، ومن نتيجتها، ومن مطابقتها للعملية المقصودة بالضبط. فالطلب الموقَّع قد يفشل أو يبقى غير محسوم على السجل.
+- sv: En callback är en anledning för backend att hämta payload-resultatet, inte ett bevis att lita blint på. Kontrollera tillståndet resolved/signed, det förväntade kontot och det avsedda nätverket. För en ledger-transaktion, slå upp dess transaktionshash och verifiera validering, resultat och den exakt avsedda åtgärden. En signerad begäran kan ändå misslyckas eller förbli olöst i ledger.
 
 ## `a-fictional-club-proposes-1-000-club.bd5125de`
 
@@ -55,6 +58,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一家虚构俱乐部提议 1,000 CLUB 积分。它的发布页列出了 Logo 和代码，但没有发行方地址、赎回政策或签名权限。在成员能够识别该资产或判断这一承诺之前，必须补上什么？
 - hi: एक काल्पनिक क्लब 1,000 CLUB क्रेडिट प्रस्तावित करता है। उसकी लॉन्च शीट में लोगो और टिकर हैं, पर जारीकर्ता पता, रिडेम्पशन (redemption) नीति या साइनिंग अथॉरिटी (signing authority) नहीं। सदस्य परिसंपत्ति पहचान सके या वादे का आकलन कर सके, इसके पहले क्या जोड़ना ज़रूरी है?
 - ar: يقترح نادٍ خيالي 1,000 رصيداً من CLUB. تذكر ورقة الإطلاق شعاراً ورمزاً مختصراً (ticker)، لكن من غير عنوان مُصدِر (issuer) أو سياسة استرداد (redemption) أو سلطة توقيع (signing). ما الذي يجب إضافته قبل أن يستطيع عضو تحديد الأصل أو الحكم على الوعد؟
+- sv: En fiktiv klubb föreslår 1 000 CLUB-krediter. Dess startblad listar en logotyp och en ticker, men ingen emittentadress, ingen inlösenpolicy och ingen signeringsbehörighet. Vad måste läggas till innan en medlem kan identifiera tillgången eller bedöma löftet?
 
 ## `a-holds-one-asset-xrp-a-trust-line-t.39df26c1`
 
@@ -68,6 +72,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1} 只持有一种资产：$XRP、信任线（trust line）代币或 MPT。存款人存入这种资产并获得{s2}，用来记录他们在金库中的份额。份额本身是金库发行的 MPT。
 - hi: एक {s1} सिर्फ़ एक एसेट रखता है: $XRP, ट्रस्ट लाइन (trust line) टोकन या MPT। जमाकर्ता वह एसेट डालते हैं और {s2} पाते हैं, जो वॉल्ट में उनका हिस्सा दर्ज करते हैं। ये शेयर वॉल्ट द्वारा जारी MPT होते हैं।
 - ar: تحتفظ {s1} بأصل واحد فقط: $XRP، أو توكن خط ثقة (trust line)، أو MPT. يضع المودعون هذا الأصل ويحصلون على {s2} تسجّل نصيبهم من الخزنة. والحصص نفسها رموز MPT تصدرها الخزنة.
+- sv: En {s1} håller ett tillgångsslag: $XRP, en trust line-token eller en MPT. Insättare lägger in det tillgångsslaget och får {s2}, som bokför deras del av vaulten. Andelarna är MPT:er som vaulten emitterar.
 
 ## `a-human-manageable-secret-that-can-d.8636fdfc`
 
@@ -81,6 +86,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一种人可以自行保管、并能推导出密钥的秘密。它不是可以重置的密码。
 - hi: ऐसा सीक्रेट (secret) जिसे व्यक्ति संभाल सके और जिससे क्रिप्टोग्राफ़िक कुंजियाँ (keys) निकाली जा सकें। यह ऐसा पासवर्ड नहीं है जिसे आप रीसेट कर सकें।
 - ar: سر يستطيع الإنسان التعامل معه ويمكن اشتقاق المفاتيح منه. وليس كلمة مرور يمكنك إعادة تعيينها (seed).
+- sv: En hemlighet som en människa kan hantera och som kan härleda nycklarna. Det är inte ett lösenord du kan återställa.
 
 ## `a-late-payment-must-cover-one-full-p.9878f9b5`
 
@@ -94,6 +100,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 逾期还款必须覆盖一个完整的还款周期，外加费用和逾期利息。在付清所有逾期周期之前，借款人不能按期还款，也不能提前还款。
 - hi: देर से किया गया भुगतान एक पूरी भुगतान अवधि के साथ फ़ीस और लेट ब्याज भी कवर करना चाहिए। जब तक हर बकाया अवधि का भुगतान नहीं हो जाता, उधारकर्ता समय पर भुगतान या जल्दी पूरा भुगतान नहीं कर सकता।
 - ar: يجب أن تغطي الدفعة المتأخرة فترة سداد كاملة بالإضافة إلى الرسوم وفائدة التأخير. وإلى أن تُسدَّد كل الفترات المتأخرة، لا يستطيع المقترض الدفع في الموعد ولا السداد المبكر.
+- sv: En sen betalning måste täcka en hel betalningsperiod plus avgifter och dröjsmålsränta. Tills varje förfallen period är betald kan låntagaren varken göra betalningar i tid eller återbetala i förtid.
 
 ## `a-listing-says-permanent-collectible.fc19f9eb`
 
@@ -107,6 +114,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一条上架信息写着“永久收藏品”。该 NFT 是可变的，图片放在普通网站服务器上，卖家出示的是截图而不是 NFTokenID。哪些说法仍然未经证实？
 - hi: एक लिस्टिंग कहती है “स्थायी संग्रहणीय।” NFT म्यूटेबल (mutable) है, उसकी छवि एक साधारण वेब सर्वर पर है, और विक्रेता NFTokenID की जगह स्क्रीनशॉट दिखाता है। कौन से दावे अब भी अप्रमाणित हैं?
 - ar: يقول إدراج «مقتنى دائم». NFT قابل للتغيير، وصورته على خادم ويب عادي، ويعرض البائع لقطة شاشة بدل NFTokenID. أي ادعاءات تبقى غير مثبتة؟
+- sv: En annons säger “permanent samlarobjekt.” NFT:n är föränderlig, dess bild ligger på en vanlig webbserver, och säljaren visar en skärmdump i stället för NFTokenID. Vilka påståenden förblir obevisade?
 
 ## `a-loan-broker-creates-a-vault-for-on.b081e860`
 
@@ -120,6 +128,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 贷款经纪人为一种资产创建金库，并在上面设置借贷。金库一开始是空的。
 - hi: लोन ब्रोकर एक एसेट के लिए वॉल्ट बनाता है और उस पर लेंडिंग सेट करता है। वॉल्ट शुरू में खाली होता है।
 - ar: ينشئ وسيط القروض خزنة لأصل واحد ويُعدّ الإقراض عليها. تبدأ الخزنة فارغة.
+- sv: En loan broker skapar en vault för ett tillgångsslag och sätter upp utlåning på den. Vaulten börjar tom.
 
 ## `a-member-sees-two-assets-with-the-sa.a08c1393`
 
@@ -133,6 +142,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一名成员看到两项带有相同俱乐部 Logo 的资产。一项来自 Issuer A，一项来自 Issuer C。正确决定是拿完整身份去对照俱乐部规格，而不是选更好看的图片。即便是对得上的那项资产，仍需要单独的赎回与权限审查。
 - hi: एक सदस्य एक ही क्लब लोगो वाली दो परिसंपत्तियाँ देखता है। एक Issuer A से है और एक Issuer C से। सही निर्णय क्लब विनिर्देश से पूरी पहचान की तुलना करना है, सुंदर छवि चुनना नहीं। मेल खाती परिसंपत्ति को भी अलग रिडेम्पशन (redemption) और अथॉरिटी समीक्षा चाहिए।
 - ar: يرى عضو أصلين بشعار النادي نفسه. أحدهما من Issuer A والآخر من Issuer C. القرار الصحيح هو مقارنة الهويات الكاملة بمواصفة النادي، لا اختيار الصورة الأجمل. وحتى الأصل المطابق ما زال يحتاج مراجعة الاسترداد (redemption) والسلطة بشكل منفصل.
+- sv: En medlem ser två tillgångar med samma klubblogotyp. Den ena kommer från Issuer A och den andra från Issuer C. Det rätta beslutet är att jämföra fullständiga identiteter mot klubbens specifikation, inte att välja den snyggare bilden. Även den matchande tillgången behöver fortfarande den separata granskningen av inlösen och behörighet.
 
 ## `a-multisigning-setup-requiring-enoug.5a733927`
 
@@ -146,6 +156,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一种需要足够签名者权重的多重签名（multisigning）设置。
 - hi: एक मल्टीसाइनिंग (multisigning) व्यवस्था जिसमें पर्याप्त साइनर वेट (signer weight) चाहिए।
 - ar: إعداد توقيع متعدد (multisigning) يتطلب وزناً كافياً من الموقّعين.
+- sv: En multisign-uppsättning som kräver tillräcklig signeringsvikt.
 
 ## `a-project-says-master-key-disabled-t.dc0aa5ea`
 
@@ -159,6 +170,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一个项目说“主密钥（master key）已禁用，因此没有人能更改任何东西。”它的账户仍有一把已启用的常规密钥（regular key）。这个结论有依据吗？
 - hi: एक प्रोजेक्ट कहता है “मास्टर की (master key) बंद है, इसलिए कोई कुछ नहीं बदल सकता।” उसके खाते में अब भी एक चालू रेगुलर की (regular key) है। क्या यह निष्कर्ष समर्थित है?
 - ar: يقول مشروع «المفتاح الرئيسي (master key) معطّل، إذن لا أحد يستطيع تغيير أي شيء». ما زال لحسابه مفتاح عادي (regular key) مفعّل. هل الاستنتاج مدعوم؟
+- sv: Ett projekt säger “master key inaktiverad, därför kan ingen ändra något.” Dess konto har fortfarande en aktiverad regular key. Stöds slutsatsen?
 
 ## `a-promotional-page-asks-you-to-add-a.9a219adb`
 
@@ -172,6 +184,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一个宣传页要你给一个代码眼熟的代币添加无限额的信任线（trust line）。你只是想查看这个项目。下一步应该做什么？
 - hi: एक प्रचार पृष्ठ आपसे एक परिचित टिकर वाले टोकन पर असीमित ट्रस्ट लाइन (trust line) जोड़ने को कहता है। आप केवल प्रोजेक्ट देखना चाहते थे। आगे क्या करें?
 - ar: تطلب صفحة ترويجية أن تضيف خط ثقة (trust line) غير محدود لرمز برمز مختصر (ticker) مألوف. أنت أردت فقط فحص المشروع. ماذا تفعل بعد ذلك؟
+- sv: En reklamsida ber dig lägga till en obegränsad trust line till en token med en bekant ticker. Du ville bara granska projektet. Vad bör du göra härnäst?
 
 ## `a-regular-key-is-a-separate-signing.81ac6af9`
 
@@ -185,6 +198,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 常规密钥（regular key）是一条单独的签名途径。
 - hi: रेगुलर की (regular key) एक अलग साइनिंग (signing) मार्ग है।
 - ar: المفتاح العادي (regular key) مسار توقيع (signing) منفصل.
+- sv: En regular key är en separat signeringsväg.
 
 ## `a-sale-normally-uses-an-nft-offer-an.ae15a8df`
 
@@ -198,6 +212,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 出售通常使用 NFT 挂单（offer）及其接受。创建挂单并不是已完成的付款或交付。接受之前，请核对确切的 NFT、支付资产、金额、目的地限制、到期时间和发行方转让费。NFT 转让费的单位是 0.001%；例如 1,000 表示 1%，而不是 1,000 XRP。是否适用取决于该次转让。事后确认已验证的结果和所有权。
 - hi: बिक्री आमतौर पर NFT ऑफ़र (offer) और उसकी स्वीकृति का उपयोग करती है। ऑफ़र बनाना पूरा भुगतान या डिलीवरी नहीं है। स्वीकृति से पहले सटीक NFT, भुगतान परिसंपत्ति, राशि, गंतव्य प्रतिबंध, समाप्ति और जारीकर्ता ट्रांसफ़र फ़ीस देखें। NFT ट्रांसफ़र फ़ीस 0.001% की इकाइयों में होती है; उदाहरण के लिए 1,000 का अर्थ 1% है, 1,000 XRP नहीं। लागू होना ट्रांसफ़र पर निर्भर करता है। बाद में वैलिडेटेड (validated) परिणाम और स्वामित्व की पुष्टि करें।
 - ar: يستخدم البيع عادة عرض NFT (offer) وقبوله. إنشاء العرض ليس دفعة مكتملة ولا تسليماً. قبل القبول، راجع NFT المحدد وأصل الدفع والمبلغ وقيد الوجهة وانتهاء الصلاحية ورسم نقل المُصدِر (issuer). تستخدم رسوم نقل NFT وحدات 0.001%؛ فمثلاً 1,000 تمثل 1%، لا 1,000 XRP. الانطباق يعتمد على النقل. أكّد النتيجة المعتمدة في السجل (validated) والملكية بعد ذلك.
+- sv: En försäljning använder normalt ett NFT-erbjudande och dess accept. Att skapa ett erbjudande är inte slutförd betalning eller leverans. Innan accept, granska den exakta NFT:n, betalningstillgången, beloppet, destinationsbegränsningen, utgången och emittentens överföringsavgift. NFT-överföringsavgifter använder enheter om 0,001 %; till exempel står 1 000 för 1 %, inte 1 000 XRP. Om de gäller beror på överföringen. Bekräfta därefter det validerade utfallet och ägandet.
 
 ## `a-signer-list-assigns-weights-and-a.88fc3ebe`
 
@@ -211,6 +226,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 签名者列表（signer list）设置各签名者的权重和签名权重门槛（quorum）。例如，三位独立签名者的权重各为 1，门槛为 2，就需要有效签名的权重合计达到 2。这只保护预期的那条签名途径：也要检查任何已启用的主密钥（master key）或常规密钥（regular key）。在转移权限之前，先在非生产网络上测试恢复。
 - hi: साइनर लिस्ट (signer list) वेट और कोरम (quorum) तय करती है। उदाहरण के लिए, वेट एक वाले तीन स्वतंत्र साइनर (signer) और कोरम दो का अर्थ है कि दो तक पहुँचने के लिए पर्याप्त वैध सिग्नेचर (signature) चाहिए। यह केवल इच्छित साइनिंग (signing) मार्ग की रक्षा करता है: चालू मास्टर की (master key) या रेगुलर की (regular key) भी देखें। अथॉरिटी ले जाने से पहले गैर-उत्पादन नेटवर्क पर रिकवरी का परीक्षण करें।
 - ar: تعيّن قائمة الموقّعين (signer list) أوزاناً ونصاباً (quorum). مثلاً، ثلاثة موقّعين مستقلين بوزن واحد ونصاب اثنين يتطلب تواقيع صالحة كافية لبلوغ اثنين. هذا يحمي مسار التوقيع (signing) المقصود فقط: راجع أيضاً أي مفتاح رئيسي (master key) أو مفتاح عادي (regular key) مفعّل. اختبر الاستعادة على شبكة غير إنتاجية قبل نقل السلطة.
+- sv: En signer list tilldelar vikter och ett quorum. Till exempel kräver tre oberoende signerare med vikt ett och quorum två tillräckligt många giltiga signaturer för att nå två. Det skyddar bara den avsedda signeringsvägen: granska också varje aktiverad master key eller regular key. Testa återställning i ett nätverk som inte är produktion innan du flyttar behörighet.
 
 ## `a-support-message-says-your-25-credi.f5084773`
 
@@ -224,6 +240,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一条客服消息说，你的 25 积分被卡住了，因为你的限额只有 100，并要你签署一个无限额。这个解释并不能从该示例中得出。请先检查确切的失败、发行方/网络、授权、冻结（freeze）、目的地和预期操作。提高限额并不是代币问题的通用修理。
 - hi: एक सहायता संदेश कहता है कि आपके 25 क्रेडिट अटके हैं क्योंकि आपकी लिमिट (limit) केवल 100 है, और असीमित लिमिट साइन करने को कहता है। वह व्याख्या नमूने से नहीं निकलती। पहले सटीक विफलता, जारीकर्ता/नेटवर्क, ऑथराइज़ेशन (authorization), फ़्रीज़ (freeze), गंतव्य और इच्छित कार्रवाई देखें। लिमिट बढ़ाना टोकन समस्याओं की सामान्य मरम्मत नहीं है।
 - ar: تقول رسالة دعم إن أرصدتك الـ25 عالقة لأن حدك 100 فقط، وتطلب أن توقّع (signing) حداً غير محدود. هذا التفسير لا يلزم من المثال. افحص الفشل بالضبط والمُصدِر (issuer) والشبكة والتفويض (authorization) والتجميد (freeze) والوجهة والعملية المقصودة أولاً. رفع الحد ليس إصلاحاً عاماً لمشكلات الرموز.
+- sv: Ett supportmeddelande säger att dina 25 krediter sitter fast för att din limit bara är 100 och ber dig signera en obegränsad limit. Den förklaringen följer inte av exemplet. Granska först det exakta felet, emittent/nätverk, auktorisering, freezes, destination och avsedd åtgärd. Att höja en limit är ingen allmän reparation för tokenproblem.
 
 ## `a-trust-line-records-a-relationship.41fdf4ce`
 
@@ -237,6 +254,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）记录的是账户之间针对一种货币的关系。这里的“信任”并不表示该发行方已被认可为安全。
 - hi: ट्रस्ट लाइन (trust line) एक मुद्रा के लिए खातों के बीच संबंध दर्ज करती है। यहाँ “Trust” का अर्थ यह नहीं कि जारीकर्ता (issuer) को सुरक्षित मानकर मंज़ूरी मिली है।
 - ar: يسجّل خط الثقة (trust line) علاقة بين حسابين لعملة واحدة. «الثقة» هنا لا تعني أن المُصدِر (issuer) قد اعتُمد آمناً.
+- sv: En trust line registrerar en relation mellan konton för en valuta. “Trust” betyder här inte att emittenten har godkänts som säker.
 
 ## `a-trustline-is-an-on-ledger-relation.5f24b5a6`
 
@@ -250,6 +268,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）是两个账户之间、针对一个具体货币代码的账本上关系。
 - hi: ट्रस्टलाइन (trustline) एक विशिष्ट मुद्रा कोड के लिए दो खातों के बीच लेजर पर संबंध है।
 - ar: خط الثقة (trust line) علاقة على السجل بين حسابين لرمز عملة محدد واحد.
+- sv: En trustline är en on-ledger-relation mellan två konton för en specifik valutakod.
 
 ## `a-trustline-proves-a-token-is-safe-i.70f360f9`
 
@@ -263,6 +282,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1} 信任线（trust line）能证明代币是安全的。{br2}{s3}它只建立持有该代币所需的账户关系。
 - hi: {s1} ट्रस्टलाइन (trustline) साबित करती है कि टोकन सुरक्षित है।{br2}{s3} यह केवल उसे रखने के लिए ज़रूरी खाता संबंध बनाती है।
 - ar: {s1} خط الثقة (trust line) يثبت أن الرمز آمن.{br2}{s3} هو ينشئ فقط علاقة الحساب اللازمة لحيازته.
+- sv: {s1} En trustline bevisar att en token är säker.{br2}{s3} Den skapar bara den kontorelation som behövs för att hålla den.
 
 ## `a-trustline-tells-xrpl-that-your-acc.0ac7c82b`
 
@@ -276,6 +296,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）告诉 XRPL：你的账户愿意持有与某个特定发行方相连的发行资产。它可以包含限额和其他设置。$XRP 不使用信任线（trust line），因为它是这本账本原生的。
 - hi: ट्रस्टलाइन (trustline) XRPL को बताती है कि आपका खाता किसी विशिष्ट जारीकर्ता (issuer) से जुड़ी जारी परिसंपत्ति रखने को तैयार है। इसमें लिमिट (limit) और अन्य सेटिंग हो सकती हैं। $XRP ट्रस्टलाइन का उपयोग नहीं करता क्योंकि वह लेजर का मूल है।
 - ar: يخبر خط الثقة (trust line) شبكة XRPL أن حسابك مستعد لحيازة أصل مُصدَر مرتبط بمُصدِر (issuer) محدد. يمكن أن يتضمن حداً وإعدادات أخرى. لا يستخدم $XRP خطوط الثقة (trust line) لأنه أصلي في السجل.
+- sv: En trustline talar om för XRPL att ditt konto är villigt att hålla en emitterad tillgång kopplad till en specifik emittent. Den kan innehålla en limit och andra inställningar. $XRP använder inte trustlines eftersom det är native till ledger.
 
 ## `a-xaman-payload-is-a-signing-request.d7a646f5`
 
@@ -289,6 +310,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Xaman 载荷（payload）是一条签名请求。你的产品应当先说明这一动作、网络、签名账户、确切资产、接收方，以及金额或权限。SignIn 用来识别一个账户；它不是一笔支付。绝不要让用户把种子（seed）、秘密数字或私钥粘贴到你的页面上。
 - hi: Xaman पेलोड (payload) एक साइनिंग (signing) अनुरोध है। आपके उत्पाद को पहले कार्रवाई, नेटवर्क, साइनिंग खाता, सटीक परिसंपत्ति, प्राप्तकर्ता और राशि या अनुमतियाँ समझानी चाहिए। साइन-इन खाते की पहचान करता है; वह भुगतान नहीं है। उपयोगकर्ताओं से कभी सीड (seed), गुप्त संख्याएँ या प्राइवेट की (private key) अपने पृष्ठ में चिपकाने को न कहें।
 - ar: حمولة Xaman (payload) هي طلب توقيع (signing). ينبغي أن يشرح منتجك أولاً الإجراء والشبكة وحساب التوقيع والأصل بالضبط والمستلم والمبلغ أو الصلاحيات. تسجيل الدخول يحدّد حساباً؛ وليس دفعة. لا تطلب من المستخدمين أبداً لصق بذرة (seed) أو أرقام سرية أو مفتاح خاص (private key) في صفحتك.
+- sv: En Xaman-payload är en signeringsbegäran. Din produkt bör först förklara åtgärden, nätverket, det signerande kontot, den exakta tillgången, mottagaren och beloppet eller behörigheterna. En inloggning identifierar ett konto; den är inte en betalning. Be aldrig användare att klistra in en seed, hemliga nummer eller en privat nyckel på din sida.
 
 ## `activate-the-trustline-and-watch-the.bfd64ab7`
 
@@ -302,6 +324,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 激活信任线（trust line），并看着这层关系形成。
 - hi: ट्रस्टलाइन (trustline) सक्रिय करें और संबंध बनते देखें।
 - ar: فعّل خط الثقة (trust line) وراقب تكوّن العلاقة.
+- sv: Aktivera trustline och se relationen bildas.
 
 ## `add-a-control-column-note-whether-is.b0a44ba6`
 
@@ -315,6 +338,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 加一列控制项。记下发行方授权是否被要求、是否已授予，是否存在冻结（freeze）限制，以及相关的余额流转（rippling）设置是什么。未知是有效结果：它表示你需要证据，而不是一个猜出来的默认值。
 - hi: एक नियंत्रण कॉलम जोड़ें। नोट करें कि जारीकर्ता ऑथराइज़ेशन (authorization) ज़रूरी है और दी गई है या नहीं, फ़्रीज़ (freeze) प्रतिबंध हैं या नहीं, और संबंधित रिपल सेटिंग क्या हैं। अज्ञात वैध परिणाम है: इसका अर्थ है साक्ष्य चाहिए, अनुमानित डिफ़ॉल्ट नहीं।
 - ar: أضف عمود تحكم. دوّن ما إذا كان تفويض المُصدِر (authorization) مطلوباً وممنوحاً، وما إذا كانت قيود التجميد (freeze) موجودة، وما إعدادات التمرير (rippling) ذات الصلة. «غير معروف» نتيجة صالحة: تعني أنك تحتاج دليلاً، لا افتراضاً مخمَّناً.
+- sv: Lägg till en kontrollkolumn. Notera om emittentauktorisering krävs och är beviljad, om freeze-begränsningar finns, och vilka relevanta ripple-inställningar som gäller. Okänt är ett giltigt resultat: det betyder att du behöver bevis, inte en gissad standard.
 
 ## `adds-something-new-example-the-amm-a.39d37cbc`
 
@@ -328,6 +352,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 增加新东西。例如：AMM 修正案为 XRPL 增加了自动做市商。它于 2024-03-22 启用。
 - hi: कुछ नया जोड़ती है। उदाहरण: AMM संशोधन ने XRPL में ऑटोमेटेड मार्केट मेकर जोड़े। यह 2024-03-22 को सक्षम हुआ।
 - ar: تضيف شيئاً جديداً. مثال: أضاف تعديل AMM صانعي السوق الآليين إلى XRPL. وقد فُعِّل في 2024-03-22.
+- sv: Lägger till något nytt. Exempel: AMM-amendmentet lade till automatiska marknadsgaranter på XRPL. Det aktiverades 2024-03-22.
 
 ## `amm-fee.8a9bd5c7`
 
@@ -341,6 +366,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: AMM 费用 %
 - hi: AMM फ़ीस %
 - ar: رسم AMM %
+- sv: AMM-avgift %
 
 ## `amms-and-slippage.da4418e3`
 
@@ -354,6 +380,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: AMM 与滑点
 - hi: AMM और स्लिपेज (slippage)
 - ar: AMM والانزلاق (slippage)
+- sv: AMM:er och slippage
 
 ## `an-account-becomes-active-on-ledger.93d4ca9b`
 
@@ -367,6 +394,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 账户收到足够的 $XRP、达到当前准备金（reserve）时，才会在账本上变为活动状态。
 - hi: खाता लेजर पर तब सक्रिय होता है जब उसे वर्तमान रिज़र्व (reserve) पूरा करने जितना $XRP मिलता है।
 - ar: يصبح الحساب نشطاً على السجل عندما يتلقى ما يكفي من $XRP للوفاء بالاحتياطي (reserve) الحالي.
+- sv: Ett konto blir aktivt on-ledger när det tar emot tillräckligt med $XRP för att möta den aktuella reserven.
 
 ## `an-amm-holds-two-assets-in-a-pool-an.45dadf03`
 
@@ -380,6 +408,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: AMM 在一个池中持有两种资产，并根据池内余额为兑换定价。
 - hi: AMM पूल में दो परिसंपत्तियाँ रखता है और स्वैप की कीमत पूल बैलेंस से लगाता है।
 - ar: يحتفظ AMM بأصلين في مجمع ويسعّر المبادلات من أرصدة المجمع.
+- sv: En AMM håller två tillgångar i en pool och prissätter byten utifrån poolens saldon.
 
 ## `an-attempt-to-remove-usable-account.dbb3b496`
 
@@ -393,6 +422,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 试图移除账户可用的签名权限。把它当作永久失去控制权的决定，而不是安全评级。
 - hi: खाते की उपयोगी साइनिंग अथॉरिटी (signing authority) हटाने का प्रयास। इसे नियंत्रण के स्थायी नुकसान का निर्णय मानें, सुरक्षा रेटिंग नहीं।
 - ar: محاولة إزالة سلطة التوقيع (signing) القابلة للاستخدام في الحساب. عاملها كقرار بفقدان التحكم بشكل دائم، لا كتقييم أمان.
+- sv: Ett försök att ta bort användbar signeringsbehörighet för kontot. Behandla det som ett permanent beslut om förlorad kontroll, inte som ett säkerhetsbetyg.
 
 ## `an-explorer-asks-for-a-signature-jus.626777f6`
 
@@ -406,6 +436,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一个账本浏览器（explorer）仅仅为了查看一条公开的信任线（trust line）就要求签名。阅读有必要这样吗？
 - hi: एक एक्सप्लोरर सार्वजनिक ट्रस्ट लाइन (trust line) देखने भर के लिए सिग्नेचर (signature) माँगता है। क्या पढ़ने के लिए यह ज़रूरी है?
 - ar: يطلب مستكشف توقيعاً (signing) لمجرد فحص خط ثقة (trust line) عام. هل ذلك ضروري للقراءة؟
+- sv: En explorer ber om en signatur bara för att granska en publik trust line. Behövs det för att läsa?
 
 ## `an-nft-doesn-t-always-equal-one-owne.12e690f6`
 
@@ -419,6 +450,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一个 NFT 并不总是等于一项所有者准备金对象。XRPL 把 NFT 存放在 NFTokenPage 对象里，每一页可以容纳多个 NFT。不要把单个 NFT 当成单个准备金对象来计数。
 - hi: NFT हमेशा एक मालिक-रिज़र्व (owner reserve) वस्तु के बराबर नहीं होता। XRPL NFT को NFTokenPage वस्तुओं में रखता है, और हर पेज कई NFT रख सकता है। अलग-अलग NFT को अलग रिज़र्व वस्तुएँ न गिनें।
 - ar: لا يساوي NFT دائماً عنصر احتياطي مالك واحد. تخزّن XRPL رموز NFT في عناصر NFTokenPage، ويمكن لكل صفحة أن تحمل عدة NFT. لا تعد كل NFT عنصراً احتياطياً مستقلاً.
+- sv: En NFT motsvarar inte alltid ett ägarreservobjekt. XRPL lagrar NFT:er i NFTokenPage-objekt, och varje sida kan hålla flera NFT:er. Räkna inte enskilda NFT:er som enskilda reservobjekt.
 
 ## `an-xrpl-nft-is-a-unique-on-ledger-to.e0bd5a2f`
 
@@ -432,6 +464,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: XRPL NFT 是一枚独特的账本上代币，带有自己的标识、标志（flags）、发行方、分类码（taxon）、序列号（sequence），以及可选的转让费。
 - hi: XRPL NFT एक अनोखा लेजर-पर टोकन है, जिसकी अपनी पहचान, फ़्लैग (flags), जारीकर्ता (issuer), टैक्सन (taxon), सीक्वेंस (sequence) और वैकल्पिक ट्रांसफ़र फ़ीस होती है।
 - ar: NFT على XRPL رمز فريد على السجل له معرّفه وأعلامه (flags) ومُصدِره (issuer) وتصنيفه (taxon) وتسلسله (sequence) ورسم نقل اختياري.
+- sv: En XRPL-NFT är en unik on-ledger-token med egen identifierare, flaggor, emittent, taxon, sekvens och valfri överföringsavgift.
 
 ## `are-read-only-learning-material-with.acd12af2`
 
@@ -445,6 +478,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1}是只读学习材料，带有虚构示例和本页测验反馈。{s2}是供日后实现演练的另一条账本；其中的测试资产不能支付 Mainnet 的账单。{s3}承载真实资产和真实后果。Devnet 可以包含实验性变更；在那里成功并不说明 Mainnet 可用。不要在实验中复用真实秘密。实现之前，请查看{s4}以及目标修正案（amendment）的实际状态。
 - hi: {s1} काल्पनिक उदाहरणों और स्थानीय क्विज़ फ़ीडबैक वाली केवल-पढ़ने की सीखने की सामग्री हैं। {s2} बाद के कार्यान्वयन अभ्यास के लिए एक अलग लेजर है; इसके परीक्षण एसेट Mainnet के बिल नहीं चुकाते। {s3} असली परिसंपत्तियाँ और परिणाम रखता है। Devnet में प्रयोगात्मक बदलाव हो सकते हैं; वहाँ की सफलता Mainnet पर उपलब्धता स्थापित नहीं करती। प्रयोगों में असली सीक्रेट (secret) दोबारा इस्तेमाल न करें। लागू करने से पहले {s4} और वास्तविक लक्षित संशोधन (amendment) की स्थिति जाँचें।
 - ar: {s1} مادة تعليمية للقراءة فقط بأمثلة خيالية وتغذية راجعة محلية للاختبار. {s2} سجل منفصل للتدرب على التنفيذ لاحقاً؛ وأصوله التجريبية لا تدفع فواتير Mainnet. {s3} يحمل أصولاً حقيقية وعواقب. يمكن أن يتضمن Devnet تغييرات تجريبية؛ والنجاح هناك لا يثبت التوفر على Mainnet. لا تعِد استخدام الأسرار الحقيقية في التجارب. تحقق من {s4} ومن حالة التعديل (amendment) الفعلية للهدف قبل التنفيذ.
+- sv: {s1} är läsbart läromaterial med fiktiva exempel och lokal quizåterkoppling. {s2} är en separat ledger för senare implementationsövning; dess testtillgångar betalar inte Mainnet-räkningar. {s3} bär verkliga tillgångar och konsekvenser. Devnet kan innehålla experimentella ändringar; framgång där bevisar inte tillgänglighet på Mainnet. Återanvänd inte verkliga hemligheter i experiment. Kontrollera {s4} och den faktiska amendment-statusen i målnätverket före implementation.
 
 ## `ask-whether-the-task-needs-a-trust-l.0a67f2fc`
 
@@ -458,6 +492,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 先问这项任务到底需不需要信任线（trust line）。阅读公开记录不需要签名。接收原生 XRP 不需要信任线（trust line）。不要只因为广告把它标成必需，就去添加一项设置。
 - hi: पूछें कि कार्य को ट्रस्ट लाइन (trust line) की ज़रूरत है भी या नहीं। सार्वजनिक रिकॉर्ड पढ़ने के लिए सिग्नेचर (signature) नहीं चाहिए। मूल XRP पाने के लिए ट्रस्ट लाइन नहीं चाहिए। कोई सेटिंग केवल इसलिए न जोड़ें कि विज्ञापन उसे अनिवार्य कहता है।
 - ar: اسأل هل تحتاج المهمة إلى خط ثقة (trust line) أصلاً. قراءة سجل عام لا تحتاج توقيعاً (signing). استلام XRP الأصلي لا يحتاج خط ثقة (trust line). تجنب إضافة إعداد لمجرد أن إعلاناً يصفه بأنه إلزامي.
+- sv: Fråga om uppgiften över huvud taget behöver en trust line. Att läsa en publik post kräver ingen signatur. Att ta emot native XRP kräver ingen trust line. Lägg inte till en inställning bara för att en annons kallar den obligatorisk.
 
 ## `assume-a-leaked-seed-is-permanently.0fc76985`
 
@@ -471,6 +506,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把泄露的种子（seed）视为已经永久失密。
 - hi: मानकर चलें कि लीक हुआ सीड (seed) स्थायी रूप से असुरक्षित हो चुका है।
 - ar: افترض أن البذرة (seed) المسربة مخترقة بشكل دائم.
+- sv: Utgå från att en läckt seed är permanent komprometterad.
 
 ## `authorization-may-be-required-by-an.060da144`
 
@@ -484,6 +520,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在持有人能够持有某种货币之前，发行方可能要求授权（authorization）。冻结（freeze）设置可以限制该资产。余额流转（rippling）可以在支付过程中，跨兼容的信任线（trust line）关系移动价值。No Ripple 设置会影响这些路径；它们不会让代币变得安全，也不会消除发行方风险。更改默认值之前，账户设置和这条线的设置都要检查。
 - hi: ज़रूरी होने पर धारक मुद्रा रख सके, इसके पहले जारीकर्ता ऑथराइज़ेशन (authorization) माँगा जा सकता है। फ़्रीज़ (freeze) सेटिंग परिसंपत्ति को सीमित कर सकती हैं। रिपलिंग (rippling) भुगतान के हिस्से के रूप में संगत ट्रस्ट-लाइन (trust line) संबंधों के पार मूल्य ले जा सकती है। No Ripple सेटिंग तय करती हैं कि वे पथ इस्तेमाल हो सकते हैं या नहीं; वे टोकन को सुरक्षित नहीं बनातीं और जारीकर्ता जोखिम नहीं हटातीं। डिफ़ॉल्ट बदलने से पहले खाता और लाइन दोनों की सेटिंग देखें।
 - ar: قد يشترط المُصدِر (issuer) تفويضاً (authorization) قبل أن يستطيع الحائز حيازة عملته. يمكن لإعدادات التجميد (freeze) أن تقيّد الأصل. يمكن للتمرير (rippling) أن ينقل قيمة عبر علاقات خط ثقة (trust line) متوافقة كجزء من الدفعات. تؤثر إعدادات No Ripple في تلك المسارات؛ وهي لا تجعل الرمز آمناً ولا تزيل مخاطر المُصدِر. راجع إعدادات الحساب والخط معاً قبل تغيير الافتراضات.
+- sv: En emittent kan kräva auktorisering innan en innehavare får hålla dess valuta. Freeze-inställningar kan begränsa tillgången. Rippling kan flytta värde över kompatibla trust-line-relationer som en del av betalningar. No Ripple-inställningar påverkar de vägarna; de gör inte en token säker och tar inte bort emittentrisk. Granska både konto- och linjeinställningar innan du ändrar standardvärden.
 
 ## `before-a-request-exists-write-the-st.eb61acbb`
 
@@ -497,6 +534,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在请求存在之前，先写下所存储的意图：客户/会话、预期动作、需要时的预期签名者、目的地、网络、资产、金额、任何路由标签、到期时间和订单参考。把一个钱包地址打进框里，并不能证明控制权。
 - hi: अनुरोध से पहले संग्रहीत इरादा लिखें: ग्राहक/सत्र, अपेक्षित कार्रवाई, जहाँ ज़रूरी हो अपेक्षित साइनर (signer), गंतव्य, नेटवर्क, परिसंपत्ति, राशि, कोई रूटिंग टैग, समाप्ति और ऑर्डर संदर्भ। बॉक्स में टाइप किया वॉलेट पता नियंत्रण का प्रमाण नहीं है।
 - ar: قبل أن يوجد طلب، اكتب القصد المخزَّن: العميل أو الجلسة، والإجراء المتوقع، والموقّع المتوقع حيث يلزم، والوجهة، والشبكة، والأصل، والمبلغ، وأي وسم توجيه، وانتهاء الصلاحية، ومرجع الطلب. عنوان محفظة يُكتب في مربع ليس برهان سيطرة.
+- sv: Innan en begäran finns, skriv den lagrade avsikten: kund/session, förväntad åtgärd, förväntad signerare där det krävs, destination, nätverk, tillgång, belopp, eventuell routing-tagg, utgång och orderreferens. En plånboksadress som skrivs in i en ruta är inget bevis på kontroll.
 
 ## `bind-the-request-identifier-to-o-17.c97a7290`
 
@@ -510,6 +548,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在后端把请求标识绑定到 O-17。收到通知时，获取载荷（payload）结果并与该记录比较。确认预期的签名者和网络。对于 SignIn，核对已绑定的证明和会话；这里没有一笔可以假装已经收到的支付交易。
 - hi: बैकएंड पर अनुरोध पहचानकर्ता को O-17 से बाँधें। सूचना पर पेलोड (payload) परिणाम लाएँ और उस रिकॉर्ड से तुलना करें। अपेक्षित साइनर (signer) और नेटवर्क की पुष्टि करें। SignIn के लिए बाउंड प्रमाण और सत्र सत्यापित करें; प्राप्त हुआ बताने के लिए कोई भुगतान लेनदेन नहीं है।
 - ar: اربط معرّف الطلب بـ O-17 في الخلفية (backend). عند الإشعار، اجلب نتيجة الحمولة (payload) وقارنها بذلك السجل. أكّد الموقّع المتوقع والشبكة. لـ SignIn تحقق من البرهان المرتبط والجلسة؛ لا توجد معاملة دفع لتدّعي أنها استُلمت.
+- sv: Bind begärans identifierare till O-17 i backend. Vid avisering, hämta payload-resultatet och jämför det med den posten. Bekräfta den förväntade signeraren och nätverket. För SignIn, verifiera det bundna beviset och sessionen; det finns ingen betalningstransaktion att låtsas ha tagits emot.
 
 ## `blackhole-status.60b409e6`
 
@@ -523,6 +562,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 黑洞（blackhole）状态
 - hi: ब्लैकहोल (blackhole) स्थिति
 - ar: حالة الثقب الأسود (blackhole)
+- sv: Blackhole-status
 
 ## `blind-qr.72c0d255`
 
@@ -536,6 +576,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 盲目 QR：
 - hi: ब्लाइंड QR:
 - ar: رمز QR أعمى:
+- sv: (same as English)
 
 ## `blind-signing.3a15e830`
 
@@ -549,6 +590,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 盲目签名：
 - hi: ब्लाइंड साइनिंग (blind signing):
 - ar: توقيع أعمى (signing):
+- sv: Blind signering:
 
 ## `bring-the-project-identity-and-autho.48f611b5`
 
@@ -562,6 +604,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 带上项目身份和权限笔记。这一课不需要钱包。如果以后实现集成，请使用单独的测试环境和当前的官方 Xaman 文档。
 - hi: प्रोजेक्ट पहचान और अथॉरिटी नोट्स लाइए। इस पाठ के लिए वॉलेट की ज़रूरत नहीं। यदि बाद में इंटीग्रेशन लागू करें, तो अलग परीक्षण वातावरण और वर्तमान आधिकारिक Xaman दस्तावेज़ इस्तेमाल करें।
 - ar: أحضر ملاحظات هوية المشروع والسلطة. لا تحتاج محفظة لهذا الدرس. إذا نفذت تكاملاً لاحقاً، استخدم بيئة اختبار منفصلة ووثائق Xaman الرسمية الحالية.
+- sv: Ta med projektets identitets- och behörighetsanteckningar. Du behöver ingen plånbok för den här lektionen. Om du senare implementerar en integration, använd en separat testmiljö och den aktuella officiella Xaman-dokumentationen.
 
 ## `bring-your-asset-specification-from.2de6be48`
 
@@ -575,6 +618,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 带上第 1 课的资产规格。分清公开标识和秘密。你可以用下面的虚构记录完成每一个练习；打开账本浏览器（explorer）是可选的。
 - hi: पाठ 1 से अपना परिसंपत्ति विनिर्देश लाइए। सार्वजनिक पहचानकर्ता और सीक्रेट (secret) का अंतर जानें। नीचे दिए काल्पनिक रिकॉर्ड से हर अभ्यास पूरा हो सकता है; एक्सप्लोरर खोलना वैकल्पिक है।
 - ar: أحضر مواصفة الأصل من الدرس 1. اعرف الفرق بين المعرّف العام والسر. تستطيع إكمال كل تمرين باستخدام السجلات الخيالية أدناه؛ وفتح مستكشف اختياري.
+- sv: Ta med din tillgångsspecifikation från lektion 1. Känn skillnaden mellan en publik identifierare och en hemlighet. Du kan slutföra varje övning med de fiktiva posterna nedan; att öppna en explorer är valfritt.
 
 ## `broker-fees-can-include-an-originati.773654b8`
 
@@ -588,6 +632,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 经纪人的费用可能包括：放款时从本金中扣除的发放费、每次还款的服务费、逾期和提前还款费，以及按利息一定比例收取的管理费。首损资本低于最低额度的经纪人不能收取费用，这些费用会改为计入其首损资本。
 - hi: ब्रोकर की फ़ीस में लोन देते समय मूलधन से ली जाने वाली ओरिजिनेशन फ़ीस, हर भुगतान पर सर्विस फ़ीस, देर से और जल्दी भुगतान की फ़ीस, और मैनेजमेंट फ़ीस शामिल हो सकती है, जो ब्याज का एक प्रतिशत होती है। जिस ब्रोकर की फ़र्स्ट-लॉस पूँजी न्यूनतम से कम है, वह फ़ीस नहीं ले सकता। फ़ीस उसकी कवर में जुड़ जाती है।
 - ar: قد تشمل رسوم الوسيط رسوم إنشاء تُقتطع من أصل المبلغ عند منح القرض، ورسوم خدمة على كل دفعة، ورسوماً على الدفع المتأخر والمبكر، ورسوم إدارة هي نسبة من الفائدة. والوسيط الذي يقل رأس مال الخسارة الأولى لديه عن الحد الأدنى لا يمكنه تلقي الرسوم، بل تُضاف إلى غطائه.
+- sv: Brokeravgifter kan omfatta en uppläggningsavgift som tas från kapitalbeloppet när lånet ges, en serviceavgift på varje betalning, avgifter för sen och tidig betalning, och en förvaltningsavgift som är en procentandel av räntan. En broker vars first-loss-kapital ligger under minimum kan inte ta emot avgifter. De läggs i stället till dess täckning.
 
 ## `burn.b96d6af1`
 
@@ -601,6 +646,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 销毁（burn）
 - hi: बर्न (burn)
 - ar: حرق (burn)
+- sv: (same as English)
 
 ## `can-a-seed-be-reset.4e3ce397`
 
@@ -614,6 +660,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 种子（seed）可以重置吗？
 - hi: क्या सीड (seed) रीसेट हो सकता है?
 - ar: هل يمكن إعادة تعيين البذرة (seed)؟
+- sv: Kan en seed återställas?
 
 ## `can-an-issuer-freeze-native-xrp-usin.99e811b3`
 
@@ -627,6 +674,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 发行方能否用它的代币冻结（freeze）控制来冻结原生 XRP？
 - hi: क्या जारीकर्ता (issuer) अपने टोकन फ़्रीज़ (freeze) नियंत्रणों से मूल XRP फ़्रीज़ कर सकता है?
 - ar: هل يستطيع مُصدِر (issuer) تجميد (freeze) XRP الأصلي باستخدام ضوابط تجميد رموزه؟
+- sv: Kan en emittent frysa native XRP med sina token-freeze-kontroller?
 
 ## `charges-the-broker-can-set-such-as-a.d44f5ddb`
 
@@ -640,6 +688,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 经纪人可以设定的收费，例如每次还款的服务费或逾期费。
 - hi: ब्रोकर द्वारा तय किए जा सकने वाले शुल्क, जैसे हर भुगतान पर सर्विस फ़ीस या देर से भुगतान की फ़ीस।
 - ar: مبالغ يمكن للوسيط تحديدها، مثل رسوم خدمة على كل دفعة أو رسوم على الدفع المتأخر.
+- sv: Avgifter som brokern kan sätta, till exempel en serviceavgift på varje betalning eller en avgift för sen betalning.
 
 ## `check-burn-transfer-and-uri-mutation.fe95a3bd`
 
@@ -653,6 +702,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 检查销毁（burn）、转让和 URI 变更权限；把不确定写下来，而不是假设默认值。
 - hi: बर्न (burn), ट्रांसफ़र और URI-परिवर्तन की अनुमतियाँ जाँचें; डिफ़ॉल्ट मानने के बजाय अनिश्चितता लिखें।
 - ar: تحقق من صلاحيات الحرق (burn) والنقل وتغيير URI؛ واكتب عدم اليقين بدل افتراض القيم الافتراضية.
+- sv: Kontrollera behörigheter för burn, överföring och URI-ändring; skriv ned osäkerhet i stället för att anta standardvärden.
 
 ## `check-delegated-permissions-too.d6011765`
 
@@ -666,6 +716,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 也要检查已委托的权限
 - hi: डेलिगेटेड (delegated) अनुमतियाँ भी जाँचें
 - ar: تحقق من الصلاحيات المفوضة أيضاً
+- sv: Kontrollera delegerade behörigheter också
 
 ## `choose-a-publicly-viewable-example-a.976801e6`
 
@@ -679,6 +730,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 选一个可以公开查看的例子，在不连接钱包的情况下找到它的 NFTokenID、发行方、所有者和分类码（taxon）。
 - hi: सार्वजनिक रूप से दिखने वाला उदाहरण चुनें और वॉलेट जोड़े बिना उसका NFTokenID, जारीकर्ता (issuer), मालिक और टैक्सन (taxon) ढूँढें।
 - ar: اختر مثالاً يمكن عرضه علناً وحدد NFTokenID والمُصدِر (issuer) والمالك والتصنيف (taxon) من غير وصل محفظة.
+- sv: Välj ett publikt visningsbart exempel och hitta dess NFTokenID, emittent, ägare och taxon utan att ansluta en plånbok.
 
 ## `choose-the-asset-model-on-paper-inte.54d58c47`
 
@@ -692,6 +744,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在纸上选择资产模型：可互换的积分指向同质化代币；一件可单独识别的会员收藏品指向 NFT。为本练习记录经典的信任线（trust line）代币。MPTs 是另一种标准，不是同一套设置的另一个名字。
 - hi: कागज़ पर परिसंपत्ति मॉडल चुनें: अदला-बदली योग्य क्रेडिट फ़ंजिबल (fungible) टोकन सुझाते हैं; अलग पहचान वाली एक सदस्यता संग्रहणीय वस्तु NFT सुझाती है। इस अभ्यास के लिए क्लासिक ट्रस्ट-लाइन (trust line) टोकन दर्ज करें। MPTs एक और मानक हैं, उसी सेटअप का दूसरा नाम नहीं।
 - ar: اختر نموذج الأصل على الورق: الأرصدة القابلة للتبادل توحي برمز قابل للاستبدال (fungible)؛ ومقتنى عضوية واحد يمكن تمييزه يوحي بـ NFT. سجّل رمز خط الثقة (trust line) الكلاسيكي لهذا التمرين. MPTs معيار آخر، وليست اسماً مختلفاً للإعداد نفسه.
+- sv: Välj tillgångsmodellen på papper: utbytbara krediter tyder på en fungibel token; ett separat identifierbart medlemskapssamlarobjekt tyder på en NFT. Anteckna klassisk trust-line-token för den här övningen. MPT:er är en annan standard, inte ett annat namn för samma uppsättning.
 
 ## `compare-against-the-intended-identit.e3f280f0`
 
@@ -705,6 +758,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 对照预期的身份和政策。在需要账户控制的地方拒绝错误的签名者；不要悄悄改标订单所有者。
 - hi: इच्छित पहचान और नीति से तुलना करें। जहाँ खाता नियंत्रण ज़रूरी हो, गलत साइनर (signer) को अस्वीकार करें; ऑर्डर मालिक का लेबल चुपचाप न बदलें।
 - ar: قارن بالهوية والسياسة المقصودتين. ارفض موقّعاً خاطئاً حيث يلزم التحكم في الحساب؛ ولا تعِد تسمية مالك الطلب بصمت.
+- sv: Jämför mot den avsedda identiteten och policyn. Avvisa en felaktig signerare där kontokontroll krävs; byt inte tyst etikett på orderägaren.
 
 ## `create-a-failure-table-with-input-ex.2a93267d`
 
@@ -718,6 +772,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 做一张失败表，包含输入、预期的用户消息、存储状态和恢复。纳入拒绝、错误的签名者/网络/资产/接收方、交付不足、请求过期、网络中断、重复回调、重启和陈旧数据。对每一项写明绝不能发生的事：没有虚假收据、没有重复授予权益、没有静默的第二笔支付。
 - hi: इनपुट, अपेक्षित उपयोगकर्ता संदेश, संग्रहीत अवस्था और रिकवरी वाली विफलता तालिका बनाएँ। अस्वीकृति, गलत साइनर (signer)/नेटवर्क/परिसंपत्ति/प्राप्तकर्ता, अपर्याप्त डिलीवरी, अनुरोध समाप्ति, नेटवर्क रुकावट, दोहरा कॉलबैक (callback), रीस्टार्ट और पुराना डेटा शामिल करें। हर एक के लिए लिखें कि क्या कभी नहीं होना चाहिए: झूठी रसीद नहीं, दोहरी हकदारी नहीं, या चुप दूसरा भुगतान नहीं।
 - ar: أنشئ جدول فشل فيه المدخل ورسالة المستخدم المتوقعة والحالة المخزَّنة والاستعادة. أدرج الرفض، والموقّع أو الشبكة أو الأصل أو المستلم الخاطئ، والتسليم غير الكافي، وانتهاء الطلب، وانقطاع الشبكة، والإشعار الراجع (callback) المكرر، وإعادة التشغيل، والبيانات القديمة. لكل منها، اذكر ما يجب ألا يحدث أبداً: لا إيصال كاذب، ولا استحقاق مكرر، ولا دفعة ثانية صامتة.
+- sv: Skapa en feltabell med indata, förväntat användarmeddelande, lagrat tillstånd och återställning. Ta med avvisning, fel signerare/nätverk/tillgång/mottagare, otillräcklig leverans, utgången begäran, nätverksavbrott, duplicerad callback, omstart och inaktuell data. För varje, ange vad som aldrig får hända: inget falskt kvitto, ingen dubbel rättighet och ingen tyst andra betalning.
 
 ## `create-trustline.c92ac803`
 
@@ -731,6 +786,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 创建信任线（trust line）
 - hi: ट्रस्टलाइन बनाएँ (trustline)
 - ar: إنشاء خط ثقة (trust line)
+- sv: Skapa trustline
 
 ## `creating-a-trustline-is-permission-t.6a7a834b`
 
@@ -744,6 +800,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 创建信任线（trust line）是持有一种资产的许可。它不是背书、投资保证或安全审查。
 - hi: ट्रस्टलाइन (trustline) बनाना परिसंपत्ति रखने की अनुमति है। यह समर्थन, निवेश गारंटी या सुरक्षा समीक्षा नहीं है।
 - ar: إنشاء خط الثقة (trust line) إذن بحيازة أصل. ليس تزكية، ولا ضماناً استثمارياً، ولا مراجعة أمنية.
+- sv: Att skapa en trustline är tillstånd att hålla en tillgång. Det är inte ett godkännande, en investeringsgaranti eller en säkerhetsgranskning.
 
 ## `creation-does-not-create-buyers-a-ma.30fb7d14`
 
@@ -757,6 +814,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 创建本身不会带来买家、市场价格或赎回资金。检查实际的市场深度和已公布的赎回条款；绝不要把没有支撑的价格说成有保证的价值。
 - hi: बनाने से खरीदार, बाज़ार कीमत या रिडेम्पशन (redemption) निधि नहीं बनते। वास्तविक बाज़ार गहराई और प्रकाशित रिडेम्पशन शर्तें देखें; असमर्थित कीमत को कभी गारंटीशुदा मूल्य न बताएँ।
 - ar: الإنشاء لا يخلق مشترين ولا سعراً سوقياً ولا أموال استرداد (redemption). افحص عمق السوق الفعلي وشروط الاسترداد المنشورة؛ ولا تصف أبداً سعراً غير مدعوم بأنه قيمة مضمونة.
+- sv: Skapande skapar inte köpare, ett marknadspris eller inlösenmedel. Granska faktiskt marknadsdjup och publicerade inlösenvillkor; beskriv aldrig ett ostött pris som garanterat värde.
 
 ## `currency-code-issuer-supply-trustlin.090f0f84`
 
@@ -770,6 +828,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 货币代码、发行方、供应量、信任线（trust line）和控制。
 - hi: मुद्रा कोड, जारीकर्ता (issuer), आपूर्ति, ट्रस्टलाइन (trustline) और नियंत्रण।
 - ar: رمز العملة، والمُصدِر (issuer)، والمعروض، وخطوط الثقة (trust line)، والضوابط.
+- sv: Valutakod, emittent, utbud, trustlines och kontroller.
 
 ## `current-reserve-rules.57f361c2`
 
@@ -783,6 +842,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 当前准备金（reserve）规则
 - hi: वर्तमान रिज़र्व (reserve) नियम
 - ar: قواعد الاحتياطي (reserve) الحالية
+- sv: Aktuella reservregler
 
 ## `definitions.reserve.many`
 
@@ -796,6 +856,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 1 $XRP 基础准备金 + {objects} 个自有对象 × 0.2 $XRP。
 - hi: 1 $XRP आधार रिज़र्व (base reserve) + {objects} स्वामित्व वाली वस्तुएँ × 0.2 $XRP.
 - ar: احتياطي أساسي 1 $XRP + {objects} عناصر مملوكة × 0.2 $XRP.
+- sv: 1 $XRP basreserv + {objects} ägda objekt × 0.2 $XRP.
 
 ## `definitions.reserve.one`
 
@@ -809,6 +870,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 1 $XRP 基础准备金 + {objects} 个自有对象 × 0.2 $XRP。
 - hi: 1 $XRP आधार रिज़र्व (base reserve) + {objects} स्वामित्व वाली वस्तु × 0.2 $XRP.
 - ar: احتياطي أساسي 1 $XRP + {objects} عنصر مملوك × 0.2 $XRP.
+- sv: 1 $XRP basreserv + {objects} ägt objekt × 0.2 $XRP.
 
 ## `definitions.trust.active`
 
@@ -822,6 +884,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）已激活。这个钱包现在可以持有该发行方的 TOKEN 资产，受其限额和设置约束。
 - hi: ट्रस्टलाइन (trustline) सक्रिय। यह वॉलेट अब इस जारीकर्ता (issuer) की TOKEN परिसंपत्ति रख सकता है, उसकी लिमिट (limit) और सेटिंग के अधीन।
 - ar: خط الثقة (trust line) نشط. تستطيع هذه المحفظة الآن حيازة أصل TOKEN التابع لهذا المُصدِر (issuer)، ضمن حده وإعداداته.
+- sv: Trustline aktiv. Den här plånboken kan nu hålla den här emittentens TOKEN-tillgång, med förbehåll för dess limit och inställningar.
 
 ## `definitions.trust.create`
 
@@ -835,6 +898,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 创建信任线（trust line）
 - hi: ट्रस्टलाइन बनाएँ (trustline)
 - ar: إنشاء خط ثقة (trust line)
+- sv: Skapa Trustline
 
 ## `definitions.trust.inactive`
 
@@ -848,6 +912,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 不存在信任线（trust line）。这个钱包不能持有该发行方的 TOKEN 资产。
 - hi: कोई ट्रस्टलाइन (trustline) मौजूद नहीं। यह वॉलेट इस जारीकर्ता (issuer) की TOKEN परिसंपत्ति नहीं रख सकता।
 - ar: لا يوجد خط ثقة (trust line). لا تستطيع هذه المحفظة حيازة أصل TOKEN التابع لهذا المُصدِر (issuer).
+- sv: Ingen trustline finns. Den här plånboken kan inte hålla den här emittentens TOKEN-tillgång.
 
 ## `definitions.trust.remove`
 
@@ -861,6 +926,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 移除信任线（trust line）
 - hi: ट्रस्टलाइन हटाएँ (trustline)
 - ar: إزالة خط الثقة (trust line)
+- sv: Ta bort Trustline
 
 ## `destination-tag.d07f561a`
 
@@ -874,6 +940,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 目的地标签（destination tag）
 - hi: डेस्टिनेशन टैग (destination tag)
 - ar: وسم الوجهة (destination tag)
+- sv: (same as English)
 
 ## `destination-tags-and-memos.2178c264`
 
@@ -887,6 +954,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 目的地标签（destination tag）与备注（memo）
 - hi: डेस्टिनेशन टैग (destination tag) और मेमो (memo)
 - ar: أوسمة الوجهة (destination tag) والمذكرات (memo)
+- sv: Destination tags och memos
 
 ## `dex-amm.22b33553`
 
@@ -900,6 +968,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: (same as English)
 - hi: (same as English)
 - ar: (same as English)
+- sv: (same as English)
 
 ## `dex-offers-and-amms.93651ac8`
 
@@ -913,6 +982,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: DEX、挂单（offer）与 AMM
 - hi: DEX, ऑफ़र (offer) और AMM
 - ar: DEX والعروض (offer) وAMM
+- sv: DEX, erbjudanden och AMM:er
 
 ## `distinguish-balance-limit-controls-a.e936c1d1`
 
@@ -926,6 +996,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1}区分余额、限额、控制与准备金（reserve）。
 - hi: {s1} बैलेंस, लिमिट (limit), नियंत्रण और रिज़र्व (reserve) अलग पहचानें।
 - ar: {s1} ميّز الرصيد والحد والضوابط والاحتياطيات (reserve).
+- sv: {s1} skilj saldo, limit, kontroller och reserver åt.
 
 ## `do-you-need-a-trust-line-to-receive.e5034039`
 
@@ -939,6 +1010,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 接收原生 XRP 需要信任线（trust line）吗？
 - hi: मूल XRP पाने के लिए क्या ट्रस्ट लाइन (trust line) चाहिए?
 - ar: هل تحتاج خط ثقة (trust line) لاستلام XRP الأصلي؟
+- sv: Behöver du en trust line för att ta emot native XRP?
 
 ## `does-a-trustline-prove-safety.e60fa2c6`
 
@@ -952,6 +1024,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）能证明安全吗？
 - hi: क्या ट्रस्टलाइन (trustline) सुरक्षा साबित करती है?
 - ar: هل يثبت خط الثقة (trust line) الأمان؟
+- sv: Bevisar en trustline säkerhet?
 
 ## `does-changing-an-app-password-fix-a.002dd115`
 
@@ -965,6 +1038,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 更改应用密码能修复已泄露的种子（seed）吗？
 - hi: क्या ऐप का पासवर्ड बदलने से लीक हुआ सीड (seed) ठीक हो जाता है?
 - ar: هل يصلح تغيير كلمة مرور التطبيق بذرة (seed) مسربة؟
+- sv: Åtgärdar ett ändrat applösenord en läckt seed?
 
 ## `does-disabling-master-signing-disabl.02780c47`
 
@@ -978,6 +1052,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 禁用主密钥签名，也会禁用常规密钥（regular key）吗？
 - hi: क्या मास्टर साइनिंग (master signing) बंद करने से रेगुलर की (regular key) भी बंद हो जाती है?
 - ar: هل تعطيل التوقيع بالمفتاح الرئيسي (master key) يعطّل المفتاح العادي (regular key) أيضاً؟
+- sv: Inaktiverar avstängd mastersignering också en regular key?
 
 ## `does-freezing-an-issued-token-mean-t.021d0f68`
 
@@ -991,6 +1066,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 冻结（freeze）一枚发行代币，是否意味着发行方可以冻结持有人的原生 XRP？
 - hi: क्या जारी टोकन को फ़्रीज़ (freeze) करने का अर्थ है कि जारीकर्ता (issuer) धारक का मूल XRP फ़्रीज़ कर सकता है?
 - ar: هل يعني تجميد (freeze) رمز مُصدَر أن المُصدِر (issuer) يستطيع تجميد XRP الأصلي لدى الحائز؟
+- sv: Betyder frysning av en emitterad token att emittenten kan frysa innehavarens native XRP?
 
 ## `draw-a-box-for-each-account-from-les.ad557ea8`
 
@@ -1004,6 +1080,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 为第 1 课的每个账户画一个框。每个框下分别列出已启用的主密钥签名、常规密钥（regular key）和签名者列表（signer list）途径。如果公开记录回答不了某个问题，就写上未知；不要为了完成这张图去索取任何人的秘密。
 - hi: पाठ 1 के हर खाते के लिए एक बॉक्स बनाएँ। हर एक के नीचे चालू मास्टर साइनिंग (master signing), रेगुलर की (regular key) और साइनर-लिस्ट (signer list) मार्ग अलग-अलग लिखें। यदि सार्वजनिक रिकॉर्ड प्रश्न का उत्तर न दे तो अज्ञात जोड़ें; नक्शा पूरा करने के लिए किसी का सीक्रेट (secret) न माँगें।
 - ar: ارسم مربعاً لكل حساب من الدرس 1. تحت كل منها، اذكر بشكل منفصل التوقيع بالمفتاح الرئيسي (master key) المفعّل، والمفتاح العادي (regular key)، ومسار قائمة الموقّعين (signer list). أضف «غير معروف» إذا لم يجب السجل العام عن سؤال؛ ولا تطلب سر أي شخص لإكمال الخريطة.
+- sv: Rita en ruta för varje konto från lektion 1. Under varje, lista aktiverad mastersignering, regular key och signer-list-väg separat. Lägg till okänt om den publika posten inte besvarar en fråga; be inte om någons hemlighet för att slutföra kartan.
 
 ## `each-loan-sets-its-principal-interes.f5bf8de0`
 
@@ -1017,6 +1094,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 每笔贷款事先确定本金、利率、还款计划、费用和宽限期。
 - hi: हर लोन पहले से अपना मूलधन, ब्याज दर, भुगतान शेड्यूल, फ़ीस और ग्रेस पीरियड तय करता है।
 - ar: يحدد كل قرض مسبقاً أصل المبلغ وسعر الفائدة وجدول السداد والرسوم وفترة السماح.
+- sv: Varje lån sätter kapitalbelopp, ränta, betalningsplan, avgifter och respitperiod i förväg.
 
 ## `each-payment-is-split-into-principal.7531ec70`
 
@@ -1030,6 +1108,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 每次还款分为本金、利息和费用。
 - hi: हर भुगतान मूलधन, ब्याज और फ़ीस में बँटता है।
 - ar: تُقسَّم كل دفعة إلى أصل المبلغ والفائدة والرسوم.
+- sv: Varje betalning delas upp i kapital, ränta och avgifter.
 
 ## `estimate-the-reserve-for-a-simple-ac.4984109c`
 
@@ -1043,6 +1122,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 估算一个简单账户的准备金（reserve）。实际的所有权和准备金行为可以因对象类型而不同。
 - hi: एक साधारण खाते का रिज़र्व (reserve) अनुमान लगाएँ। वास्तविक स्वामित्व और रिज़र्व व्यवहार वस्तु के प्रकार के अनुसार बदल सकता है।
 - ar: قدّر الاحتياطي (reserve) لحساب بسيط. الملكية الفعلية وسلوك الاحتياطي قد يختلفان حسب نوع العنصر.
+- sv: Uppskatta reserven för ett enkelt konto. Faktiskt ägande och reservbeteende kan variera efter objekttyp.
 
 ## `every-displayed-xrp-is-spendable-som.2dedfbaa`
 
@@ -1056,6 +1136,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1} 显示出来的每一笔 $XRP 都可以花。{br2}{s3}有一部分可能是账户准备金和所有者准备金所需要的。
 - hi: {s1} दिखाया गया हर $XRP खर्च किया जा सकता है।{br2}{s3} कुछ खाता और ओनर रिज़र्व (owner reserve) के लिए ज़रूरी हो सकता है।
 - ar: {s1} كل $XRP معروض قابل للإنفاق.{br2}{s3} قد يُلزم بعضه لاحتياطي الحساب واحتياطي المالك (reserve).
+- sv: {s1} Varje visad $XRP går att spendera.{br2}{s3} En del kan krävas för konto- och ägarreserver.
 
 ## `every-number-here-is-a-made-up-examp.7b5dde92`
 
@@ -1069,6 +1150,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 这里的所有数字都是用一种通用代币编出来的示例，取自 xrpl.org 上的计算示例。本例中不收取任何费用。
 - hi: यहाँ हर आँकड़ा एक सामान्य टोकन में बनाया गया काल्पनिक उदाहरण है, जो xrpl.org के हल किए गए उदाहरण से लिया गया है। इस उदाहरण में कोई फ़ीस नहीं ली जाती।
 - ar: كل رقم هنا مثال مُختلق بتوكن عام، مأخوذ من المثال المحلول على xrpl.org. لا تُفرض أي رسوم في هذا المثال.
+- sv: Varje siffra här är ett påhittat exempel i en generisk token, hämtat från det genomarbetade exemplet på xrpl.org. Inga avgifter tas ut i det här exemplet.
 
 ## `explain-why-xrp-needs-no-trust-line.ce59177b`
 
@@ -1082,6 +1164,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 说明为什么 XRP 不需要信任线（trust line），以及为什么单靠代码并不够。
 - hi: समझाएँ कि XRP को ट्रस्ट लाइन (trust line) क्यों नहीं चाहिए और अकेला टिकर क्यों अपर्याप्त है।
 - ar: اشرح لماذا لا يحتاج XRP إلى خط ثقة (trust line) ولماذا لا يكفي الرمز المختصر (ticker) وحده.
+- sv: Förklara varför XRP inte behöver någon trust line och varför en ticker ensam inte räcker.
 
 ## `explain-your-answer-without-looking.0a3835d8`
 
@@ -1095,6 +1178,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 先不看已做好的示例，说明你的答案，然后再对照。如果你是猜的，就回到相关小节。勾选框和测验反馈只留在这一页；项目笔记请你自己保存。
 - hi: हल उदाहरण देखे बिना अपना उत्तर समझाएँ, फिर तुलना करें। यदि अनुमान लगाया, तो संबंधित भाग फिर पढ़ें। चेकबॉक्स और क्विज़ फ़ीडबैक केवल इस पृष्ठ पर रहते हैं; अपने प्रोजेक्ट नोट्स स्वयं रखें।
 - ar: اشرح إجابتك من غير النظر إلى المثال المحلول، ثم قارن. إذا خمّنت، عُد إلى القسم المناسب. مربعات التحديد وتغذية الاختبار تبقى في هذه الصفحة فقط؛ واحتفظ بملاحظات مشروعك بنفسك.
+- sv: Förklara ditt svar utan att titta på det genomarbetade exemplet, och jämför sedan. Om du gissade, gå tillbaka till det relevanta avsnittet. Kryssrutorna och quizåterkopplingen stannar bara på den här sidan; spara dina projektanteckningar själv.
 
 ## `family-access-planning-and-ledger-si.553a225c`
 
@@ -1108,6 +1192,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 家庭访问安排和账本签名权限是不同的层；两层都要记录，但不要暴露秘密。
 - hi: परिवार की पहुँच की योजना और लेजर साइनिंग अथॉरिटी (signing authority) अलग परतें हैं; सीक्रेट (secret) खोले बिना दोनों लिखें।
 - ar: تخطيط وصول العائلة وسلطة التوقيع (signing) على السجل طبقتان مختلفتان؛ وثّق الاثنتين من غير كشف الأسرار.
+- sv: Planering av familjeåtkomst och ledger-signeringsbehörighet är olika lager; dokumentera båda utan att exponera hemligheter.
 
 ## `fee.c6e89c9c`
 
@@ -1121,6 +1206,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 费用
 - hi: फ़ीस (fee)
 - ar: الرسم
+- sv: Avgift
 
 ## `fees.72abbc92`
 
@@ -1134,6 +1220,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 费用
 - hi: फ़ीस
 - ar: الرسوم
+- sv: Avgifter
 
 ## `fictional-issuer-a-has-master-signin.286a3096`
 
@@ -1147,6 +1234,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 虚构的 Issuer A 已禁用主密钥签名，指定了一把常规密钥（regular key），并有一份三人签名者列表（signer list），每人权重为 1，签名权重门槛（quorum）为 2。这是一个检查示例，不是建议的配置。
 - hi: काल्पनिक Issuer A में मास्टर साइनिंग (master signing) बंद है, एक रेगुलर की (regular key) नियत है, और तीन लोगों की साइनर लिस्ट (signer list) है जिनमें प्रत्येक का वेट एक और कोरम (quorum) दो है। यह जाँच का उदाहरण है, सुझाई गई कॉन्फ़िगरेशन नहीं।
 - ar: لدى Issuer A الخيالي توقيع بالمفتاح الرئيسي (master key) معطّل، ومفتاح عادي (regular key) معيَّن، وقائمة موقّعين (signer list) من ثلاثة أشخاص بوزن واحد لكل منهم ونصاب (quorum) اثنين. هذا مثال فحص، لا إعداداً مقترحاً.
+- sv: Fiktiva Issuer A har mastersignering inaktiverad, en regular key tilldelad och en signer list med tre personer med vikt ett vardera och quorum två. Detta är ett granskningsexempel, inte en föreslagen konfiguration.
 
 ## `first-check-the-network-and-exact-as.aadd4c6c`
 
@@ -1160,6 +1248,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 先检查网络和确切的资产身份。能否在界面里显示，和账本上是否存在，是两回事。不要为了让 Logo 出现而反复创建信任线（trust line），或把钱发出去。
 - hi: पहले नेटवर्क और सटीक परिसंपत्ति पहचान जाँचें। प्रदर्शन समर्थन और लेजर पर मौजूदगी अलग बातें हैं। लोगो दिखाने के लिए बार-बार ट्रस्ट लाइन (trust line) न बनाएँ और पैसा न भेजें।
 - ar: تحقق أولاً من الشبكة وهوية الأصل بالضبط. دعم العرض والوجود على السجل أمران مختلفان. لا تنشئ خطوط ثقة (trust line) متكررة ولا ترسل مالاً ليظهر شعار.
+- sv: Kontrollera först nätverket och den exakta tillgångsidentiteten. Stöd för visning och existens i ledger är olika saker. Skapa inte upprepade trust lines och skicka inte pengar för att få en logotyp att synas.
 
 ## `flags-uri-taxon-offers-transfer-fees.f3d2bfe9`
 
@@ -1173,6 +1262,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 标志（flags）、URI、分类码（taxon）、挂单（offer）、转让费和生命周期。
 - hi: फ़्लैग (flags), URI, टैक्सन (taxon), ऑफ़र (offer), ट्रांसफ़र फ़ीस और जीवनचक्र।
 - ar: الأعلام (flags)، وURI، والتصنيف (taxon)، والعروض (offer)، ورسوم النقل، ودورة الحياة.
+- sv: Flaggor, URI, taxon, erbjudanden, överföringsavgifter och livscykel.
 
 ## `follow-a-fictional-neighborhood-club.3379ae6e`
 
@@ -1186,6 +1276,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 跟随一家虚构的邻里俱乐部，从工坊积分到一件收藏品，再到预约流程。每一课都有定义、一份引导式纸面工作表、一个已做好的决定、常见错误和带解释的问题。先读这一课，在核对答案之前试做工作表，并留下那一页笔记。这里没有账户、分数证书或保存的学习档案。
 - hi: एक काल्पनिक मोहल्ले के क्लब को वर्कशॉप क्रेडिट से संग्रहणीय वस्तु और बुकिंग प्रवाह तक देखें। हर पाठ में परिभाषाएँ, निर्देशित कागज़ी वर्कशीट, हल निर्णय, आम गलतियाँ और स्पष्टीकरण वाले प्रश्न हैं। पाठ पढ़ें, उत्तर देखने से पहले वर्कशीट करें, और नोट्स का वह पृष्ठ रखें। कोई खाता, अंक प्रमाणपत्र या सहेजी सीखने की प्रोफ़ाइल नहीं है।
 - ar: تابع نادياً خيالياً في الحي من أرصدة الورشة إلى مقتنى ومسار حجز. يحتوي كل درس على تعريفات وورقة عمل ورقية موجهة وقرار محلول وأخطاء شائعة وأسئلة مع شروح. اقرأ الدرس، وحاول الورقة قبل التحقق من الجواب، واحتفظ بصفحة الملاحظات الناتجة. لا يوجد حساب ولا شهادة درجات ولا ملف تعلم محفوظ.
+- sv: Följ en fiktiv grannskapsklubb från verkstadskrediter till ett samlarobjekt och ett bokningsflöde. Varje lektion innehåller definitioner, ett guidat pappersarbetsblad, ett genomarbetat beslut, vanliga misstag och frågor med förklaringar. Läs lektionen, försök med arbetsbladet innan du kontrollerar svaret, och spara den resulterande sidan med anteckningar. Det finns inget konto, inget poängintyg och ingen sparad lärprofil.
 
 ## `footer.rights`
 
@@ -1199,6 +1290,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: © 2026 House of Cauliman。保留所有权利。
 - hi: © 2026 House of Cauliman. सर्वाधिकार सुरक्षित।
 - ar: © 2026 House of Cauliman. جميع الحقوق محفوظة.
+- sv: © 2026 House of Cauliman. Alla rättigheter förbehållna.
 
 ## `for-payments-compare-recipient-asset.6a526a68`
 
@@ -1212,6 +1304,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 对于支付，把接收方、资产身份、交付金额，以及任何必需的目的地标签（destination tag）/参考，与所存储的意图比较。部分支付使请求金额不能安全地当作收据：请检查元数据中的 delivered_amount。一笔交易只记录一次，这样重复的回调（callback）不能再次授予权益。未知或拿不到的账本证据保持待定。
 - hi: भुगतान के लिए प्राप्तकर्ता, परिसंपत्ति पहचान, डिलीवर राशि और कोई ज़रूरी डेस्टिनेशन टैग (destination tag)/संदर्भ संग्रहीत इरादे से तुलना करें। आंशिक भुगतान माँगी गई राशि को रसीद के रूप में असुरक्षित बनाते हैं: मेटाडेटा में delivered_amount देखें। लेनदेन एक बार दर्ज करें ताकि दोहरा कॉलबैक (callback) दूसरी हकदारी न दे। अज्ञात या अनुपलब्ध लेजर साक्ष्य लंबित रहता है।
 - ar: للدفعات، قارن المستلم وهوية الأصل والمبلغ المسلَّم وأي وسم وجهة (destination tag) أو مرجع مطلوب بالقصد المخزَّن. الدفعات الجزئية (partial payment) تجعل المبلغ المطلوب غير آمن كإيصال: افحص delivered_amount في البيانات الوصفية (metadata). سجّل المعاملة مرة واحدة حتى لا يمنح إشعار راجع (callback) متكرر استحقاقاً ثانياً. دليل السجل المجهول أو غير المتاح يبقى معلقاً.
+- sv: För betalningar, jämför mottagare, tillgångsidentitet, levererat belopp och eventuell obligatorisk destination tag/referens med den lagrade avsikten. Delbetalningar gör det begärda beloppet osäkert som kvitto: granska delivered_amount i metadata. Registrera en transaktion en gång så att en upprepad callback inte kan ge en andra rättighet. Okänt eller otillgängligt ledger-bevis förblir väntande.
 
 ## `for-the-signer-list-route-calculate.3ed3575f`
 
@@ -1225,6 +1318,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 对于签名者列表（signer list）这条途径，算出任意两位权重为 1 的签名者可以达到权重门槛 2，而一位则不能。现在圈出常规密钥（regular key）途径：它是一条替代的签名途径。只要另一条单密钥途径还在，即使签名者列表要求两人签名，也不能保证每笔交易都由两个人控制。
 - hi: साइनर-लिस्ट (signer list) मार्ग के लिए गणना करें कि वेट-एक वाले कोई भी दो साइनर (signer) कोरम (quorum) दो तक पहुँचते हैं, एक नहीं। अब रेगुलर-की (regular key) मार्ग पर घेरा लगाएँ: वह वैकल्पिक साइनिंग (signing) मार्ग है। जब अलग एकल-की (single-key) मार्ग बचा हो, तो दो लोगों की साइनर लिस्ट हर लेनदेन पर दो लोगों का नियंत्रण बाध्य नहीं करती।
 - ar: لمسار قائمة الموقّعين (signer list)، احسب أن أي موقّعين بوزن واحد يبلغان النصاب (quorum) اثنين، بينما واحد لا يبلغه. الآن ضع دائرة على مسار المفتاح العادي (regular key): إنه مسار توقيع (signing) بديل. قائمة موقّعين من شخصين لا تفرض تحكم شخصين في كل معاملة ما دام مسار مفتاح واحد منفصل قائماً.
+- sv: För signer-list-vägen, räkna ut att vilka två signerare med vikt ett som helst når quorum två, medan en inte gör det. Ringa nu in regular-key-vägen: den är en alternativ signeringsväg. En signer list med två personer tvingar inte fram tvåpersonerskontroll över varje transaktion medan en separat envägsnyckel finns kvar.
 
 ## `freeze-controls.8523f760`
 
@@ -1238,6 +1332,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 冻结（freeze）控制
 - hi: फ़्रीज़ (freeze) नियंत्रण
 - ar: ضوابط التجميد (freeze)
+- sv: Freeze-kontroller
 
 ## `freeze-is-described-as-destroying-to.9896b013`
 
@@ -1251,6 +1346,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 冻结（freeze）被说成是在销毁代币
 - hi: फ़्रीज़ (freeze) को टोकन नष्ट करने के रूप में बताया गया है
 - ar: يُوصَف التجميد (freeze) بأنه إتلاف للرموز
+- sv: Freeze beskrivs som att förstöra tokens
 
 ## `freeze-restricts-movement-of-tokens.8ccf6190`
 
@@ -1264,6 +1360,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 冻结（freeze）限制代币的移动；在该能力已启用时，追回（clawback）可以收回发行方代币的余额。二者都不适用于原生 XRP。
 - hi: फ़्रीज़ (freeze) टोकन के हस्तांतरण को प्रतिबंधित करता है; क्लॉबैक (clawback) क्षमता चालू होने पर जारीकर्ता अपने जारी किए टोकन का बैलेंस वापस ले सकता है। इनमें से कोई भी मूल XRP पर लागू नहीं होता।
 - ar: يقيّد التجميد (freeze) حركة الرموز؛ ويمكن للسحب (clawback) استرجاع رصيد رمز المُصدِر (issuer) عندما تكون القدرة مفعّلة. لا ينطبق أي منهما على XRP الأصلي.
+- sv: Freeze begränsar rörelse av tokens; clawback kan återta ett saldo av emittentens token när förmågan är aktiverad. Ingetdera gäller native XRP.
 
 ## `freeze-types-and-no-freeze.7a6c33a3`
 
@@ -1277,6 +1374,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 冻结（freeze）类型与 No Freeze
 - hi: फ़्रीज़ (freeze) प्रकार और No Freeze
 - ar: أنواع التجميد (freeze) وNo Freeze
+- sv: Freeze-typer och No Freeze
 
 ## `freeze-versus-clawback.0c521a9b`
 
@@ -1290,6 +1388,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 冻结（freeze）与追回（clawback）
 - hi: फ़्रीज़ (freeze) बनाम क्लॉबैक (clawback)
 - ar: التجميد (freeze) مقابل السحب (clawback)
+- sv: Freeze jämfört med clawback
 
 ## `freeze.5a6b2d30`
 
@@ -1303,6 +1402,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 冻结（freeze）
 - hi: फ़्रीज़ (freeze)
 - ar: التجميد (freeze)
+- sv: (same as English)
 
 ## `in-a-read-only-explorer-account-view.b057c38f`
 
@@ -1316,6 +1416,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在只读账本浏览器（explorer）的账户视图中，打开发行余额或信任线（trust line）部分。找到精确的货币和对端发行方，然后比较余额、限额，以及显示出来的冻结（freeze）/授权/余额流转（rippling）字段。辨明显示的是谁的视角。如果界面上缺少某个字段，就写“未显示”，而不要假设它已禁用。如果没有合适的记录，你的学习工作表可以继续用虚构内容。
 - hi: केवल-पढ़ने वाले एक्सप्लोरर के खाता दृश्य में जारी बैलेंस या ट्रस्ट-लाइन (trust line) खंड खोलें। सटीक मुद्रा और साथी जारीकर्ता (issuer) ढूँढें, फिर बैलेंस, लिमिट (limit) और दिखे फ़्रीज़ (freeze)/ऑथराइज़ेशन (authorization)/रिपल फ़ील्ड की तुलना करें। पहचानें कि किसका दृष्टिकोण दिखाया गया है। यदि इंटरफ़ेस में कोई फ़ील्ड नहीं है, तो बंद मानने के बजाय नहीं दिखा लिखें। उपयुक्त रिकॉर्ड न हो तो आपकी सीखने की वर्कशीट काल्पनिक रह सकती है।
 - ar: في عرض حساب بمستكشف للقراءة فقط، افتح قسم الأرصدة المُصدَرة أو خط الثقة (trust line). حدّد العملة بدقة والمُصدِر (issuer) المقابل، ثم قارن الرصيد والحد وأي حقول تجميد (freeze) أو تفويض (authorization) أو تمرير (rippling) ظاهرة. حدّد المنظور المعروض. إذا غاب حقل عن الواجهة، اكتب «غير ظاهر» بدل افتراض أنه معطّل. يمكن أن تبقى ورقة التعلم خيالية إذا لم يتوفر سجل مناسب.
+- sv: I en skrivskyddad explorer-kontovy, öppna avsnittet för emitterade saldon eller trust lines. Hitta den exakta valutan och motparts-emittenten, jämför sedan saldo, limit och eventuella visade freeze-/auktoriserings-/ripple-fält. Identifiera vems perspektiv som visas. Om ett fält saknas i gränssnittet, skriv inte visat i stället för att anta att det är avstängt. Ditt lärarbetsblad kan förbli fiktivt om ingen lämplig post finns.
 
 ## `in-this-model-a-holder-establishes-a.1894c32f`
 
@@ -1329,6 +1430,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在这个模型里，持有人建立一条信任线（trust line），发行方向该持有人发送发行货币。单有信任线并不会分发代币。把余额退回发行方，会减少流通在外的数量。信任限额不是全项目的供应量上限，网站上的供应量承诺也不是账本上的强制执行。在推广该资产之前，说明发行、赎回和仍然保留的权限。
 - hi: इस मॉडल में धारक ट्रस्ट लाइन (trust line) बनाता है और जारीकर्ता (issuer) उस धारक को जारी मुद्रा भेजता है। अकेली ट्रस्ट लाइन टोकन वितरित नहीं करती। बैलेंस जारीकर्ता को लौटाने से आउटस्टैंडिंग (outstanding) राशि घटती है। ट्रस्ट लिमिट (trust limit) पूरे प्रोजेक्ट की आपूर्ति सीमा नहीं है, और वेबसाइट पर आपूर्ति का वादा लेजर पर लागू होना नहीं है। परिसंपत्ति का प्रचार करने से पहले जारी करना, रिडेम्पशन (redemption) और बची अथॉरिटी समझाएँ।
 - ar: في هذا النموذج، ينشئ الحائز خط ثقة (trust line) ويرسل المُصدِر (issuer) عملة مُصدَرة إلى ذلك الحائز. خط الثقة وحده لا يوزّع الرموز. إعادة رصيد إلى مُصدِره تقلل المقدار القائم. حد الثقة ليس سقفاً لمعروض المشروع كله، ووعد المعروض على موقع ليس إنفاذاً على السجل. اشرح الإصدار والاسترداد (redemption) والسلطة المتبقية قبل الترويج للأصل.
+- sv: I den här modellen upprättar en innehavare en trust line och emittenten skickar emitterad valuta till den innehavaren. En trust line ensam distribuerar inte tokens. Att återföra ett saldo till dess emittent minskar det utestående beloppet. En trust-limit är inte ett projekttäckande utbudstak, och ett utbudslöfte på en webbplats är inte ledger-tillämpning. Förklara emission, inlösen och kvarvarande behörighet innan du marknadsför tillgången.
 
 ## `inspect-a-fictional-proposed-sale-nf.f3daf39c`
 
@@ -1342,6 +1444,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 检查一笔虚构的拟议出售：NFT Record N，价格 20 XRP，受限接收方 Member C，并写明了到期时间。NFT 转让费字段 1,000 表示 1%。在一笔适用的 20 XRP 出售上，那是 0.2 XRP；请检查实际的出售方式和结算记账，不要假设每一个显示价格都是卖家净得。
 - hi: एक काल्पनिक प्रस्तावित बिक्री जाँचें: NFT Record N, कीमत 20 XRP, सीमित प्राप्तकर्ता Member C, और बताई गई समाप्ति। NFT ट्रांसफ़र-फ़ीस फ़ील्ड 1,000 का अर्थ 1% है। लागू होने वाली 20 XRP बिक्री पर यह 0.2 XRP है; हर दिखाई गई कीमत को विक्रेता की शुद्ध राशि न मानें, वास्तविक बिक्री मोड और निपटान लेखांकन जाँचें।
 - ar: افحص بيعاً مقترحاً خيالياً: NFT Record N، السعر 20 XRP، مستلم مقيّد Member C، وانتهاء مذكور. حقل رسم نقل NFT وقيمته 1,000 يمثل 1%. في بيع منطبق بقيمة 20 XRP يساوي ذلك 0.2 XRP؛ تحقق من نمط البيع الفعلي ومحاسبة التسوية بدل افتراض أن كل سعر معروض هو صافي البائع.
+- sv: Granska en fiktiv föreslagen försäljning: NFT Record N, pris 20 XRP, begränsad mottagare Member C och en angiven utgång. NFT-överföringsavgiftsfältet 1 000 står för 1 %. På en tillämplig försäljning om 20 XRP är det 0.2 XRP; kontrollera det faktiska försäljningsläget och avräkningsbokföringen i stället för att anta att varje visat pris är säljarens netto.
 
 ## `inspect-a-public-account-using-a-rea.e2e1a467`
 
@@ -1355,6 +1458,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 用只读账本浏览器（explorer）检查一个公开账户：查找账户标志（flags）、常规密钥（regular key）、签名者列表（signer list），以及该网络支持的任何委托记录。用所链接的官方定义来解释这些名称。只记录公开事实，并记下观察时间。浏览器里缺少一个面板，并不能证明某条权限途径不存在；请使用完整的账本数据，或让该项保持未解决。
 - hi: केवल-पढ़ने वाले एक्सप्लोरर से सार्वजनिक खाता जाँचें: खाता फ़्लैग (flags), रेगुलर की (regular key), साइनर लिस्ट (signer list) और उस नेटवर्क द्वारा समर्थित डेलिगेशन (delegation) रिकॉर्ड देखें। नाम समझने के लिए जुड़े आधिकारिक परिभाषाएँ इस्तेमाल करें। केवल सार्वजनिक तथ्य लिखें, उनके अवलोकन समय के साथ। एक्सप्लोरर पैनल का न होना इस बात का प्रमाण नहीं कि अथॉरिटी मार्ग मौजूद नहीं; पूरा लेजर डेटा इस्तेमाल करें या मद को अनसुलझा छोड़ें।
 - ar: افحص حساباً عاماً بمستكشف للقراءة فقط: ابحث عن أعلام الحساب (flags) والمفتاح العادي (regular key) وقائمة الموقّعين (signer list) وأي سجلات تفويض تدعمها تلك الشبكة. استخدم التعريفات الرسمية المرتبطة لتفسير الأسماء. التقط الوقائع العامة فقط، مع وقت ملاحظتها. لوحة مستكشف غائبة ليست برهاناً على أن مسار سلطة غير موجود؛ استخدم بيانات سجل كاملة أو اترك البند غير محسوم.
+- sv: Granska ett publikt konto med en skrivskyddad explorer: leta efter kontoflaggor, regular key, signer list och eventuella delegeringsposter som det nätverket stöder. Använd de länkade officiella definitionerna för att tolka namn. Fånga bara publika fakta, med observationstid. En saknad explorer-panel är inget bevis för att en behörighetsväg saknas; använd fullständiga ledger-data eller lämna punkten olöst.
 
 ## `inspect-public-information-without-s.3f3b7211`
 
@@ -1368,6 +1472,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 不签名，先检查公开信息。检查完整的发行方地址和网络、为什么需要信任线（trust line）、提议的限额和标志（flags）、发行方的授权/冻结（freeze）控制，以及准备金（reserve）影响。公开的钱包查询并不要求授予信任线。很大的限额不是质量信号。
 - hi: साइनिंग (signing) के बिना सार्वजनिक जानकारी जाँचें। पूरा जारीकर्ता पता और नेटवर्क, ट्रस्ट लाइन (trust line) क्यों चाहिए, प्रस्तावित लिमिट (limit) और फ़्लैग (flags), जारीकर्ता ऑथराइज़ेशन (authorization)/फ़्रीज़ (freeze) नियंत्रण, और रिज़र्व (reserve) प्रभाव देखें। सार्वजनिक वॉलेट खोज के लिए ट्रस्ट लाइन देना ज़रूरी नहीं। बड़ी लिमिट गुणवत्ता का संकेत नहीं है।
 - ar: افحص المعلومات العامة من غير توقيع (signing). تحقق من عنوان المُصدِر (issuer) كاملاً والشبكة، ولماذا يلزم خط ثقة (trust line)، والحد والأعلام (flags) المقترحين، وضوابط التفويض (authorization) والتجميد (freeze) لدى المُصدِر، وآثار الاحتياطي (reserve). البحث العام عن محفظة لا يتطلب منح خط ثقة. الحد الكبير ليس إشارة جودة.
+- sv: Granska publik information utan att signera. Kontrollera hela emittentadressen och nätverket, varför en trust line behövs, den föreslagna limiten och flaggorna, emittentens auktoriserings-/freeze-kontroller och reservföljder. En publik plånbokssökning kräver inte att du beviljar en trust line. En stor limit är ingen kvalitetssignal.
 
 ## `inspect-signer-weights-quorum-author.ad6c69bd`
 
@@ -1381,6 +1486,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 检查签名者权重、签名权重门槛（quorum）、已授权的签名者身份，以及预期的账户/网络。不要把降低权重门槛或再启用一把密钥当作权宜之计。
 - hi: साइनर वेट (signer weight), कोरम (quorum), अधिकृत साइनर (signer) पहचान और इच्छित खाता/नेटवर्क जाँचें। त्वरित समाधान के रूप में कोरम कमज़ोर न करें और दूसरी की (key) चालू न करें।
 - ar: افحص أوزان الموقّعين والنصاب (quorum) وهويات الموقّعين المأذون لهم والحساب أو الشبكة المقصودين. لا تُضعف النصاب ولا تفعّل مفتاحاً آخر كإصلاح سريع.
+- sv: Granska signeringsvikter, quorum, auktoriserade signeringsidentiteter och det avsedda kontot/nätverket. Försvaga inte quorum och aktivera inte en annan nyckel som en snabb lösning.
 
 ## `interactive-feedback-requires-javasc.047d8e72`
 
@@ -1394,6 +1500,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 互动反馈需要 JavaScript。上面的全部课文和已做好的答案仍然可以阅读。
 - hi: इंटरैक्टिव फ़ीडबैक के लिए JavaScript चाहिए। सारा पाठ और ऊपर दिया हल उदाहरण उपलब्ध रहता है।
 - ar: التغذية الراجعة التفاعلية تحتاج JavaScript. يبقى كل محتوى الدرس والجواب المحلول أعلاه متاحاً.
+- sv: Interaktiv återkoppling kräver JavaScript. Allt lektionsinnehåll och det genomarbetade svaret ovan förblir tillgängligt.
 
 ## `is-the-fee-abnormal.20139bf0`
 
@@ -1407,6 +1514,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 这笔费用异常吗？
 - hi: क्या फ़ीस (fee) असामान्य है?
 - ar: هل الرسم غير طبيعي؟
+- sv: Är avgiften onormal?
 
 ## `issuer-authorization-controls-who-ma.0238879b`
 
@@ -1420,6 +1528,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在有要求时，发行方授权（authorization）控制谁可以持有一种货币。单项冻结（individual freeze）限制通过信任线（trust line）的支出；深度冻结（deep freeze）再加上接收限制，并有与发行方直接往来的例外。全局冻结（global freeze）影响更广。这些代币控制不会冻结原生 XRP。追回（clawback）是另一项能力，应当单独披露；它不是冻结的另一个名字。
 - hi: जहाँ जारीकर्ता ऑथराइज़ेशन (issuer authorization) ज़रूरी हो, वह तय करता है कि मुद्रा कौन रख सकता है। व्यक्तिगत फ़्रीज़ (individual freeze) ट्रस्ट लाइन (trust line) के माध्यम से खर्च करने पर प्रतिबंध लगाता है; डीप फ़्रीज़ (deep freeze) प्राप्त करने पर भी प्रतिबंध जोड़ता है, लेकिन जारीकर्ता के साथ सीधे लेनदेन के लिए अपवाद होते हैं। ग्लोबल फ़्रीज़ (global freeze) के प्रभाव अधिक व्यापक हैं। ये टोकन नियंत्रण मूल XRP को फ़्रीज़ नहीं करते। क्लॉबैक (clawback) अलग क्षमता है और उसका अलग खुलासा होना चाहिए; वह फ़्रीज़ का दूसरा नाम नहीं है।
 - ar: يتحكم تفويض المُصدِر (authorization) في من يجوز له حيازة عملة عندما يكون ذلك مطلوباً. يقيّد التجميد الفردي (individual freeze) الإنفاق عبر خط الثقة (trust line)؛ ويضيف التجميد العميق (deep freeze) قيوداً على الاستلام، مع استثناءات للتعامل المباشر مع المُصدِر (issuer). وللتجميد العام (global freeze) آثار أوسع. ضوابط الرموز هذه لا تجمّد XRP الأصلي. والسحب (clawback) قدرة منفصلة ينبغي الإفصاح عنها بشكل منفصل؛ وهو ليس اسماً آخر للتجميد (freeze).
+- sv: Emittentauktorisering styr vem som får hålla en valuta när det krävs. Individuell freeze begränsar utgifter via en trust line; deep freeze lägger till mottagningsbegränsningar, med undantag direkt från emittenten. Global freeze har bredare effekter. Dessa tokenkontroller fryser inte native XRP. Clawback är en separat förmåga och bör redovisas separat; det är inte ett annat namn för freeze.
 
 ## `issuers-of-trust-line-tokens-and-mpt.791ea505`
 
@@ -1433,6 +1542,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）代币和 MPT 的发行方可以回收（clawback）首损资本，但最多只能回收到经纪人必须保留的最低额度。他们还可以冻结账户。被冻结的借款人无法还款，但仍然欠着这笔钱。
 - hi: ट्रस्ट लाइन (trust line) टोकन और MPT के जारीकर्ता फ़र्स्ट-लॉस पूँजी को क्लॉबैक कर सकते हैं, लेकिन सिर्फ़ उस न्यूनतम तक जो ब्रोकर को रखना ज़रूरी है। वे खाते फ़्रीज़ भी कर सकते हैं। फ़्रीज़ हुआ उधारकर्ता भुगतान नहीं कर सकता, लेकिन उस पर कर्ज़ बना रहता है।
 - ar: يمكن لمُصدري توكنات خطوط الثقة (trust line) ورموز MPT استرداد (clawback) رأس مال الخسارة الأولى، ولكن فقط حتى الحد الأدنى الذي يجب أن يحتفظ به الوسيط. ويمكنهم أيضاً تجميد الحسابات. المقترض المجمَّد لا يستطيع الدفع، لكنه يظل مديناً.
+- sv: Emittenter av trust line-tokens och MPT:er kan clawbacka first-loss-kapital, men bara ned till det minimum som brokern måste behålla. De kan också frysa konton. En fryst låntagare kan inte göra betalningar men är fortfarande skyldig dem.
 
 ## `keep-backend-api-secrets-out-of-brow.f5ff651f`
 
@@ -1446,6 +1556,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把后端 API 秘密留在浏览器代码之外。使用适合该应用、且有文档的 Xaman 集成方式。这些页面没有钱包连接、QR 签名请求或提交动作。
 - hi: बैकएंड API सीक्रेट ब्राउज़र कोड से बाहर रखें। ऐप्लिकेशन के अनुकूल दस्तावेज़ी Xaman इंटीग्रेशन मॉडल इस्तेमाल करें। इन पृष्ठों पर वॉलेट कनेक्शन, QR साइनिंग (signing) अनुरोध या सबमिट कार्रवाई नहीं है।
 - ar: أبقِ أسرار واجهة برمجة التطبيقات (API) الخاصة بالنظام الخلفي خارج الشيفرة البرمجية للمتصفح. استخدم نموذج تكامل Xaman موثقاً يناسب التطبيق. لا تتضمن هذه الصفحات اتصالاً بمحفظة، ولا طلب توقيع (signing) عبر QR، ولا إجراء إرسال.
+- sv: Håll backend-API-hemligheter borta från webbläsarkod. Använd en dokumenterad Xaman-integrationsmodell som passar applikationen. De här sidorna har ingen plånboksanslutning, ingen QR-signeringsbegäran och ingen skicka-åtgärd.
 
 ## `keep-the-seed-offline-and-private.ac2d7a8b`
 
@@ -1459,6 +1570,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把种子（seed）放在离线处，并保持私密。
 - hi: सीड (seed) को ऑफ़लाइन और गोपनीय रखें।
 - ar: احتفظ بالبذرة (seed) دون اتصال بالإنترنت وبسرية.
+- sv: Håll seed offline och privat.
 
 ## `learn-and-inspect-first-no-wallet-co.b6c6fd0a`
 
@@ -1472,6 +1584,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 先学习和检查。本页没有钱包连接、种子（seed）输入、签名或交易。
 - hi: पहले सीखें और जाँचें। इस पृष्ठ पर वॉलेट कनेक्शन, सीड (seed) दर्ज करना, साइनिंग (signing) या लेनदेन नहीं।
 - ar: تعلّم وافحص أولاً. لا وصل محفظة ولا إدخال بذرة (seed) ولا توقيع (signing) ولا معاملات في هذه الصفحة.
+- sv: Lär dig och granska först. Ingen plånboksanslutning, ingen seed-inmatning, ingen signering och inga transaktioner på den här sidan.
 
 ## `learn-custody-seeds-signing-funding.0a144ab8`
 
@@ -1485,6 +1598,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 学习托管、种子（seed）、签名、注资、账户控制，以及恢复的限度。
 - hi: कस्टडी (custody), सीड (seed), साइनिंग (signing), धन जोड़ना, खाता नियंत्रण और रिकवरी की सीमाएँ सीखें।
 - ar: تعلّم الحفظ (custody) والبذور (seed) والتوقيع (signing) والتمويل والتحكم في الحساب وحدود الاستعادة.
+- sv: Lär dig förvaring, seeds, signering, finansiering, kontokontroll och återställningsgränser.
 
 ## `learn-payments-destination-tags-trus.fce7b359`
 
@@ -1498,6 +1612,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 学习支付、目的地标签（destination tag）、信任线（trust line）、代币交易、NFT、挂单（offer）和执行。
 - hi: भुगतान, डेस्टिनेशन टैग (destination tag), ट्रस्टलाइन (trustline), टोकन ट्रेड, NFT, ऑफ़र (offer) और निष्पादन सीखें।
 - ar: تعلّم الدفعات وأوسمة الوجهة (destination tag) وخطوط الثقة (trust line) وتداول الرموز وNFT والعروض (offer) والتنفيذ.
+- sv: Lär dig betalningar, destination tags, trustlines, tokenhandel, NFT:er, erbjudanden och genomförande.
 
 ## `ledger-objects-can-affect-the-xrp-re.e36fd0f5`
 
@@ -1511,6 +1626,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 账本对象会影响一个账户所需的 XRP 准备金（reserve）。准备金规则和金额可以改变，信任线（trust line）也有例外：请查看当前网络规则，不要假设每一条线的成本都相同。把限额设为零并不会抹掉非零余额，也不能保证立刻移除。一条可以移除的线，必须满足账本的默认状态条件。
 - hi: लेजर वस्तुएँ खाते के लिए ज़रूरी XRP रिज़र्व (reserve) को प्रभावित कर सकती हैं। रिज़र्व नियम और राशियाँ बदल सकती हैं, और ट्रस्ट-लाइन (trust line) अपवाद हैं: यह न मानें कि हर लाइन की लागत समान है, वर्तमान नेटवर्क नियम जाँचें। लिमिट (limit) शून्य करने से गैर-शून्य बैलेंस नहीं मिटता और तुरंत हटने की गारंटी नहीं। हटने योग्य लाइन को लेजर की डिफ़ॉल्ट-अवस्था शर्तें पूरी करनी होती हैं।
 - ar: يمكن لعناصر السجل أن تؤثر في احتياطي XRP (reserve) الذي يحتاجه الحساب. يمكن أن تتغير قواعد الاحتياطي ومقاديره، وتوجد استثناءات لخط الثقة (trust line): تحقق من قواعد الشبكة الحالية بدل افتراض أن كل خط يكلف المقدار نفسه. ضبط الحد على صفر لا يمحو رصيداً غير صفري ولا يضمن الإزالة الفورية. يجب أن يستوفي الخط القابل للإزالة شروط الحالة الافتراضية في السجل.
+- sv: Ledger-objekt kan påverka den XRP-reserv som ett konto behöver. Reservregler och belopp kan ändras, och undantag för trust lines finns: kontrollera de aktuella nätverksreglerna i stället för att anta att varje linje kostar lika mycket. Att sätta en limit till noll raderar inte ett saldo som inte är noll och garanterar inte omedelbar borttagning. En borttagbar linje måste uppfylla ledgerns villkor för standardtillstånd.
 
 ## `list-the-evidence-a-reviewer-needs-e.71edfb57`
 
@@ -1524,6 +1640,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 列出审阅者需要的证据：确切的资产身份；谁可以发行或更改控制；分发记录；赎回条款；任何声称的上限机制；以及仍然未知的部分。用第 4 课完成权限一节，不要假设该账户不能再改变。
 - hi: समीक्षक को जो साक्ष्य चाहिए उसकी सूची बनाएँ: सटीक परिसंपत्ति पहचान; कौन जारी कर सकता है या नियंत्रण बदल सकता है; वितरण रिकॉर्ड; रिडेम्पशन (redemption) शर्तें; कोई दावा किया कैप तंत्र; और क्या अब भी अज्ञात है। यह मानने के बजाय कि खाता नहीं बदल सकता, अथॉरिटी खंड पूरा करने के लिए पाठ 4 इस्तेमाल करें।
 - ar: اذكر الدليل الذي يحتاجه المراجع: هوية الأصل بالضبط؛ ومن يستطيع الإصدار أو تغيير الضوابط؛ وسجلات التوزيع؛ وشروط الاسترداد (redemption)؛ وأي آلية سقف مدعاة؛ وما يبقى مجهولاً. استخدم الدرس 4 لإكمال قسم السلطة بدل افتراض أن الحساب لا يستطيع التغيير.
+- sv: Lista de bevis en granskare behöver: exakt tillgångsidentitet; vem som kan emittera eller ändra kontroller; distributionsposter; inlösenvillkor; eventuell påstådd takmekanism; och vad som fortfarande är okänt. Använd lektion 4 för att slutföra behörighetsavsnittet i stället för att anta att kontot inte kan ändras.
 
 ## `list-the-issuer-operational-accounts.7d59a5dd`
 
@@ -1537,6 +1654,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 列出发行方、运营账户、已启用的主密钥签名、常规密钥（regular key）和签名者列表（signer list）。常规密钥可以授权大多数账户动作；它不只是一个只读 API 凭证。禁用主密钥签名，并不能证明其他签名途径都已消失。
 - hi: जारीकर्ता (issuer), परिचालन खाते, चालू मास्टर साइनिंग (master signing), रेगुलर की (regular key) और साइनर लिस्ट (signer list) सूचीबद्ध करें। रेगुलर की (regular key) अधिकांश खाता कार्रवाइयाँ अधिकृत कर सकती है; वह केवल पढ़ने वाला API क्रेडेंशियल नहीं है। मास्टर साइनिंग बंद करना यह साबित नहीं करता कि बाकी साइनिंग (signing) मार्ग चले गए।
 - ar: اذكر المُصدِر (issuer) والحسابات التشغيلية والتوقيع بالمفتاح الرئيسي (master key) المفعّل والمفتاح العادي (regular key) وقائمة الموقّعين (signer list). يستطيع المفتاح العادي الإذن بمعظم إجراءات الحساب؛ وهو ليس مجرد اعتماد API للقراءة فقط. تعطيل التوقيع بالمفتاح الرئيسي لا يثبت أن كل مسارات التوقيع (signing) الأخرى قد زالت.
+- sv: Lista emittenten, operativa konton, aktiverad mastersignering, regular key och signer list. En regular key kan auktorisera de flesta kontoåtgärder; den är inte bara en skrivskyddad API-uppgift. Att inaktivera mastersignering bevisar inte att alla andra signeringsvägar är borta.
 
 ## `list-token-controls-separately-from.1cffbef3`
 
@@ -1550,6 +1668,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把代币控制与密钥分开列出：所需的授权、单项/深度/全局冻结（freeze）、No Freeze 和追回（clawback）能力。说明对持有人的影响，以及你检查过的证据。不要把某一条代币关系上的限制，理解成对 XRP 或每一种资产的限制。
 - hi: टोकन नियंत्रणों को की (keys) से अलग सूचीबद्ध करें: ज़रूरी ऑथराइज़ेशन (authorization), व्यक्तिगत/डीप/ग्लोबल फ़्रीज़ (freeze), No Freeze और क्लॉबैक (clawback) क्षमता। धारकों पर प्रभाव और जाँचा साक्ष्य समझाएँ। एक टोकन संबंध के प्रतिबंध को XRP या हर परिसंपत्ति के प्रतिबंध के रूप में न पढ़ें।
 - ar: اذكر ضوابط الرمز بشكل منفصل عن المفاتيح: التفويض (authorization) المطلوب، والتجميد الفردي والعميق والعام (freeze)، وNo Freeze، وقدرة السحب (clawback). اشرح الأثر على الحائزين والدليل الذي فحصته. لا تحوّل قيداً على علاقة رمز واحدة إلى قيد على XRP أو على كل أصل.
+- sv: Lista tokenkontroller separat från nycklar: krävd auktorisering, individuell/deep/global freeze, No Freeze och clawback-förmåga. Förklara effekten på innehavare och de bevis du granskade. Översätt inte en begränsning på en tokenrelation till en begränsning på XRP eller varje tillgång.
 
 ## `mainnet-currently-uses-a-plus-these.85124d92`
 
@@ -1563,6 +1682,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Mainnet 目前使用{s1}，外加{s2}。这些数值可以通过验证者的费用投票改变，因此软件应当查询网络，而不是把它们永久写死。
 - hi: Mainnet अभी {s1} प्लस {s2} का उपयोग करता है। ये मान वैलिडेटर फ़ीस वोटिंग से बदल सकते हैं, इसलिए सॉफ़्टवेयर इन्हें हमेशा के लिए हार्ड-कोड करने के बजाय नेटवर्क से पूछे।
 - ar: تستخدم Mainnet حالياً {s1} إضافة إلى {s2}. يمكن أن تتغير هذه القيم عبر تصويت المدققين (validators) على الرسم، لذلك ينبغي للبرنامج أن يستعلم الشبكة بدل تثبيتها في الشيفرة البرمجية إلى الأبد.
+- sv: Mainnet använder för närvarande en {s1} plus {s2}. Dessa värden kan ändras genom validatorernas avgiftsomröstning, så programvara bör fråga nätverket i stället för att hårdkoda dem för alltid.
 
 ## `mark-irreversible-or-order-sensitive.88613afa`
 
@@ -1576,6 +1696,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 标出不可逆或对顺序敏感的选择。No Freeze 不能撤销。信任线（trust line）追回（clawback）必须在发行方的所有者目录中出现条目之前，按其账户要求有意启用；它不是发行方以后可以随意补上的恢复按钮。实现之前，请核对当前确切的 AccountSet 规则。
 - hi: अपरिवर्तनीय या क्रम-संवेदनशील विकल्प चिह्नित करें। No Freeze पूर्ववत नहीं हो सकता। ट्रस्ट-लाइन (trust line) क्लॉबैक (clawback) को जारीकर्ता (issuer) की ओनर डायरेक्टरी भरने से पहले, उसकी खाता शर्तों के तहत जानबूझकर चालू करना होता है; वह रिकवरी बटन नहीं जिसे जारीकर्ता बाद में स्वतंत्र रूप से जोड़ सके। लागू करने से पहले सटीक वर्तमान AccountSet नियम जाँचें।
 - ar: علّم الخيارات التي لا رجعة فيها أو الحساسة للترتيب. لا يمكن التراجع عن No Freeze. يجب تفعيل سحب خط الثقة (clawback) عمداً وفق متطلبات حسابه قبل أن يملأ المُصدِر (issuer) دليل المالك (owner directory)؛ وهو ليس زر استعادة يستطيع المُصدِر إضافته بحرية لاحقاً. تحقق من قواعد AccountSet الحالية بالضبط قبل التنفيذ.
+- sv: Markera oåterkalleliga eller ordningskänsliga val. No Freeze kan inte göras ogjort. Trust-line-clawback måste aktiveras medvetet enligt dess kontokrav innan emittenten har fyllt sin ägarkatalog; det är inte en återställningsknapp som en emittent fritt kan lägga till senare. Kontrollera de exakta aktuella AccountSet-reglerna före implementation.
 
 ## `master-key.15d812b8`
 
@@ -1589,6 +1710,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 主密钥（master key）
 - hi: मास्टर की (master key)
 - ar: المفتاح الرئيسي (master key)
+- sv: (same as English)
 
 ## `master-key.68952d53`
 
@@ -1602,6 +1724,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 主密钥（master key）
 - hi: मास्टर की (master key)
 - ar: المفتاح الرئيسي (master key)
+- sv: (same as English)
 
 ## `meta.definitions.description`
 
@@ -1615,6 +1738,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 理解 XRP Ledger、钱包、账户、发行方、信任线（trust line）、准备金（reserve）、代币、交易、DEX、AMM、NFT，以及它们如何连在一起。
 - hi: XRP Ledger, वॉलेट, खाते, जारीकर्ता (issuer), ट्रस्टलाइन (trustline), रिज़र्व (reserve), टोकन, लेनदेन, DEX, AMM, NFT, और ये सब कैसे जुड़ते हैं, समझें।
 - ar: افهم XRP Ledger والمحافظ والحسابات والمُصدِرين (issuer) وخطوط الثقة (trust line) والاحتياطيات (reserve) والرموز والمعاملات وDEX وAMM وNFT وكيف تتصل كلها.
+- sv: Förstå XRP Ledger, plånböcker, konton, emittenter, trustlines, reserver, tokens, transaktioner, DEX, AMM:er, NFT:er och hur allt hänger ihop.
 
 ## `meta.reality.description`
 
@@ -1628,6 +1752,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 价格、流动性、滑点、发行方控制、集中度、周期，以及人们直到受伤才理会的风险。
 - hi: कीमत, तरलता, स्लिपेज (slippage), जारीकर्ता (issuer) नियंत्रण, संकेंद्रण, चक्र, और वह जोखिम जिसे लोग तब तक अनदेखा करते हैं जब तक चोट न लगे।
 - ar: السعر والسيولة والانزلاق (slippage) وضوابط المُصدِر (issuer) والتركّز والدورات والمخاطر التي يتجاهلها الناس حتى تؤلم.
+- sv: Pris, likviditet, slippage, emittentkontroller, koncentration, cykler och den risk människor ignorerar tills det gör ont.
 
 ## `meta.safety.description`
 
@@ -1641,6 +1766,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 发行方核对、钓鱼防御、签名审阅、托管风险，以及出了问题时要做什么。
 - hi: जारीकर्ता (issuer) सत्यापन, फ़िशिंग रक्षा, साइनिंग (signing) समीक्षा, कस्टडी (custody) जोखिम, और जब कुछ गलत हो तो क्या करें।
 - ar: التحقق من المُصدِر (issuer)، والدفاع ضد التصيّد (phishing)، ومراجعة التوقيع (signing)، ومخاطر الحفظ (custody)، وماذا تفعل عندما يحدث خطأ.
+- sv: Emittentverifiering, phishingförsvar, signeringsgranskning, förvaringsrisk och vad du gör när något går fel.
 
 ## `meta.trust-lines.description`
 
@@ -1654,6 +1780,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）记录的是账户之间针对一种货币的关系。这里的“信任”并不表示该发行方已被认可为安全。
 - hi: ट्रस्ट लाइन (trust line) एक मुद्रा के लिए खातों के बीच संबंध दर्ज करती है। यहाँ “Trust” का अर्थ यह नहीं कि जारीकर्ता (issuer) को सुरक्षित मानकर मंज़ूरी मिली है।
 - ar: يسجّل خط الثقة (trust line) علاقة بين حسابين لعملة واحدة. «الثقة» هنا لا تعني أن المُصدِر (issuer) قد اعتُمد آمناً.
+- sv: En trust line registrerar en relation mellan konton för en valuta. “Trust” betyder här inte att emittenten har godkänts som säker.
 
 ## `meta.trust-lines.title`
 
@@ -1667,6 +1794,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line） | 开发者中心 | XRPL LAYMAN
 - hi: ट्रस्ट लाइनें (trust lines) | बिल्डर्स हब | XRPL LAYMAN
 - ar: خطوط الثقة (trust line) | مركز المطوّرين | XRPL LAYMAN
+- sv: (same as English)
 
 ## `meta.usage.description`
 
@@ -1680,6 +1808,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 支付、标签、信任线（trust line）、挂单（offer）、AMM、NFT，以及 XRPL 交易如何执行。
 - hi: भुगतान, टैग, ट्रस्टलाइन (trustline), ऑफ़र (offer), AMM, NFT, और XRPL लेनदेन कैसे निष्पादित होते हैं।
 - ar: الدفعات والأوسمة وخطوط الثقة (trust line) والعروض (offer) وAMM وNFT وكيف تُنفَّذ معاملات XRPL.
+- sv: Betalningar, taggar, trustlines, erbjudanden, AMM:er, NFT:er och hur XRPL-transaktioner genomförs.
 
 ## `meta.wallet.description`
 
@@ -1693,6 +1822,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 控制、托管、种子（seed）、签名、注资、恢复，以及那些让人失去一切的错误。
 - hi: नियंत्रण, कस्टडी (custody), सीड (seed), साइनिंग (signing), धन जोड़ना, रिकवरी, और वे गलतियाँ जिनसे लोग अपना सब कुछ खो सकते हैं।
 - ar: التحكم والحفظ (custody) والبذور (seed) والتوقيع (signing) والتمويل والاستعادة والأخطاء التي تكلف الناس كل شيء.
+- sv: Kontroll, förvaring, seeds, signering, finansiering, återställning och de misstag som kostar människor allt.
 
 ## `meta.xaman.title`
 
@@ -1706,6 +1836,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Xaman 流程 | 开发者中心 | XRPL LAYMAN
 - hi: Xaman फ़्लो | बिल्डर्स हब | XRPL LAYMAN
 - ar: مسارات Xaman | مركز المطوّرين | XRPL LAYMAN
+- sv: Xaman-flöden | Builders Hub | XRPL LAYMAN
 
 ## `mint-burn-and-offer.04456e16`
 
@@ -1719,6 +1850,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 铸造（mint）、销毁（burn）与挂单（offer）
 - hi: मिंट (mint), बर्न (burn) और ऑफ़र (offer)
 - ar: السك (mint) والحرق (burn) والعرض (offer)
+- sv: Mint, burn och erbjudande
 
 ## `mint-creates-the-nft-burn-destroys-i.a7c1145f`
 
@@ -1732,6 +1864,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 铸造（mint）创建 NFT；销毁（burn）销毁它的账本代币；挂单（offer）提议一次交换，并且可以一直不被接受。
 - hi: मिंट (mint) NFT बनाता है; बर्न (burn) उसके लेजर टोकन को नष्ट करता है; ऑफ़र (offer) विनिमय का प्रस्ताव रखता है और बिना स्वीकार हुए रह सकता है।
 - ar: السك (mint) ينشئ NFT؛ والحرق (burn) يدمّر رمزه على السجل؛ والعرض (offer) يقترح مبادلة ويمكن أن يبقى غير مقبول.
+- sv: Mint skapar NFT:n; burn förstör dess ledger-token; ett erbjudande föreslår ett byte och kan förbli oaccepterat.
 
 ## `multisigning.632671a2`
 
@@ -1745,6 +1878,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 多重签名（multisigning）
 - hi: मल्टीसाइनिंग (multisigning)
 - ar: توقيع متعدد (multisigning)
+- sv: (same as English)
 
 ## `neb-s-public-page-describes-a-future.2da289c9`
 
@@ -1758,6 +1892,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: NEB 的公开页面描述的是一个未来的交易系统。它的预览并不是实时数据或成交已经存在的证据。
 - hi: NEB का सार्वजनिक पृष्ठ भविष्य की ट्रेडिंग व्यवस्था बताता है। उसका प्रीव्यू लाइव फ़ीड या निष्पादन का साक्ष्य नहीं है।
 - ar: تصف صفحة NEB العامة نظام تداول مستقبلي. معاينتها ليست دليلاً على تغذيات حية أو تنفيذ.
+- sv: NEB:s publika sida beskriver ett framtida handelssystem. Dess förhandsvisning är inget bevis för liveflöden eller genomförande.
 
 ## `never-change-rippling-freeze-or-auth.5af57760`
 
@@ -1771,6 +1906,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 绝不要只为消掉一个你不理解的警告，就去更改余额流转（rippling）、冻结（freeze）或授权标志。成功的 TrustSet 是一次设置变更，不是购买，也不是安全背书。
 - hi: ऐसी चेतावनी हटाने के लिए जिसे आप नहीं समझते, रिपलिंग (rippling), फ़्रीज़ (freeze) या ऑथराइज़ेशन (authorization) फ़्लैग न बदलें। सफल TrustSet सेटिंग बदलाव है, खरीदारी या सुरक्षा समर्थन नहीं।
 - ar: لا تغيّر أبداً أعلام التمرير (rippling) أو التجميد (freeze) أو التفويض (authorization) لمجرد إزالة تحذير لا تفهمه. TrustSet الناجح تغيير إعدادات، لا شراء ولا تزكية أمان.
+- sv: Ändra aldrig rippling-, freeze- eller auktoriseringsflaggor bara för att rensa en varning du inte förstår. En lyckad TrustSet är en inställningsändring, inte ett köp eller ett säkerhetsgodkännande.
 
 ## `never-type-your-seed-into-a-random-w.9a621f43`
 
@@ -1784,6 +1920,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 绝不要把你的种子（seed）输入到一个随便的网站上。
 - hi: अपना सीड (seed) किसी भी बेतरतीब वेबसाइट में कभी टाइप न करें।
 - ar: لا تكتب بذرتك (seed) في موقع عشوائي.
+- sv: Skriv aldrig in din seed på en slumpmässig webbplats.
 
 ## `nftokenmint-sets-important-flags-tra.4a3171c3`
 
@@ -1797,6 +1934,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: NFTokenMint 会设置重要的标志（flags）。Transferable 允许普通持有人之间转让；没有它时，与发行方相关的转让有特别限制。Burnable 把销毁（burn）权限给予发行方或其授权方；所有者可以销毁自己的 NFT。可变的 NFT 可以由发行方或经授权的铸造者通过 NFTokenModify 更新其 URI。不要假设每一枚 NFT 的元数据指针都是固定的。
 - hi: NFTokenMint महत्वपूर्ण फ़्लैग (flags) सेट करता है। Transferable साधारण धारकों के बीच ट्रांसफ़र की अनुमति देता है; इसके बिना जारीकर्ता-संबंधी ट्रांसफ़र पर विशेष प्रतिबंध हैं। Burnable जारीकर्ता (issuer) या उसके अधिकृत पक्ष को बर्न (burn) अथॉरिटी देता है; मालिक अपने NFT बर्न कर सकते हैं। म्यूटेबल (mutable) NFT का URI जारीकर्ता या अधिकृत मिंटर NFTokenModify से अपडेट कर सकता है। यह न मानें कि हर NFT का मेटाडेटा पॉइंटर स्थिर है।
 - ar: يضبط NFTokenMint أعلاماً (flags) مهمة. يسمح علم Transferable بالنقل بين الحائزين العاديين؛ ومن دونه تخضع التحويلات المرتبطة بالمُصدِر (issuer) لقيود خاصة. ويمنح علم Burnable المُصدِر أو الطرف المأذون له سلطة الحرق (burn)؛ كما يستطيع المالكون حرق رموز NFT التي يملكونها. ويمكن للمُصدِر أو الجهة المخوّلة بالسك تحديث URI الخاص برمز NFT قابل للتغيير عبر NFTokenModify. لا تفترض أن مؤشر البيانات الوصفية (metadata) لكل NFT ثابت.
+- sv: NFTokenMint sätter viktiga flaggor. Transferable tillåter överföringar mellan vanliga innehavare; utan den har emittentrelaterade överföringar särskilda begränsningar. Burnable ger emittenten eller dess auktoriserade part burn-behörighet; ägare kan bränna sina egna NFT:er. En föränderlig NFT kan få sin URI uppdaterad av emittenten eller auktoriserad minter via NFTokenModify. Anta inte att varje NFT:s metadatapekare är fast.
 
 ## `nftokenmodify-authority-is-separate.989d0e2a`
 
@@ -1810,6 +1948,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: NFTokenModify 权限不同于普通的所有权。
 - hi: NFTokenModify अथॉरिटी साधारण स्वामित्व से अलग है।
 - ar: سلطة NFTokenModify منفصلة عن الملكية العادية.
+- sv: NFTokenModify-behörighet är separat från vanligt ägande.
 
 ## `nfts-move-through-mint-offer-accept.c0ce1be3`
 
@@ -1823,6 +1962,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: NFT 经由铸造（mint）、挂单（offer）、接受、转让和销毁（burn）这些交易移动。
 - hi: NFT मिंट (mint), ऑफ़र (offer), स्वीकार, ट्रांसफ़र और बर्न (burn) लेनदेन से चलते हैं।
 - ar: تتحرك رموز NFT عبر معاملات السك (mint) والعرض (offer) والقبول والنقل والحرق (burn).
+- sv: NFT:er rör sig genom mint-, erbjudande-, accept-, överförings- och burn-transaktioner.
 
 ## `no-freeze-permanently-gives-up-indiv.bc752856`
 
@@ -1836,6 +1976,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: No Freeze 永久放弃单项冻结（individual freeze）和深度冻结（deep freeze）的权限，以及清除全局冻结（global freeze）的能力；它不是一项“以后任何限制都不可能存在”的笼统承诺。黑洞化（blackholing）旨在移除可用的签名权限。这两个标签都不能证明分配公平、有流动性、有资产支撑或应用代码安全。请检查实际的账户设置和每一条签名途径，而不要依赖一枚徽章。
 - hi: No Freeze व्यक्तिगत और डीप-फ़्रीज़ (deep freeze) अथॉरिटी तथा ग्लोबल फ़्रीज़ (global freeze) हटाने की क्षमता स्थायी रूप से छोड़ देता है; यह सामान्य वादा नहीं कि कोई प्रतिबंध कभी नहीं हो सकता। ब्लैकहोलिंग (blackholing) का लक्ष्य उपयोगी साइनिंग अथॉरिटी (signing authority) हटाना है। कोई भी लेबल निष्पक्ष वितरण, तरलता, वित्तीय आधार (backing) या सुरक्षित ऐप्लिकेशन कोड साबित नहीं करता। बैज पर भरोसा करने के बजाय वास्तविक खाता सेटिंग और हर साइनिंग (signing) मार्ग जाँचें।
 - ar: يتخلى No Freeze بشكل دائم عن سلطة التجميد الفردي والعميق (freeze) وعن القدرة على إلغاء تجميد عام؛ وهو ليس وعداً عاماً بأنه لا يمكن أن يوجد أي قيد أبداً. يهدف الثقب الأسود (blackholing) إلى إزالة سلطة التوقيع (signing) القابلة للاستخدام. لا تثبت أي من التسميتين توزيعاً عادلاً أو سيولة أو تغطية أو سلامة الشيفرة البرمجية للتطبيق. افحص إعدادات الحساب الفعلية وكل مسار توقيع بدل الاعتماد على شارة.
+- sv: No Freeze ger permanent upp individuell och deep-freeze-behörighet och förmågan att rensa en global freeze; det är inte ett allmänt löfte att ingen begränsning någonsin kan finnas. Blackholing syftar till att ta bort användbar signeringsbehörighet. Ingen av etiketterna bevisar rättvis fördelning, likviditet, täckning eller säker applikationskod. Granska faktiska kontoinställningar och varje signeringsväg i stället för att lita på ett märke.
 
 ## `no-the-regular-key-remains-a-signing.03e57ab8`
 
@@ -1849,6 +1990,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 否。常规密钥（regular key）仍然是一条权限宽泛的签名途径。检查它是否存在，以及签名者列表（signer list），然后记下哪些动作仍然可能。账户配置的公开证据，不能证明某人把秘密保管得多安全，也不能证明一把私钥是否真的无人知晓。
 - hi: नहीं। रेगुलर की (regular key) व्यापक अधिकारों वाला साइनिंग (signing) मार्ग बनी रहती है। उसकी उपस्थिति और साइनर लिस्ट (signer list) जाँचें, फिर लिखें कि कौन सी कार्रवाइयाँ संभव रहती हैं। खाता कॉन्फ़िगरेशन का सार्वजनिक साक्ष्य यह साबित नहीं कर सकता कि कोई सीक्रेट (secret) कितनी सुरक्षित रखता है या प्राइवेट की (private key) सच में अज्ञात है या नहीं।
 - ar: لا. يبقى المفتاح العادي (regular key) مسار توقيع (signing) بصلاحيات واسعة. افحص وجوده وقائمة الموقّعين (signer list)، ثم وثّق الإجراءات التي تبقى ممكنة. دليل عام على إعداد الحساب لا يستطيع إثبات مدى أمان تخزين شخص لسر، أو ما إذا كان مفتاح خاص (private key) مجهولاً حقاً.
+- sv: Nej. Regular key förblir en signeringsväg med breda befogenheter. Granska dess närvaro och signer list, dokumentera sedan vilka åtgärder som fortfarande är möjliga. Publika bevis på kontokonfiguration kan inte bevisa hur säkert någon lagrar en hemlighet eller om en privat nyckel verkligen är okänd.
 
 ## `no-trustline-exists.e4056ea4`
 
@@ -1862,6 +2004,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 不存在信任线（trust line）。
 - hi: कोई ट्रस्टलाइन (trustline) मौजूद नहीं।
 - ar: لا يوجد خط ثقة (trust line).
+- sv: Ingen trustline finns.
 
 ## `no-trustline-needed.3867ff13`
 
@@ -1875,6 +2018,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 不需要信任线（trust line）
 - hi: ट्रस्टलाइन (trustline) की ज़रूरत नहीं
 - ar: لا يلزم خط ثقة (trust line)
+- sv: Ingen trustline behövs
 
 ## `official-permission-delegation-guida.680580b1`
 
@@ -1888,6 +2032,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 官方的权限委托指南和当前警告
 - hi: आधिकारिक अनुमति डेलिगेशन (delegation) मार्गदर्शन और वर्तमान चेतावनियाँ
 - ar: إرشادات تفويض الصلاحيات الرسمية والتحذيرات الحالية
+- sv: Officiell vägledning om behörighetsdelegering och aktuella varningar
 
 ## `on-a-read-only-explorer-select-the-i.cdb893fe`
 
@@ -1901,6 +2046,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在只读账本浏览器（explorer）上，选择目标网络并搜索完整的 NFTokenID。找到当前所有者、发行方、分类码（taxon）、标志（flags）和 URI。如果浏览器没有解释标志，就用所链接的交易参考来解码。如果有观察时间和账本，请记下来。把远程元数据链接当作不可信的内容；不要为了显示一张图片而去签署请求。
 - hi: केवल-पढ़ने वाले एक्सप्लोरर पर इच्छित नेटवर्क चुनें और पूरा NFTokenID खोजें। वर्तमान मालिक, जारीकर्ता (issuer), टैक्सन (taxon), फ़्लैग (flags) और URI ढूँढें। यदि एक्सप्लोरर फ़्लैग न समझाए तो जुड़े लेनदेन संदर्भ से उन्हें पढ़ें। यदि उपलब्ध हो तो अवलोकन समय और लेजर लिखें। दूर के मेटाडेटा लिंक को अविश्वसनीय सामग्री मानें; चित्र दिखाने के लिए अनुरोध साइन न करें।
 - ar: في مستكشف للقراءة فقط، اختر الشبكة المقصودة وابحث عن NFTokenID كاملاً. حدّد المالك الحالي والمُصدِر (issuer) والتصنيف (taxon) والأعلام (flags) وURI. فك الأعلام باستخدام مرجع المعاملة المرتبط إذا لم يشرحها المستكشف. سجّل وقت الملاحظة والسجل إن توفرا. عامل روابط البيانات الوصفية (metadata) البعيدة كمحتوى غير موثوق؛ ولا توقّع (signing) طلباً لكشف صورة.
+- sv: På en skrivskyddad explorer, välj det avsedda nätverket och sök hela NFTokenID. Hitta aktuell ägare, emittent, taxon, flaggor och URI. Avkoda flaggor med den länkade transaktionsreferensen om explorern inte förklarar dem. Anteckna observationstid och ledger om det finns. Behandla fjärrlänkar till metadata som opålitligt innehåll; signera inte en begäran för att visa en bild.
 
 ## `our-fictional-neighborhood-club-want.30fb4b14`
 
@@ -1914,6 +2060,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 我们这家虚构的邻里俱乐部希望成员用积分预订工坊席位。整个课程都带着这同一个项目。Issuer A 这类标签是纸面上的标签，不是可用的地址。要点是在任何人创建资产之前，找出还没做出的决定。
 - hi: हमारा काल्पनिक मोहल्ला क्लब चाहता है कि सदस्य क्रेडिट से वर्कशॉप सीटें आरक्षित करें। इसी प्रोजेक्ट को पूरे पाठ्यक्रम में ले चलें। Issuer A जैसे लेबल कागज़ी लेबल हैं, उपयोग योग्य पते नहीं। उद्देश्य यह है कि कोई परिसंपत्ति बनाए उससे पहले छूटे निर्णय मिलें।
 - ar: يريد نادي الحي الخيالي أن يحجز الأعضاء مقاعد الورشة بالأرصدة. احمل هذا المشروع نفسه عبر الدورة. تسميات مثل Issuer A تسميات ورقية، وليست عناوين قابلة للاستخدام. المقصود إيجاد القرارات الناقصة قبل أن ينشئ أي شخص أصلاً.
+- sv: Vår fiktiva grannskapsklubb vill att medlemmar reserverar verkstadsplatser med krediter. För det här samma projektet genom kursen. Etiketter som Issuer A är pappersetiketter, inte användbara adresser. Poängen är att hitta saknade beslut innan någon skapar en tillgång.
 
 ## `owned-trustlines.fa5a4cf5`
 
@@ -1927,6 +2074,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 自有的信任线（trust line）
 - hi: स्वामित्व वाली ट्रस्टलाइन (trustlines)
 - ar: خطوط ثقة مملوكة (trust line)
+- sv: Ägda trustlines
 
 ## `ownership-alone-is-not-editing-permi.008cb31b`
 
@@ -1940,6 +2088,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 所有权本身不是编辑权限。对于可变的 NFT，NFTokenModify 仅限于发行方或经授权的铸造者；网络修正案（amendment）和钱包支持也有关系。
 - hi: स्वामित्व अकेले संपादन की अनुमति नहीं है। म्यूटेबल (mutable) NFT के लिए NFTokenModify जारीकर्ता (issuer) या अधिकृत मिंटर तक सीमित है; नेटवर्क संशोधन और वॉलेट समर्थन भी मायने रखते हैं।
 - ar: الملكية وحدها ليست إذن تحرير. لـ NFT القابل للتغيير، يقتصر NFTokenModify على المُصدِر (issuer) أو الساك المأذون؛ ويهم أيضاً تعديل الشبكة (amendment) ودعم المحفظة.
+- sv: Ägande ensamt är inte redigeringsbehörighet. För en föränderlig NFT är NFTokenModify begränsad till emittenten eller auktoriserad minter; nätverkets amendment och plånboksstöd spelar också roll.
 
 ## `payment-trustline-offer-nft-offer-or.5e4d07c6`
 
@@ -1953,6 +2102,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 是 Payment、信任线（trust line）、挂单（offer）、NFT 挂单，还是账户设置？
 - hi: Payment, ट्रस्टलाइन (trustline), ऑफ़र (offer), NFT ऑफ़र, या खाता सेटिंग?
 - ar: هل هي Payment، أم خط ثقة (trust line)، أم عرض (offer)، أم عرض NFT، أم إعداد حساب؟
+- sv: Payment, trustline, erbjudande, NFT-erbjudande eller kontoinställning?
 
 ## `phishing-and-fake-connection-flows.27a92c45`
 
@@ -1966,6 +2116,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 钓鱼和虚假的连接流程
 - hi: फ़िशिंग और नकली कनेक्शन प्रवाह
 - ar: التصيّد (phishing) ومسارات الاتصال المزيفة
+- sv: Phishing och falska anslutningsflöden
 
 ## `plan-for-reserves-and-removal.05cef868`
 
@@ -1979,6 +2130,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 为准备金（reserve）和移除做计划
 - hi: रिज़र्व (reserve) और हटाने की योजना बनाएँ
 - ar: خطّط للاحتياطيات (reserve) والإزالة
+- sv: Planera för reserver och borttagning
 
 ## `plan-reserve-inspection-separately-f.62e08c92`
 
@@ -1992,6 +2144,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把准备金（reserve）检查和代币数量分开计划。在实现真正的工具时，取得该网络当前的基础/增量准备金，以及该账户相关的所有者对象。不要把每一个可见的代币余额都乘上一个固定的 XRP 收费：信任线（trust line）和其他对象的规则有例外。
 - hi: टोकन मात्रा से अलग रिज़र्व (reserve) जाँच की योजना बनाएँ। वास्तविक उपकरण लागू करते समय नेटवर्क के वर्तमान आधार/वृद्धिशील रिज़र्व और खाते की संबंधित ओनर वस्तुएँ प्राप्त करें। हर दिखते टोकन बैलेंस को एक स्थिर XRP शुल्क से गुणा न करें: ट्रस्ट-लाइन (trust line) और अन्य वस्तु नियमों में अपवाद हैं।
 - ar: خطّط لفحص الاحتياطي (reserve) بشكل منفصل عن كمية الرمز. احصل على احتياطي الشبكة الأساسي والتزايدي الحالي وعناصر المالك ذات الصلة بالحساب عند تنفيذ أداة حقيقية. لا تضرب كل رصيد رمز ظاهر برسم XRP ثابت واحد: لقواعد خط الثقة (trust line) والعناصر الأخرى استثناءات.
+- sv: Planera reservgranskning separat från tokenmängden. Hämta nätverkets aktuella bas-/stegvisa reserver och kontots relevanta ägarobjekt när du implementerar ett verkligt verktyg. Multiplicera inte varje synligt tokensaldo med en fast XRP-avgift: regler för trust lines och andra objekt har undantag.
 
 ## `prove-mismatched-payments-cannot-unl.c94250d1`
 
@@ -2005,6 +2158,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 证明不匹配的支付不能解锁访问，重复项不能重复入账，过期和网络中断可以恢复，并且记录能在重启后保留。审阅确切的发布差异、账户权限和费用披露；演练备份/恢复和回滚（rollback）；指定支持和监控。一次顺利路径上的付款并不是完整验收。
 - hi: साबित करें कि बेमेल भुगतान पहुँच नहीं खोल सकते, डुप्लिकेट दोहरा क्रेडिट नहीं दे सकते, समाप्ति और नेटवर्क रुकावट से उबरा जा सकता है, और रिकॉर्ड रीस्टार्ट के बाद बचते हैं। सटीक रिलीज़ अंतर, खाता अथॉरिटी और फ़ीस खुलासा देखें; बैकअप/रिस्टोर और रोलबैक (rollback) का अभ्यास करें; सहायता और निगरानी तय करें। एक सफल-पथ भुगतान पूरी स्वीकृति नहीं है।
 - ar: أثبت أن المدفوعات غير المطابقة لا تتيح الوصول، وأن تكرار الطلبات لا يضيف الرصيد مرتين، وأن النظام يتعافى من انتهاء الصلاحية وانقطاع الشبكة، وأن السجلات تبقى محفوظة بعد إعادة التشغيل. راجع التغييرات الدقيقة في الإصدار وسلطة الحساب والإفصاح عن الرسوم؛ وتدرّب على النسخ الاحتياطي والاستعادة والتراجع (rollback)؛ وحدّد المسؤولين عن الدعم والمراقبة. نجاح دفعة واحدة في المسار المعتاد لا يعني اجتياز اختبارات القبول كاملة.
+- sv: Bevisa att felmatchade betalningar inte kan låsa upp åtkomst, att dubbletter inte kan kreditera två gånger, att utgång och nätverksavbrott återhämtar sig, och att poster överlever omstart. Granska den exakta release-diffen, kontobehörighet och avgiftsredovisning; öva säkerhetskopiering/återställning och rollback; tilldela support och övervakning. En betalning på den lyckliga vägen är inte full acceptans.
 
 ## `quorum.fdaafe2d`
 
@@ -2018,6 +2172,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 签名权重门槛（quorum）
 - hi: कोरम (quorum)
 - ar: نصاب (quorum)
+- sv: (same as English)
 
 ## `read-balance-limit-issuer-controls-a.88aa5ddc`
 
@@ -2031,6 +2186,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1}阅读余额、限额、发行方控制和准备金（reserve）影响，不要把设置变更和收到钱混在一起。
 - hi: {s1} बैलेंस, लिमिट (limit), जारीकर्ता (issuer) नियंत्रण और रिज़र्व (reserve) प्रभाव पढ़ें, सेटिंग बदलाव को पैसा पाने से न मिलाएँ।
 - ar: {s1} اقرأ الرصيد والحد وضوابط المُصدِر (issuer) وآثار الاحتياطي (reserve) من غير الخلط بين تغيير إعداد واستلام مال.
+- sv: {s1} Läs saldo, limit, emittentkontroller och reservföljder utan att blanda ihop en inställningsändring med att ta emot pengar.
 
 ## `record-the-network-nftokenid-issuer.20050e5d`
 
@@ -2044,6 +2200,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 记下网络、NFTokenID、发行方、当前所有者和分类码（taxon）。分类码把同一发行方的相关 NFT 归为一组；它不是稀有度的证明，也不是收藏已完成的承诺。所有权和铸造是不同的角色。
 - hi: नेटवर्क, NFTokenID, जारीकर्ता (issuer), वर्तमान मालिक और टैक्सन (taxon) लिखें। टैक्सन (taxon) एक जारीकर्ता के संबंधित NFT का समूह है; वह दुर्लभता का प्रमाण या यह वादा नहीं कि संग्रह पूरा हो गया। स्वामित्व और मिंटिंग अलग भूमिकाएँ हैं।
 - ar: سجّل الشبكة وNFTokenID والمُصدِر (issuer) والمالك الحالي والتصنيف (taxon). يجمع التصنيف رموز NFT المرتبطة من مُصدِر؛ وهو ليس برهان ندرة ولا وعداً بأن المجموعة اكتملت. الملكية والسك (mint) دوران مختلفان.
+- sv: Anteckna nätverket, NFTokenID, emittent, aktuell ägare och taxon. En taxon grupperar relaterade NFT:er från en emittent; den är inte bevis på sällsynthet eller ett löfte att en samling är färdig. Ägande och minting är olika roller.
 
 ## `redemption.843604af`
 
@@ -2057,6 +2214,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 赎回
 - hi: रिडेम्पशन (redemption)
 - ar: استرداد (redemption)
+- sv: Inlösen
 
 ## `regular-key.26e205f4`
 
@@ -2070,6 +2228,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 常规密钥（regular key）
 - hi: रेगुलर की (regular key)
 - ar: مفتاح عادي (regular key)
+- sv: (same as English)
 
 ## `regular-key.77459c09`
 
@@ -2083,6 +2242,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 常规密钥（regular key）
 - hi: रेगुलर की (regular key)
 - ar: مفتاح عادي (regular key)
+- sv: (same as English)
 
 ## `regular-keys-and-multisigning.5d237b3f`
 
@@ -2096,6 +2256,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 常规密钥（regular key）与多重签名（multisigning）
 - hi: रेगुलर की (regular key) और मल्टीसाइनिंग (multisigning)
 - ar: المفاتيح العادية (regular key) والتوقيع المتعدد (multisigning)
+- sv: Regular keys och multisigning
 
 ## `regular-keys.33fe0531`
 
@@ -2109,6 +2270,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 常规密钥（regular key）
 - hi: रेगुलर की (regular keys)
 - ar: مفاتيح عادية (regular key)
+- sv: (same as English)
 
 ## `rehearse-an-uncertain-transaction-a.dd025fa6`
 
@@ -2122,6 +2284,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 演练一笔不确定的交易：哈希存在，但查询找不到它。保留原来的意图和有界限的到期证据。在得出“未被纳入”的结论之前，先问所查询的服务器是否有所需的历史，以及是否已经过了相关的账本边界。不要仅仅因为一次查询是空的，就发出一笔新的支付。
 - hi: अनिश्चित लेनदेन का अभ्यास करें: हैश मौजूद है पर लुकअप उसे नहीं पाता। मूल इरादा और समाप्ति की निर्धारित सीमा का साक्ष्य रखें। गैर-शामिल होने का निष्कर्ष निकालने से पहले पूछें कि पूछे गए सर्वर के पास ज़रूरी इतिहास है और वह संबंधित लेजर सीमा पार कर चुका है या नहीं। केवल एक खाली लुकअप के कारण नया भुगतान न भेजें।
 - ar: تدرّب على معاملة غير مؤكدة: توجد تجزئة لكن البحث لا يجدها. أبقِ القصد الأصلي ودليل انتهاء الصلاحية المحدود. اسأل هل لدى الخادم المستعلَم التاريخ المطلوب وهل تجاوز حد السجل المعني قبل أن تستنتج عدم الإدراج. لا تصدر دفعة جديدة لمجرد أن بحثاً واحداً كان فارغاً.
+- sv: Öva en osäker transaktion: en hash finns men en sökning kan inte hitta den. Behåll den ursprungliga avsikten och beviset för begränsad utgång. Fråga om den tillfrågade servern har den historik som krävs och har passerat den relevanta ledger-gränsen innan du drar slutsatsen att den inte togs med. Utfärda inte en ny betalning bara för att en sökning var tom.
 
 ## `repays-with-loanpay-each-payment-cov.702af75a`
 
@@ -2135,6 +2298,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 用 LoanPay 还款。每次还款包含本金、利息和费用。
 - hi: LoanPay से चुकाता है। हर भुगतान में मूलधन, ब्याज और फ़ीस शामिल होती है।
 - ar: يسدد عبر LoanPay. تغطي كل دفعة أصل المبلغ والفائدة والرسوم.
+- sv: Återbetalar med LoanPay. Varje betalning täcker kapital, ränta och avgifter.
 
 ## `reserve-calculator.67176307`
 
@@ -2148,6 +2312,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 准备金（reserve）计算器
 - hi: रिज़र्व (reserve) कैलकुलेटर
 - ar: حاسبة الاحتياطي (reserve)
+- sv: Reservkalkylator
 
 ## `reserve.187579e3`
 
@@ -2161,6 +2326,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 准备金（reserve）
 - hi: रिज़र्व (reserve)
 - ar: احتياطي (reserve)
+- sv: Reserv
 
 ## `reserves.5ac63fc4`
 
@@ -2174,6 +2340,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 准备金（reserve）
 - hi: रिज़र्व (reserves)
 - ar: احتياطيات (reserve)
+- sv: Reserver
 
 ## `review-regular-key-and-signer-list-s.f0f0de49`
 
@@ -2187,6 +2354,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 审阅常规密钥（regular key）和签名者列表（signer list）设置。
 - hi: रेगुलर-की (regular key) और साइनर-लिस्ट (signer list) सेटिंग की समीक्षा करें।
 - ar: راجع إعدادات المفتاح العادي (regular key) وقائمة الموقّعين (signer list).
+- sv: Granska inställningar för regular key och signer list.
 
 ## `rotate-regular-keys-or-signer-lists.e8c00579`
 
@@ -2200,6 +2368,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在适当的时候轮换常规密钥（regular key）或签名者列表（signer list）。
 - hi: उचित होने पर रेगुलर की (regular key) या साइनर लिस्ट (signer list) बदलें।
 - ar: دوّر المفاتيح العادية (regular key) أو قوائم الموقّعين (signer list) عندما يناسب ذلك.
+- sv: Byt ut regular keys eller signer lists när det är lämpligt.
 
 ## `save-a-one-page-asset-specification.286034dc`
 
@@ -2213,6 +2382,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 保存一页资产规格，写上用途、所选标准、网络、身份、赎回条款、供应量计算和尚未解决的权限问题。在第 2 课你会加上一件单独的收藏品；不要把积分和收藏品当成同一项资产。
 - hi: उद्देश्य, चुना मानक, नेटवर्क, पहचान, रिडेम्पशन (redemption) शर्तें, आपूर्ति गणना और खुले अथॉरिटी प्रश्नों वाला एक-पृष्ठ परिसंपत्ति विनिर्देश सहेजें। पाठ 2 में आप अलग संग्रहणीय वस्तु जोड़ेंगे; क्रेडिट और संग्रहणीय वस्तु को एक ही परिसंपत्ति न मानें।
 - ar: احفظ مواصفة أصل من صفحة واحدة فيها الغرض والمعيار المختار والشبكة والهوية وشروط الاسترداد (redemption) وحساب المعروض وأسئلة السلطة المفتوحة. في الدرس 2 ستضيف مقتنى منفصلاً؛ لا تعامل الرصيد والمقتنى كأصل واحد.
+- sv: Spara en ensidig tillgångsspecifikation med syfte, vald standard, nätverk, identitet, inlösenvillkor, utbudsberäkning och öppna behörighetsfrågor. I lektion 2 lägger du till ett separat samlarobjekt; behandla inte krediten och samlarobjektet som samma tillgång.
 
 ## `save-the-authority-map-and-plain-eng.f68c90c5`
 
@@ -2226,6 +2396,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 保存权限图和白话的控制披露。请另一个人解释常规密钥（regular key）如何改变这个三取二的例子。如果他们说不清，就先改进说明，再进入签名流程那一课。
 - hi: अथॉरिटी का नक्शा और सरल भाषा में नियंत्रणों का खुलासा सहेजें। किसी दूसरे व्यक्ति से समझाने को कहें कि रेगुलर की (regular key) तीन-में-से-दो वाले उदाहरण को कैसे बदलती है। यदि वे न समझा सकें, तो साइनिंग-फ़्लो (signing) पाठ पर जाने से पहले स्पष्टीकरण सुधारें।
 - ar: احفظ خريطة السلطة وإفصاح الضوابط بلغة مبسطة. اطلب من شخص آخر أن يشرح كيف يغيّر المفتاح العادي (regular key) مثال اثنين من ثلاثة. إذا لم يستطع، حسّن الشرح قبل الانتقال إلى درس مسار التوقيع (signing).
+- sv: Spara behörighetskartan och kontrollredovisningen på enkel svenska. Låt en annan person förklara hur regular key ändrar två-av-tre-exemplet. Om de inte kan, förbättra förklaringen innan du går vidare till lektionen om signeringsflöde.
 
 ## `scammers-can-trick-you-into-authoriz.82c7e021`
 
@@ -2239,6 +2410,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 骗子可以诱使你自己去授权这笔交易。
 - hi: ठग आपसे स्वयं लेनदेन अधिकृत करवा सकते हैं।
 - ar: يستطيع المحتالون خداعك لتأذن بالمعاملة بنفسك.
+- sv: Bedragare kan lura dig att själv auktorisera transaktionen.
 
 ## `secret-seed.e3cdd578`
 
@@ -2252,6 +2424,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 秘密种子（seed）
 - hi: गुप्त सीड (secret seed)
 - ar: بذرة سرية (seed)
+- sv: Hemlig seed
 
 ## `seed-shared.43114c2d`
 
@@ -2265,6 +2438,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 种子（seed）已共享：
 - hi: सीड साझा (seed shared):
 - ar: بذرة (seed) مُشاركة:
+- sv: Seed delad:
 
 ## `seed.32fe9f5b`
 
@@ -2278,6 +2452,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 种子（seed）
 - hi: सीड (seed)
 - ar: بذرة (seed)
+- sv: (same as English)
 
 ## `seeds-keys-and-signatures.5b661568`
 
@@ -2291,6 +2466,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 种子（seed）、密钥与签名
 - hi: सीड (seed), की (keys) और सिग्नेचर (signature)
 - ar: البذور (seed) والمفاتيح والتواقيع (signing)
+- sv: Seeds, nycklar och signaturer
 
 ## `separate-a-balance-restriction-from.9ab9e330`
 
@@ -2304,6 +2480,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把余额限制与追回（clawback）或 NFT 销毁（burn）分开。询问正在使用的确切资产标准和控制。
 - hi: बैलेंस प्रतिबंध को क्लॉबैक (clawback) या NFT बर्न (burn) से अलग करें। सटीक परिसंपत्ति मानक और इस्तेमाल हो रहा नियंत्रण पूछें।
 - ar: افصل قيد الرصيد عن السحب (clawback) أو حرق NFT (burn). اطلب معيار الأصل والضابط المستخدمين بالضبط.
+- sv: Skilj en saldobegränsning från clawback eller NFT-bränning. Fråga efter den exakta tillgångsstandarden och den kontroll som används.
 
 ## `separate-freeze-authorization-clawba.254e71c0`
 
@@ -2317,6 +2494,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在披露里把冻结（freeze）、授权、追回（clawback）和签名权限分开。
 - hi: अपने खुलासे में फ़्रीज़ (freeze), ऑथराइज़ेशन (authorization), क्लॉबैक (clawback) और साइनिंग अथॉरिटी (signing authority) अलग करें।
 - ar: افصل في إفصاحك التجميد (freeze) والتفويض (authorization) والسحب (clawback) وسلطة التوقيع (signing).
+- sv: Skilj freeze, auktorisering, clawback och signeringsbehörighet åt i din redovisning.
 
 ## `separate-product-revenue-from-xrpl-n.48a70ebe`
 
@@ -2330,6 +2508,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把产品收入和 XRPL 网络费用分开。
 - hi: उत्पाद राजस्व को XRPL नेटवर्क फ़ीस से अलग करें।
 - ar: افصل إيراد المنتج عن رسوم شبكة XRPL.
+- sv: Separera produktintäkter från XRPL-nätverksavgifter.
 
 ## `separate-recovery-layers-reverting-a.e8e2e17b`
 
@@ -2343,6 +2522,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把恢复的各层分开。退回一个页面可以藏起一个坏按钮；恢复数据库可能丢失更新的正当收据；两者都不会撤销账本转让。写下备份边界、恢复核对，以及对账如何保留备份点之后的交易。
 - hi: रिकवरी परतें अलग करें। पेज को पुराने संस्करण पर लौटाने से खराब बटन छिप सकता है; डेटाबेस रिस्टोर करने से नई वैध रसीदें खो सकती हैं; दोनों में से कोई लेजर ट्रांसफ़र नहीं उलटता। बैकअप सीमाएँ, रिस्टोर सत्यापन और यह लिखें कि मिलान (reconciliation) बैकअप बिंदु के बाद के लेनदेन कैसे बचाता है।
 - ar: افصل طبقات الاستعادة. إرجاع صفحة قد يخفي زراً سيئاً؛ واستعادة قاعدة بيانات قد تفقد إيصالات مشروعة أحدث؛ ولا يعكس أي منهما نقل السجل. وثّق حدود النسخ الاحتياطي والتحقق من الاستعادة وكيف تحفظ المطابقة (reconciliation) المعاملات بعد نقطة النسخ.
+- sv: Separera återställningslager. Att återställa en sida kan dölja en dålig knapp; att återställa en databas kan förlora nyare legitima kvitton; ingetdera vänder ledger-överföringar. Dokumentera säkerhetskopians gränser, verifiering av återställning och hur avstämning bevarar transaktioner efter säkerhetskopians punkt.
 
 ## `settings-that-can-control-whether-th.33debda7`
 
@@ -2356,6 +2536,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 可以控制该 NFT 能否转让、以及发行方能否销毁（burn）它的设置。
 - hi: वे सेटिंग जो नियंत्रित कर सकती हैं कि NFT ट्रांसफ़र हो सकता है या नहीं और जारीकर्ता (issuer) उसे बर्न (burn) कर सकता है या नहीं।
 - ar: إعدادات يمكن أن تتحكم في ما إذا كان NFT قابلاً للنقل وما إذا كان المُصدِر (issuer) يستطيع حرقه (burn).
+- sv: Inställningar som kan styra om NFT:n är överförbar och om emittenten kan bränna den.
 
 ## `signer-list.166a4390`
 
@@ -2369,6 +2550,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 签名者列表（signer list）
 - hi: साइनर लिस्ट (signer list)
 - ar: قائمة موقّعين (signer list)
+- sv: (same as English)
 
 ## `simple-slippage-visual.076d9ff0`
 
@@ -2382,6 +2564,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 简单的滑点示意
 - hi: सरल स्लिपेज (slippage) दृश्य
 - ar: عرض بسيط للانزلاق (slippage)
+- sv: Enkel slippage-visualisering
 
 ## `slippage-and-pool-depth.e68d4e14`
 
@@ -2395,6 +2578,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 滑点与池的深度
 - hi: स्लिपेज (slippage) और पूल गहराई
 - ar: الانزلاق (slippage) وعمق المجمع
+- sv: Slippage och pooldjup
 
 ## `slippage.98bc091b`
 
@@ -2408,6 +2592,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 滑点
 - hi: स्लिपेज (slippage)
 - ar: انزلاق (slippage)
+- sv: (same as English)
 
 ## `someone-asks-for-your-seed.d7298656`
 
@@ -2421,6 +2606,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1} 有人向你索取种子（seed）。
 - hi: {s1} कोई आपका सीड (seed) माँगता है।
 - ar: {s1} يطلب أحدهم بذرتك (seed).
+- sv: {s1} Någon ber om din seed.
 
 ## `start-here-be-able-to-distinguish-a.8a3a6b4c`
 
@@ -2434,6 +2620,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 从这里开始。要能分清公开的账户地址和私密的签名秘密。如果不熟悉，请先阅读钱包基础。你只需要一个笔记本；不需要账户、资金或编程工具。
 - hi: यहीं से शुरू करें। सार्वजनिक खाता पते को निजी साइनिंग सीक्रेट (signing secret) से अलग पहचान सकें। यदि यह अपरिचित हो, तो पहले वॉलेट बेसिक्स पढ़ें। आपको केवल नोटबुक चाहिए; खाता, धन या कोडिंग उपकरण नहीं।
 - ar: ابدأ هنا. كن قادراً على تمييز عنوان حساب عام من سر توقيع (signing) خاص. إذا كان ذلك غير مألوف، اقرأ أساسيات المحفظة أولاً. تحتاج دفتراً فقط؛ لا حساب ولا أموال ولا أدوات برمجة.
+- sv: Börja här. Kunna skilja en publik kontoadress från en privat signeringshemlighet. Om det är obekant, läs Wallet Basics först. Du behöver bara ett anteckningsblock; inget konto, inga medel och inga kodverktyg.
 
 ## `technical-references-checked-3-octob.9bab9f8c`
 
@@ -2447,6 +2634,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 技术参考核对于 2026 年 10 月 3 日。网络修正案（amendment）、钱包支持和准备金（reserve）规则都可能改变。在实现真实交易之前，请查看当前文档。
 - hi: तकनीकी संदर्भ 3 अक्टूबर 2026 को जाँचे गए। नेटवर्क संशोधन, वॉलेट समर्थन और रिज़र्व (reserve) नियम बदल सकते हैं। वास्तविक लेनदेन लागू करने से पहले वर्तमान दस्तावेज़ जाँचें।
 - ar: فُحصت المراجع التقنية في 3 أكتوبر 2026. يمكن أن تتغير تعديلات الشبكة (amendment) ودعم المحفظة وقواعد الاحتياطي (reserve). تحقق من الوثائق الحالية قبل تنفيذ معاملات حقيقية.
+- sv: Tekniska referenser kontrollerade 3 oktober 2026. Nätverkets amendments, plånboksstöd och reservregler kan ändras. Kontrollera aktuell dokumentation innan du implementerar verkliga transaktioner.
 
 ## `the-club-calls-this-collectible-perm.688a760e`
 
@@ -2460,6 +2648,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 俱乐部把这件收藏品称为永久的，但示例明确允许更改 URI，以及经发行方授权的销毁（burn）。把这个说法改写成：一件可转让的收藏品，发行方控制已披露，内容托管在外部。保存计划和许可要分开写明。更清楚的承诺，比一枚“永久”徽章更有用。
 - hi: क्लब इस संग्रहणीय वस्तु को स्थायी कहता है, पर नमूना URI बदलाव और जारीकर्ता-अधिकृत बर्न (burn) की स्पष्ट अनुमति देता है। दावे को ऐसे लिखें: बताए गए जारीकर्ता (issuer) नियंत्रण और बाहर होस्ट की गई सामग्री वाली ट्रांसफ़र योग्य संग्रहणीय वस्तु। संरक्षण योजना और लाइसेंस अलग बताएँ। स्पष्ट वादा स्थायित्व बैज से अधिक उपयोगी है।
 - ar: يصف النادي هذا المقتنى بأنه دائم، لكن المثال يسمح صراحة بتغييرات URI وبحرق (burn) يأذن به المُصدِر (issuer). أعد كتابة الادعاء هكذا: مقتنى قابل للنقل مع ضوابط مُصدِر مفصح عنها ومحتوى مستضاف خارجياً. اذكر خطة الحفظ والترخيص بشكل منفصل. الوعد الأوضح أنفع من شارة الدوام.
+- sv: Klubben kallar det här samlarobjektet permanent, men exemplet tillåter uttryckligen URI-ändringar och emittentauktoriserad bränning. Skriv om påståendet som: ett överförbart samlarobjekt med redovisade emittentkontroller och externt hostat innehåll. Ange bevarandeplanen och licensen separat. Ett tydligare löfte är mer användbart än ett permanentmärke.
 
 ## `the-club-now-proposes-an-optional-co.3e0bfebc`
 
@@ -2473,6 +2662,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 俱乐部现在提议一枚可选的纪念 NFT。它和积分是分开的。使用这条虚构记录：网络 Testnet；NFT 身份 Record N；发行方 Issuer A；所有者 Member B；可转让：是；可销毁（burn）：是；可变：是；转让费字段 1,000；URI 为一个 HTTPS 元数据页面。这些是描述字段，不是交易 JSON。
 - hi: क्लब अब एक वैकल्पिक स्मारक NFT प्रस्तावित करता है। वह क्रेडिट से अलग है। यह काल्पनिक रिकॉर्ड इस्तेमाल करें: नेटवर्क Testnet; NFT पहचान Record N; जारीकर्ता Issuer A; मालिक Member B; ट्रांसफ़रेबल हाँ; बर्न करने योग्य (burnable) हाँ; म्यूटेबल (mutable) हाँ; ट्रांसफ़र-फ़ीस फ़ील्ड 1,000; URI एक HTTPS मेटाडेटा पृष्ठ। ये वर्णनात्मक फ़ील्ड हैं, लेनदेन JSON नहीं।
 - ar: يقترح النادي الآن NFT تذكارياً اختيارياً. إنه منفصل عن الأرصدة. استخدم هذا السجل الخيالي: الشبكة Testnet؛ هوية NFT هي Record N؛ المُصدِر Issuer A؛ المالك Member B؛ قابل للنقل نعم؛ قابل للحرق (burn) نعم؛ قابل للتغيير نعم؛ حقل رسم النقل 1,000؛ URI صفحة بيانات وصفية (metadata) عبر HTTPS. هذه حقول وصفية، وليست JSON معاملة.
+- sv: Klubben föreslår nu en valfri minnes-NFT. Den är separat från krediterna. Använd den här fiktiva posten: nätverk Testnet; NFT-identitet Record N; emittent Issuer A; ägare Member B; överförbar ja; brännbar ja; föränderlig ja; överföringsavgiftsfält 1 000; URI en HTTPS-metadatasida. Detta är beskrivande fält, inte transaktions-JSON.
 
 ## `the-minimum-combined-signer-weight-n.8c1f333f`
 
@@ -2486,6 +2676,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 一笔多重签名交易所需的最低合计签名者权重。
 - hi: मल्टी-साइन लेनदेन के लिए ज़रूरी न्यूनतम संयुक्त साइनर वेट (signer weight)।
 - ar: الحد الأدنى لمجموع أوزان الموقّعين اللازم لمعاملة متعددة التوقيع (multisigning).
+- sv: Den minsta kombinerade signeringsvikt som behövs för en multisignerad transaktion.
 
 ## `the-network-fee-goes-to-validators-x.e7651eb0`
 
@@ -2499,6 +2690,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1} 网络费用付给验证者。{br2}{s3}XRPL 的交易费用会被销毁。
 - hi: {s1} नेटवर्क फ़ीस वैलिडेटरों को जाती है।{br2}{s3} XRPL लेनदेन लागत नष्ट होती है।
 - ar: {s1} رسم الشبكة يذهب إلى المدققين (validators).{br2}{s3} تُدمَّر تكاليف معاملات XRPL.
+- sv: {s1} Nätverksavgiften går till validatorer.{br2}{s3} XRPL-transaktionskostnader förstörs.
 
 ## `the-screenshot-does-not-identify-the.90d66079`
 
@@ -2512,6 +2704,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 这张截图并不能标识这枚 NFT。取得它的网络和 NFTokenID，检查发行方和所有者，然后检查标志（flags）和 URI。可变的元数据和外部托管需要一份披露和保存计划。账本所有权不会自动转移版权，也不能证明图片永久可用。
 - hi: स्क्रीनशॉट NFT की पहचान नहीं करता। उसका नेटवर्क और NFTokenID प्राप्त करें, जारीकर्ता (issuer) और मालिक जाँचें, फिर फ़्लैग (flags) और URI जाँचें। म्यूटेबल (mutable) मेटाडेटा और बाहरी होस्टिंग के लिए खुलासा और संरक्षण योजना चाहिए। लेजर स्वामित्व अपने आप कॉपीराइट ट्रांसफ़र नहीं करता और स्थायी छवि उपलब्धता साबित नहीं करता।
 - ar: لقطة الشاشة لا تحدّد NFT. احصل على شبكته وNFTokenID، وافحص المُصدِر (issuer) والمالك، ثم افحص الأعلام (flags) وURI. البيانات الوصفية (metadata) القابلة للتغيير والاستضافة الخارجية تحتاجان إفصاحاً وخطة حفظ. ملكية السجل لا تنقل حقوق النشر تلقائياً ولا تثبت بقاء الصورة بشكل دائم.
+- sv: Skärmdumpen identifierar inte NFT:n. Hämta dess nätverk och NFTokenID, granska emittent och ägare, granska sedan flaggor och URI. Föränderlig metadata och extern hosting kräver redovisning och en bevarandeplan. Ledger-ägande överför inte automatiskt upphovsrätt och bevisar inte permanent bildtillgänglighet.
 
 ## `the-secret-authority-that-proves-you.94c08ea2`
 
@@ -2525,6 +2718,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 证明你控制该账户的秘密权限。谁控制密钥，谁就控制账户。
 - hi: वह गुप्त अथॉरिटी जो साबित करती है कि आप खाता नियंत्रित करते हैं। जिसके पास की (keys) हैं, उसके पास खाता है।
 - ar: السلطة السرية التي تثبت أنك تتحكم في الحساب. من يتحكم في المفاتيح يتحكم في الحساب.
+- sv: Den hemliga behörighet som bevisar att du styr kontot. Den som styr nycklarna styr kontot.
 
 ## `the-server-side-part-of-an-applicati.d228df9c`
 
@@ -2538,6 +2732,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 应用中存放秘密和权威订单检查的服务器端部分。
 - hi: ऐप्लिकेशन का सर्वर-पक्ष, जहाँ सीक्रेट (secret) और आधिकारिक ऑर्डर जाँच रहती हैं।
 - ar: جزء التطبيق على الخادم حيث تنتمي الأسرار وفحوص الطلب المعتمدة.
+- sv: Den serversidiga delen av en applikation där hemligheter och auktoritativa orderkontroller hör hemma.
 
 ## `the-share-of-the-broker-s-total-debt.ff3778fe`
 
@@ -2551,6 +2746,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 经纪人总债务中必须被覆盖的比例。低于这个比例，经纪人不能发放新贷款，也不能收取费用。
 - hi: ब्रोकर के कुल कर्ज़ का वह हिस्सा जो कवर होना ज़रूरी है। इससे नीचे होने पर ब्रोकर नए लोन नहीं दे सकता और फ़ीस नहीं ले सकता।
 - ar: الجزء من إجمالي دين الوسيط الذي يجب تغطيته. وتحته لا يستطيع الوسيط منح قروض جديدة ولا تلقي الرسوم.
+- sv: Andelen av brokerns totala skuld som måste täckas. Under den kan brokern inte ge nya lån eller ta emot avgifter.
 
 ## `the-website-says-nobody-can-alter-th.18cab641`
 
@@ -2564,6 +2760,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 网站说，因为主密钥签名已禁用，所以没有人能改动这项资产。你的图上有一把常规密钥（regular key）。用对已启用途径和剩余能力的准确陈述替换这个说法。你没有足够的证据声称没有人知道一把密钥，也不能认证团队的保管做法。
 - hi: वेबसाइट कहती है कि मास्टर साइनिंग (master signing) बंद होने से कोई परिसंपत्ति नहीं बदल सकता। आपका नक्शा रेगुलर की (regular key) दिखाता है। दावे को चालू मार्गों और बची क्षमताओं के सटीक कथन से बदलें। यह दावा करने के लिए पर्याप्त साक्ष्य नहीं कि कोई की (key) नहीं जानता, या टीम की भंडारण प्रथाएँ प्रमाणित करने के लिए।
 - ar: يقول الموقع إن لا أحد يستطيع تغيير الأصل لأن التوقيع بالمفتاح الرئيسي (master key) معطّل. تُظهر خريطتك مفتاحاً عادياً (regular key). استبدل الادعاء ببيان دقيق للمسارات المفعّلة والقدرات المتبقية. ليس لديك دليل كافٍ لتدّعي أن لا أحد يعرف مفتاحاً، أو لتشهد على ممارسات تخزين الفريق.
+- sv: Webbplatsen säger att ingen kan ändra tillgången för att mastersignering är inaktiverad. Din karta visar en regular key. Ersätt påståendet med ett korrekt uttalande om de aktiverade vägarna och kvarvarande förmågor. Du har inte tillräckliga bevis för att påstå att ingen känner till en nyckel, eller för att intyga teamets lagringsrutiner.
 
 ## `think-of-xrpl-as-the-shared-database.0c61a794`
 
@@ -2577,6 +2774,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把 XRPL 想成应用底下的共享数据库。Xaman、交易所、账本浏览器（explorer）、游戏和市场都是界面。账本才是它们正在读取和写入的记录。
 - hi: XRPL को ऐप के नीचे साझा डेटाबेस मानें। Xaman, एक्सचेंज, एक्सप्लोरर, गेम और मार्केटप्लेस इंटरफ़ेस हैं। लेजर वह रिकॉर्ड है जिसे वे पढ़ और लिख रहे हैं।
 - ar: فكّر في XRPL كقاعدة البيانات المشتركة تحت التطبيقات. Xaman والمنصات والمستكشفون والألعاب والأسواق واجهات. السجل هو القيد الذي تقرأه هذه الواجهات وتكتب إليه.
+- sv: Tänk på XRPL som den delade databasen under apparna. Xaman, börser, explorers, spel och marknadsplatser är gränssnitt. Ledger är den post de läser från och skriver till.
 
 ## `this-is-an-inspection-exercise-not-a.3723d0c3`
 
@@ -2590,6 +2788,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 这是一次检查练习，不是黑洞化（blackholing）的做法。跟随这一课时，不要禁用密钥、设置不可逆标志（flags），或移除签名者。
 - hi: यह जाँच अभ्यास है, ब्लैकहोलिंग (blackholing) की विधि नहीं। इस पाठ का पालन करते हुए न तो की (keys) बंद करें, न अपरिवर्तनीय फ़्लैग (flags) सेट करें, न साइनर (signer) हटाएँ।
 - ar: هذا تمرين فحص، لا وصفة للثقب الأسود (blackholing). لا تعطّل المفاتيح ولا تضبط أعلاماً (flags) لا رجعة فيها ولا تُزِل الموقّعين أثناء اتباع هذا الدرس.
+- sv: Detta är en granskningsövning, inte ett blackholing-recept. Inaktivera inte nycklar, sätt inte oåterkalleliga flaggor och ta inte bort signerare medan du följer den här lektionen.
 
 ## `this-lesson-follows-the-classic-trus.fc252c0f`
 
@@ -2603,6 +2802,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 这一课遵循经典的信任线（trust line）代币模型。XRPL 还有多用途代币（MPTs），标识和能力都不同。请有意选择标准，并在跟随教程之前检查目标网络和钱包支持。这些课不会创建其中任何一种代币。
 - hi: यह पाठ क्लासिक ट्रस्ट-लाइन (trust line) टोकन मॉडल का पालन करता है। XRPL में Multi-Purpose Tokens (MPTs) भी हैं, जिनके पहचानकर्ता और क्षमताएँ अलग हैं। मानक जानबूझकर चुनें और ट्यूटोरियल से पहले इच्छित नेटवर्क तथा वॉलेट समर्थन जाँचें। ये पाठ दोनों में से किसी प्रकार का टोकन नहीं बनाते।
 - ar: يتبع هذا الدرس نموذج رمز خط الثقة (trust line) الكلاسيكي. لدى XRPL أيضاً رموز متعددة الأغراض (MPTs)، بمعرّفات وقدرات مختلفة. اختر المعيار عمداً وتحقق من الشبكة المقصودة ودعم المحفظة قبل اتباع درس. هذه الدروس لا تنشئ أياً من نوعي الرمز.
+- sv: Den här lektionen följer den klassiska trust-line-tokenmodellen. XRPL har också Multi-Purpose Tokens (MPT:er), med andra identifierare och förmågor. Välj standarden medvetet och kontrollera det avsedda nätverket och plånboksstödet innan du följer en handledning. De här lektionerna skapar ingen av de två tokensorterna.
 
 ## `total-balance-is-not-the-same-as-xrp.cd4ebe84`
 
@@ -2616,6 +2816,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 总余额并不等于扣除准备金（reserve）和费用需要之后可用的 XRP。在更改无关的设置之前，请检查确切结果和当前准备金规则。
 - hi: कुल बैलेंस उस XRP के समान नहीं जो रिज़र्व (reserve) और फ़ीस ज़रूरतों के ऊपर उपलब्ध है। असंबंधित सेटिंग बदलने से पहले सटीक परिणाम और वर्तमान रिज़र्व नियम जाँचें।
 - ar: الرصيد الكلي ليس نفسه XRP المتاح فوق حاجات الاحتياطي (reserve) والرسم. تحقق من النتيجة بالضبط وقواعد الاحتياطي الحالية قبل تغيير إعدادات غير ذات صلة.
+- sv: Totalsaldot är inte samma sak som XRP som finns tillgängligt över reserv- och avgiftsbehov. Kontrollera det exakta resultatet och aktuella reservregler innan du ändrar orelaterade inställningar.
 
 ## `transfer-fee.3a7f5395`
 
@@ -2629,6 +2830,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 转让费
 - hi: ट्रांसफ़र फ़ीस (transfer fee)
 - ar: رسم النقل
+- sv: Överföringsavgift
 
 ## `trust-line.ecacf5fe`
 
@@ -2642,6 +2844,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）
 - hi: ट्रस्ट लाइन (trust line)
 - ar: خط ثقة (trust line)
+- sv: (same as English)
 
 ## `trust-lines.145a705b`
 
@@ -2655,6 +2858,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）
 - hi: ट्रस्ट लाइनें (trust lines)
 - ar: خطوط الثقة (trust line)
+- sv: (same as English)
 
 ## `trust-lines.d4c063e8`
 
@@ -2668,6 +2872,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）：
 - hi: ट्रस्ट लाइनें (trust lines):
 - ar: خطوط الثقة (trust line):
+- sv: (same as English)
 
 ## `trust-lines.fdb24683`
 
@@ -2681,6 +2886,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1}信任线（trust line）
 - hi: {s1}ट्रस्ट लाइनें (trust lines)
 - ar: {s1}خطوط الثقة (trust line)
+- sv: (same as English)
 
 ## `trustline-usually-required.cb68ce8d`
 
@@ -2694,6 +2900,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 通常需要信任线（trust line）
 - hi: ट्रस्टलाइन (trustline) आमतौर पर ज़रूरी
 - ar: خط الثقة (trust line) مطلوب عادة
+- sv: Trustline krävs oftast
 
 ## `trustline-visualizer.1fb70a8d`
 
@@ -2707,6 +2914,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）示意
 - hi: ट्रस्टलाइन (trustline) विज़ुअलाइज़र
 - ar: عارض خط الثقة (trust line)
+- sv: Trustline-visualisering
 
 ## `trustline.9ba9cbe8`
 
@@ -2720,6 +2928,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）
 - hi: ट्रस्टलाइन (trustline)
 - ar: خط ثقة (trust line)
+- sv: (same as English)
 
 ## `trustlines.57b2be31`
 
@@ -2733,6 +2942,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）
 - hi: ट्रस्टलाइनें (trustlines)
 - ar: خطوط الثقة (trust line)
+- sv: (same as English)
 
 ## `trustset-creates-or-modifies-a-trust.a6fb1a7c`
 
@@ -2746,6 +2956,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: TrustSet 创建或修改一条信任线（trust line）关系。它的 LimitAmount 标识货币、对方发行方和限额。原生 XRP 不使用信任线（trust line）。这一课讲的是信任线代币，不是 MPT 授权。
 - hi: TrustSet ट्रस्ट-लाइन (trust line) संबंध बनाता या बदलता है। उसका LimitAmount मुद्रा, प्रतिपक्ष जारीकर्ता (issuer) और लिमिट (limit) पहचानता है। मूल XRP ट्रस्ट लाइन का उपयोग नहीं करता। यह पाठ ट्रस्ट-लाइन टोकन कवर करता है, MPT ऑथराइज़ेशन (authorization) नहीं।
 - ar: ينشئ TrustSet علاقة خط ثقة (trust line) أو يعدّلها. يحدّد LimitAmount العملة والمُصدِر (issuer) المقابل والحد. لا يستخدم XRP الأصلي خطوط الثقة. يغطي هذا الدرس رموز خط الثقة، لا تفويض MPT.
+- sv: TrustSet skapar eller ändrar en trust-line-relation. Dess LimitAmount identifierar valutan, motparts-emittenten och limiten. Native XRP använder inte trust lines. Den här lektionen täcker trust-line-tokens, inte MPT-auktorisering.
 
 ## `two-of-three-signers-exist-alongside.90b1f87d`
 
@@ -2759,6 +2970,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 三取二的签名者旁边还有一把已启用的常规密钥（regular key）。是不是每一个动作都被强制经过两个人？
 - hi: तीन में से दो साइनरों (signer) की आवश्यकता वाली व्यवस्था के साथ एक चालू रेगुलर की (regular key) भी मौजूद है। क्या हर कार्रवाई के लिए दो लोगों की मंज़ूरी अनिवार्य है?
 - ar: توجد قائمة اثنين من ثلاثة إلى جانب مفتاح عادي (regular key) مفعّل. هل تُفرض كل عملية عبر شخصين؟
+- sv: Två-av-tre-signerare finns tillsammans med en aktiverad regular key. Tvingas varje åtgärd genom två personer?
 
 ## `usage.slippage.copy`
 
@@ -2772,6 +2984,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 交易规模是所选池一侧的 {pct}%，这是在 {fee}% 费用之前。
 - hi: ट्रेड का आकार चुने गए पूल पक्ष का {pct}% है, {fee}% फ़ीस से पहले।
 - ar: حجم الصفقة يساوي {pct}% من جانب المجمع المختار قبل رسم {fee}%.
+- sv: Affärsstorleken är {pct} % av den valda poolsidan före en avgift på {fee} %.
 
 ## `use-separate-test-accounts-and-a-non.d2a66d3c`
 
@@ -2785,6 +2998,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 使用单独的测试账户和非生产网络。演练被拒绝的签名、过期、资金/准备金（reserve）不足、错误网络、RPC 不可用和重复回调（callback）。把秘密留在前端资源和日志之外。核对实际网络上当前的钱包支持和修正案（amendment）可用性；一个文档页面并不是处处都已激活的证据。
 - hi: अलग परीक्षण खाते और गैर-उत्पादन नेटवर्क इस्तेमाल करें। अस्वीकृत सिग्नेचर (signature), समाप्ति, अपर्याप्त धन/रिज़र्व (reserve), गलत नेटवर्क, अनुपलब्ध RPC और दोहरे कॉलबैक (callback) का अभ्यास करें। सीक्रेट (secret) फ़्रंटएंड एसेट और लॉग से बाहर रखें। वास्तविक नेटवर्क के लिए वर्तमान वॉलेट समर्थन और संशोधन उपलब्धता सत्यापित करें; दस्तावेज़ पृष्ठ हर जगह सक्रियण का साक्ष्य नहीं है।
 - ar: استخدم حسابات اختبار منفصلة وشبكة غير إنتاجية. تدرّب على التواقيع المرفوضة وانتهاء الصلاحية ونقص الأموال أو الاحتياطي (reserve) والشبكة الخاطئة وRPC غير المتاح والإشعارات الراجعة (callback) المكررة. أبقِ الأسرار خارج ملفات الواجهة الأمامية وسجلات التشغيل. تحقق من دعم المحفظة الحالي وتوفر التعديل (amendment) للشبكة الفعلية؛ وصفحة الوثائق ليست دليلاً على التفعيل في كل مكان.
+- sv: Använd separata testkonton och ett nätverk som inte är produktion. Öva avvisade signaturer, utgång, otillräckliga medel/reserv, fel nätverk, otillgänglig RPC och duplicerade callbacks. Håll hemligheter utanför frontend-tillgångar och loggar. Verifiera aktuellt plånboksstöd och amendment-tillgänglighet för det faktiska nätverket; en dokumentationssida är inte bevis för aktivering överallt.
 
 ## `use-the-exact-asset-identity-from-le.4fd4d9d1`
 
@@ -2798,6 +3012,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 使用第 1 课的确切资产身份。信任线（trust line）属于经典的同质化代币模型；这不是购买 NFT，也不是原生 XRP 的设置。这份工作表不需要签名。
 - hi: पाठ 1 की सटीक परिसंपत्ति पहचान इस्तेमाल करें। ट्रस्ट लाइन (trust line) क्लासिक फ़ंजिबल (fungible) टोकन मॉडल की है; यह NFT खरीद या मूल XRP सेटअप नहीं है। इस वर्कशीट के लिए साइनिंग (signing) की ज़रूरत नहीं।
 - ar: استخدم هوية الأصل بالضبط من الدرس 1. ينتمي خط الثقة (trust line) إلى نموذج الرمز القابل للاستبدال (fungible) الكلاسيكي؛ وهذا ليس شراء NFT ولا إعداد XRP أصلي. لا يلزم توقيع (signing) لورقة العمل هذه.
+- sv: Använd den exakta tillgångsidentiteten från lektion 1. En trust line hör till den klassiska fungibla tokenmodellen; detta är inte ett NFT-köp eller en native XRP-uppsättning. Ingen signering behövs för det här arbetsbladet.
 
 ## `used-for-reserves-and-transaction-co.64cd2832`
 
@@ -2811,6 +3026,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 用于准备金（reserve）和交易费用
 - hi: रिज़र्व (reserve) और लेनदेन लागत के लिए इस्तेमाल
 - ar: يُستخدم للاحتياطيات (reserve) وتكاليف المعاملات
+- sv: Används för reserver och transaktionskostnader
 
 ## `what-a-trustline-doesn-t-mean.c56a66d8`
 
@@ -2824,6 +3040,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）所不表示的含义
 - hi: ट्रस्टलाइन (trustline) का अर्थ क्या नहीं है
 - ar: ما لا يعنيه خط الثقة (trust line)
+- sv: Vad en trustline inte betyder
 
 ## `what-does-a-destination-tag-do.850bd82c`
 
@@ -2837,6 +3054,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 目的地标签（destination tag）做什么？
 - hi: डेस्टिनेशन टैग (destination tag) क्या करता है?
 - ar: ماذا يفعل وسم الوجهة (destination tag)؟
+- sv: Vad gör en destination tag?
 
 ## `what-s-a-trustline.b2cf3ed9`
 
@@ -2850,6 +3068,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 什么是信任线（trust line）？
 - hi: ट्रस्टलाइन (trustline) क्या है?
 - ar: ما خط الثقة (trust line)؟
+- sv: Vad är en trustline?
 
 ## `where-the-network-supports-permissio.1ed55fc2`
 
@@ -2863,6 +3082,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在网络支持权限委托的地方，一个账户可以授权另一个账户执行指定的动作。受委托账户（delegate）不同于常规密钥（regular key），也不同于所有者账户上的签名者。在真正的权限审查中，要纳入已有的委托记录及其确切权限；一张只含三条密钥途径的图可能是不完整的。使用这项功能之前，请检查当前的修正案（amendment）支持，以及官方针对具体权限的警告。这门课不配置委托。
 - hi: जहाँ नेटवर्क अनुमति डेलिगेशन (delegation) का समर्थन करे, एक खाता दूसरे खाते को निर्दिष्ट कार्रवाइयाँ करने के लिए अधिकृत कर सकता है। डेलिगेट (delegate) रेगुलर की (regular key) या मालिक खाते का साइनर (signer) नहीं है। वास्तविक अथॉरिटी समीक्षा में मौजूदा डेलिगेशन रिकॉर्ड और उनकी सटीक अनुमतियाँ शामिल करें; केवल तीन की (key) मार्गों वाला नक्शा अधूरा हो सकता है। इस सुविधा से पहले वर्तमान संशोधन समर्थन और आधिकारिक अनुमति-विशिष्ट चेतावनियाँ जाँचें। यह पाठ्यक्रम डेलिगेशन कॉन्फ़िगर नहीं करता।
 - ar: حيث تدعم الشبكة تفويض الصلاحيات، يستطيع حساب أن يأذن لحساب آخر بتنفيذ إجراءات محددة. المفوَّض ليس نفسه المفتاح العادي (regular key) ولا موقّعاً على حساب المالك. أدرج سجلات التفويض القائمة وصلاحياتها بالضبط في مراجعة سلطة حقيقية؛ وقد تكون خريطة فيها ثلاثة مسارات مفاتيح فقط ناقصة. تحقق من دعم التعديل (amendment) الحالي والتحذيرات الرسمية الخاصة بالصلاحية قبل استخدام هذه الميزة. هذه الدورة لا تضبط التفويض.
+- sv: Där nätverket stöder behörighetsdelegering kan ett konto auktorisera ett annat konto att utföra angivna åtgärder. En delegat är inte samma sak som en regular key eller en signerare på ägarkontot. Ta med befintliga delegeringsposter och deras exakta behörigheter i en verklig behörighetsgranskning; en karta som bara innehåller tre nyckelvägar kan vara ofullständig. Kontrollera aktuellt amendment-stöd och de officiella behörighetsspecifika varningarna innan du använder den här funktionen. Den här kursen konfigurerar inte delegering.
 
 ## `why-some-xrp-stays-reserved.bb60d0fd`
 
@@ -2876,6 +3096,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 为什么有一部分 $XRP 会保持被准备金占用
 - hi: कुछ $XRP रिज़र्व (reserve) क्यों रहता है
 - ar: لماذا يبقى بعض $XRP محجوزاً (reserve)
+- sv: Varför en del $XRP förblir reserverat
 
 ## `withdrawal-freeze.01e58e5e`
 
@@ -2889,6 +3110,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 提现冻结（withdrawal freeze）
 - hi: निकासी फ़्रीज़ (withdrawal freeze)
 - ar: تجميد السحب (withdrawal freeze)
+- sv: Uttagsfrysning
 
 ## `write-a-departure-plan-resolve-the-h.e40c2a02`
 
@@ -2902,6 +3124,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 写一份离开计划：通过一次有意的赎回或转让决定来处理所持余额，然后检查双方的非默认线设置。单把限额设为零，并不能证明这条线已经消失。仍可能有余额或其他状态使它继续存在。
 - hi: प्रस्थान योजना लिखें: रखे बैलेंस को जानबूझकर रिडेम्पशन (redemption) या ट्रांसफ़र निर्णय से सुलझाएँ, फिर दोनों पक्षों की गैर-डिफ़ॉल्ट लाइन सेटिंग जाँचें। अकेले लिमिट (limit) शून्य करना इस बात का प्रमाण नहीं कि लाइन गायब हो गई। बैलेंस या अन्य अवस्था उसे अभी भी रख सकती है।
 - ar: اكتب خطة مغادرة: حل الرصيد المحتفَظ به عبر قرار استرداد (redemption) أو نقل متعمد، ثم افحص إعدادات الخط غير الافتراضية على الجانبين. ضبط الحد على صفر وحده ليس برهاناً على أن الخط اختفى. قد يبقى رصيد أو حالة أخرى تبقيه موجوداً.
+- sv: Skriv en avvecklingsplan: lös det hållna saldot genom ett medvetet inlösen- eller överföringsbeslut, granska sedan icke-standardinställningar på linjen på båda sidor. Att sätta limiten till noll ensamt är inget bevis för att linjen försvann. Det kan fortfarande finnas ett saldo eller annat tillstånd som håller den kvar.
 
 ## `write-a-one-page-release-contract-us.4be7eeff`
 
@@ -2915,6 +3138,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 写一页发布约定：用户结果、范围、身份、控制、费用和限制。
 - hi: एक-पृष्ठ रिलीज़ अनुबंध लिखें: उपयोगकर्ता परिणाम, दायरा, पहचान, नियंत्रण, फ़ीस और सीमाएँ।
 - ar: اكتب عقد إصدار من صفحة واحدة: نتيجة المستخدم، والنطاق، والهويات، والضوابط، والرسوم، والقيود.
+- sv: Skriv ett ensidigt releasekontrakt: användarutfall, omfattning, identiteter, kontroller, avgifter och begränsningar.
 
 ## `write-a-redemption-promise-one-credi.303df116`
 
@@ -2928,6 +3152,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 写一条赎回承诺：一积分预订一个符合条件的席位，并受书面预约条款约束。决定取消、到期、退款、支持和俱乐部关闭时会发生什么。代币协议不会替你写下或强制执行那些业务条款。
 - hi: रिडेम्पशन (redemption) वादा लिखें: एक क्रेडिट एक योग्य सीट आरक्षित करता है, लिखित बुकिंग शर्तों के अधीन। रद्दीकरण, समाप्ति, रिफ़ंड, सहायता और यह तय करें कि क्लब बंद हो तो क्या होगा। टोकन प्रोटोकॉल वे व्यावसायिक शर्तें आपके लिए नहीं लिखता या लागू नहीं करता।
 - ar: اكتب وعد استرداد (redemption): رصيد واحد يحجز مقعداً مؤهلاً واحداً، وفق شروط الحجز المكتوبة. قرر الإلغاء وانتهاء الصلاحية والمبالغ المعادة والدعم وما يحدث إذا أُغلق النادي. بروتوكول الرمز لا يكتب تلك الشروط التجارية ولا ينفذها لك.
+- sv: Skriv ett inlösenlöfte: en kredit reserverar en berättigad plats, med förbehåll för de skriftliga bokningsvillkoren. Bestäm avbokningar, utgång, återbetalningar, support och vad som händer om klubben stänger. Tokenprotokollet skriver eller tillämpar inte de affärsvillkoren åt dig.
 
 ## `write-a-user-disclosure-with-three-c.e47148cd`
 
@@ -2941,6 +3166,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 写一份三列的用户披露：能力、现有证据和运营政策。例如：常规密钥（regular key）存在 / 观察到的账户字段 / 俱乐部说两名工作人员批准其使用。把最后一列标为政策，而不是协议保证。
 - hi: तीन कॉलम वाला उपयोगकर्ता खुलासा लिखें: क्षमता, मौजूद साक्ष्य और संचालन नीति। उदाहरण: रेगुलर की (regular key) मौजूद / देखा गया खाता फ़ील्ड / क्लब कहता है कि दो कर्मचारी इसके उपयोग को मंज़ूर करते हैं। अंतिम कॉलम को नीति लिखें, प्रोटोकॉल गारंटी नहीं।
 - ar: اكتب إفصاحاً للمستخدم بثلاثة أعمدة: القدرة، والدليل الحاضر، وسياسة التشغيل. مثال: المفتاح العادي (regular key) حاضر / حقل حساب ملحوظ / يقول النادي إن موظفين اثنين يوافقان على استخدامه. سمِّ العمود الأخير سياسة، لا ضمان بروتوكول.
+- sv: Skriv en användarredovisning med tre kolumner: förmåga, aktuellt bevis och driftpolicy. Exempel: regular key finns / observerat kontofält / klubben säger att två i personalen godkänner dess användning. Märk den sista kolumnen som policy, inte som en protokollgaranti.
 
 ## `write-down-the-problem-intended-user.45e28e9c`
 
@@ -2954,6 +3180,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 写下问题、预期用户和最小的有用结果。公布确切的资产身份、账户角色、仍然保留的发行方权限、产品费用和网络成本。区分原型、测试网络演练和可用的 Mainnet 功能。不要承诺你无法确立的利润、永久可用或安全保证。
 - hi: समस्या, इच्छित उपयोगकर्ता और सबसे छोटा उपयोगी परिणाम लिखें। सटीक परिसंपत्ति पहचान, खाता भूमिकाएँ, बची जारीकर्ता (issuer) अथॉरिटी, उत्पाद फ़ीस और नेटवर्क लागत प्रकाशित करें। प्रोटोटाइप, परीक्षण-नेटवर्क अभ्यास और काम करती Mainnet सुविधा अलग पहचानें। लाभ, स्थायी उपलब्धता या ऐसी सुरक्षा गारंटी का वादा न करें जिसे आप स्थापित नहीं कर सकते।
 - ar: اكتب المشكلة والمستخدم المقصود وأصغر نتيجة مفيدة. انشر هويات الأصول بالضبط وأدوار الحسابات وسلطة المُصدِر (issuer) المتبقية ورسوم المنتج وتكاليف الشبكة. ميّز النموذج الأولي وتدريب شبكة الاختبار وميزة Mainnet العاملة. تجنب الوعد بربح أو توفر دائم أو ضمان أمان لا تستطيع إثباته.
+- sv: Skriv ned problemet, den avsedda användaren och det minsta användbara utfallet. Publicera exakta tillgångsidentiteter, kontoroller, kvarvarande emittentbehörighet, produktavgifter och nätverkskostnader. Skilj en prototyp, en testnätverksövning och en fungerande Mainnet-funktion åt. Undvik att lova vinst, permanent tillgänglighet eller en säkerhetsgaranti du inte kan belägga.
 
 ## `write-recovery-scenarios-on-paper-on.cab7e62d`
 
@@ -2967,6 +3194,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在纸上写下恢复情景：一位签名者不可用；两位不可用；一位签名者的安全已遭破坏；常规密钥（regular key）的保管人不在。说明哪些动作仍然可能，以及谁决定暂停运营。账本之外、要求两人批准的私人承诺，并不等于账本上的强制执行。
 - hi: कागज़ पर रिकवरी परिदृश्य लिखें: एक साइनर (signer) अनुपलब्ध; दो अनुपलब्ध; एक साइनर की सुरक्षा भंग हुई; रेगुलर-की (regular key) संरक्षक अनुपस्थित। लिखें कि कौन सी कार्रवाइयाँ संभव रहती हैं और संचालन रोकने का निर्णय कौन करता है। दो मंज़ूरियों की निजी, लेजर-बाहरी प्रतिज्ञा लेजर प्रवर्तन के समान नहीं है।
 - ar: اكتب سيناريوهات استعادة على الورق: موقّع واحد غير متاح؛ واثنان غير متاحين؛ وواحد مخترق؛ وحافظ المفتاح العادي (regular key) غائب. اذكر الإجراءات التي تبقى ممكنة ومن يقرر إيقاف العمليات. وعد خاص خارج السجل باشتراط موافقتين ليس نفسه إنفاذ السجل.
+- sv: Skriv återställningsscenarier på papper: en signerare otillgänglig; två otillgängliga; en komprometterad; regular-key-förvararen frånvarande. Ange vilka åtgärder som fortfarande är möjliga och vem som beslutar att pausa driften. Ett privat löfte utanför ledger om att kräva två godkännanden är inte samma sak som ledger-tillämpning.
 
 ## `write-the-purpose-exact-asset-identi.636d0341`
 
@@ -2980,6 +3208,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1}写下用途、确切的资产身份、赎回承诺和供应量问题。
 - hi: {s1} उद्देश्य, सटीक परिसंपत्ति पहचान, रिडेम्पशन (redemption) का वादा और आपूर्ति के प्रश्न लिखें।
 - ar: {s1} اكتب الغرض وهوية الأصل بالضبط ووعد الاسترداد (redemption) وأسئلة المعروض.
+- sv: {s1} skriv syftet, den exakta tillgångsidentiteten, inlösenlöftet och utbudsfrågorna.
 
 ## `xaman-credential-boundaries.55db3d97`
 
@@ -2993,6 +3222,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Xaman 凭证边界
 - hi: Xaman क्रेडेंशियल सीमाएँ
 - ar: حدود استخدام بيانات اعتماد Xaman
+- sv: Xaman-gränser för uppgifter
 
 ## `xaman-flows.2d4dd6fc`
 
@@ -3006,6 +3236,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Xaman 流程
 - hi: Xaman फ़्लो
 - ar: مسارات Xaman
+- sv: Xaman-flöden
 
 ## `xaman-flows.811c9129`
 
@@ -3019,6 +3250,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Xaman 流程：
 - hi: Xaman फ़्लो:
 - ar: مسارات Xaman:
+- sv: Xaman-flöden:
 
 ## `xaman-flows.c8a29412`
 
@@ -3032,6 +3264,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1}Xaman 流程
 - hi: {s1}Xaman फ़्लो
 - ar: {s1}مسارات Xaman
+- sv: {s1}Xaman-flöden
 
 ## `xaman-implementation-checklist.b10f39bc`
 
@@ -3045,6 +3278,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Xaman 实现清单
 - hi: Xaman कार्यान्वयन चेकलिस्ट
 - ar: قائمة فحص تنفيذ Xaman
+- sv: Xaman-implementationschecklista
 
 ## `xaman-implementation-checks.cc5808c1`
 
@@ -3058,6 +3292,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Xaman 实现检查
 - hi: Xaman कार्यान्वयन जाँच
 - ar: فحوص تنفيذ Xaman
+- sv: Xaman-implementationskontroller
 
 ## `xaman-payload-concepts.1ddf0450`
 
@@ -3071,6 +3306,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Xaman 载荷（payload）概念
 - hi: Xaman पेलोड (payload) अवधारणाएँ
 - ar: مفاهيم حمولة Xaman (payload)
+- sv: Xaman-payloadbegrepp
 
 ## `xrp-is-native-trust-lines-describe-i.d8c8105e`
 
@@ -3084,6 +3320,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: XRP 是原生的；信任线（trust line）描述的是发行货币。
 - hi: XRP मूल है; ट्रस्ट लाइनें (trust lines) जारी मुद्राओं का वर्णन करती हैं।
 - ar: XRP أصلي؛ وتصف خطوط الثقة (trust line) العملات المُصدَرة.
+- sv: XRP är native; trust lines beskriver emitterade valutor.
 
 ## `xrp-that-must-remain-available-to-su.dfbf0556`
 
@@ -3097,6 +3334,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 必须保持可用、以支撑一个账户和相关账本对象的 XRP；它不同于交易费用。
 - hi: खाते और संबंधित लेजर वस्तुओं की आवश्यक रिज़र्व शर्तें पूरी करने के लिए उपलब्ध रखा जाने वाला XRP; यह लेनदेन फ़ीस से अलग है।
 - ar: XRP يجب أن يبقى متاحاً لدعم حساب وعناصر السجل ذات الصلة؛ وهو مختلف عن رسم المعاملة.
+- sv: XRP som måste förbli tillgängligt för att stödja ett konto och relevanta ledger-objekt; det skiljer sig från en transaktionsavgift.
 
 ## `xrpl-lets-accounts-separate-everyday.ce4f8952`
 
@@ -3110,6 +3348,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: XRPL 让账户可以把日常签名与主密钥（master key）分开，并要求多名签名者。
 - hi: XRPL खातों को रोज़ की साइनिंग (signing) को मास्टर की (master key) से अलग करने और कई साइनर (signer) माँगने देता है।
 - ar: تتيح XRPL للحسابات فصل التوقيع (signing) اليومي عن المفتاح الرئيسي (master key) واشتراط عدة موقّعين.
+- sv: XRPL låter konton skilja vardaglig signering från master key och kräva flera signerare.
 
 ## `xrpl-s-dex-uses-offers-to-exchange-o.3578c8fc`
 
@@ -3123,6 +3362,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: XRPL 的 DEX 使用挂单（offer）把一种资产换成另一种。
 - hi: XRPL का DEX एक परिसंपत्ति को दूसरी से बदलने के लिए ऑफ़र (offer) इस्तेमाल करता है।
 - ar: يستخدم DEX في XRPL العروض (offer) لمبادلة أصل بآخر.
+- sv: XRPL:s DEX använder erbjudanden för att byta en tillgång mot en annan.
 
 ## `yes-the-signer-list-overrides-every.25ea3015`
 
@@ -3136,6 +3376,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 是；签名者列表（signer list）会覆盖其他每一把密钥
 - hi: हाँ; साइनर लिस्ट (signer list) हर दूसरी की (key) को ओवरराइड करती है
 - ar: نعم؛ قائمة الموقّعين (signer list) تلغي كل مفتاح آخر
+- sv: Ja; signer list åsidosätter varje annan nyckel
 
 ## `your-account-usually-needs-a-trustli.bee0965e`
 
@@ -3149,6 +3390,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 你的账户通常需要一条通向确切发行方和货币的信任线（trust line）。
 - hi: आपके खाते को आमतौर पर सटीक जारीकर्ता (issuer) और मुद्रा की ट्रस्टलाइन (trustline) चाहिए।
 - ar: يحتاج حسابك عادة إلى خط ثقة (trust line) نحو المُصدِر (issuer) والعملة بالضبط.
+- sv: Ditt konto behöver oftast en trustline till den exakta emittenten och valutan.
 
 ## `your-seed-isn-t-a-password-there-s-n.3a1be27d`
 
@@ -3162,5 +3404,6 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 你的种子（seed）不是密码。账本背后没有重置柜台。
 - hi: आपका सीड (seed) पासवर्ड नहीं है। लेजर के पीछे कोई रीसेट डेस्क नहीं है।
 - ar: بذرتك (seed) ليست كلمة مرور. لا يوجد مكتب إعادة تعيين خلف السجل.
+- sv: Din seed är inte ett lösenord. Det finns ingen återställningsdisk bakom ledger.
 
 Count: 243 English strings.

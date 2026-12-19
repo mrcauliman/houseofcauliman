@@ -9,6 +9,7 @@ window.XRPL_RELEASE = {
   "ko": "unapproved",
   "zh-CN": "unapproved",
   "hi": "unapproved",
-  "ar": "unapproved"
+  "ar": "unapproved",
+  "sv": "unapproved"
 };
 window.XRPL_PRESENTATION = {"show_review_labels": false};

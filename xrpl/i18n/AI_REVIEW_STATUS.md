@@ -11,3 +11,7 @@ Catalog bundles, locale HTML and the nine 230-row review packets were regenerate
 Native human approvals remain zero. Review packet decision/name/date cells remain blank; no human approval records were created. English remains `source` and all nine translations remain `unapproved` in `release.json`. The owner subsequently requested removal of public review banners and selector suffixes. The explicit presentation.show_review_labels=false setting hides those labels only; noindex and exclusion from hreflang/proposed sitemap remain unchanged. This document does not approve a language or authorize publication.
 
 Automated checks and browser results are technical evidence only. Authentic native review and any future language approval remain separate decisions. AI review must never be recorded as a human reviewer identity or imported as fabricated native signoff.
+
+## Swedish (`sv`) — pending native review
+
+Swedish was added later as an unapproved draft. `catalogs/sv.json` and `review-packages/sv.csv` / `sv.md` are not native-speaker approved. `release.json` keeps `sv` as `unapproved`. No reviewer name, date, or approval record was created for Swedish.
