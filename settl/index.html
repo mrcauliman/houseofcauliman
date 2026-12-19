@@ -56,6 +56,11 @@ footer .wrap{padding-block:17px}
 .savings p{margin:0}
 .fee-note{margin:16px 0 0;color:var(--muted);font-size:.9rem}
 @media(max-width:640px){.plans{grid-template-columns:1fr}.savings{align-items:flex-start;flex-direction:column;gap:3px}}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:20px}
+.hero-actions .pricing-link{margin-top:0}
+.demo-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 15px;border-radius:10px;background:var(--mint);color:#062216;text-decoration:none;font-weight:760}
+.demo-link:hover{background:#8bffd0;color:#062216}
+.demo-note{color:var(--muted);font-size:.86rem;margin:8px 0 0}
 </style>
 </head>
 <body>
@@ -66,7 +71,11 @@ footer .wrap{padding-block:17px}
     <h1 id="settl-title">Pay in dollars.<br><span>Receive $XRP.</span></h1>
     <p class="copy">$ETTL is being built for business owners who want to receive $XRP without asking their customers to buy crypto or set up a wallet.</p>
     <p class="status">In development. Payments are not available yet.</p>
-    <a class="pricing-link" href="#pricing">View proposed pricing <span aria-hidden="true">↓</span></a>
+    <div class="hero-actions">
+      <a class="demo-link" href="https://monolith-settl-review.michaelarlin.chatgpt.site">Try the demo</a>
+      <a class="pricing-link" href="#pricing">View proposed pricing <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="demo-note">Simulated checkout. No real payments.</p>
   </div>
   <img class="art" src="/settl/assets/settl-wordmark.webp" width="1200" height="600" alt="$ETTL">
 </section>
