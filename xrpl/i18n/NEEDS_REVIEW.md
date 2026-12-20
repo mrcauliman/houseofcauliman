@@ -212,7 +212,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 出售通常使用 NFT 挂单（offer）及其接受。创建挂单并不是已完成的付款或交付。接受之前，请核对确切的 NFT、支付资产、金额、目的地限制、到期时间和发行方转让费。NFT 转让费的单位是 0.001%；例如 1,000 表示 1%，而不是 1,000 XRP。是否适用取决于该次转让。事后确认已验证的结果和所有权。
 - hi: बिक्री आमतौर पर NFT ऑफ़र (offer) और उसकी स्वीकृति का उपयोग करती है। ऑफ़र बनाना पूरा भुगतान या डिलीवरी नहीं है। स्वीकृति से पहले सटीक NFT, भुगतान परिसंपत्ति, राशि, गंतव्य प्रतिबंध, समाप्ति और जारीकर्ता ट्रांसफ़र फ़ीस देखें। NFT ट्रांसफ़र फ़ीस 0.001% की इकाइयों में होती है; उदाहरण के लिए 1,000 का अर्थ 1% है, 1,000 XRP नहीं। लागू होना ट्रांसफ़र पर निर्भर करता है। बाद में वैलिडेटेड (validated) परिणाम और स्वामित्व की पुष्टि करें।
 - ar: يستخدم البيع عادة عرض NFT (offer) وقبوله. إنشاء العرض ليس دفعة مكتملة ولا تسليماً. قبل القبول، راجع NFT المحدد وأصل الدفع والمبلغ وقيد الوجهة وانتهاء الصلاحية ورسم نقل المُصدِر (issuer). تستخدم رسوم نقل NFT وحدات 0.001%؛ فمثلاً 1,000 تمثل 1%، لا 1,000 XRP. الانطباق يعتمد على النقل. أكّد النتيجة المعتمدة في السجل (validated) والملكية بعد ذلك.
-- sv: En försäljning använder normalt ett NFT-erbjudande och dess accept. Att skapa ett erbjudande är inte slutförd betalning eller leverans. Innan accept, granska den exakta NFT:n, betalningstillgången, beloppet, destinationsbegränsningen, utgången och emittentens överföringsavgift. NFT-överföringsavgifter använder enheter om 0,001 %; till exempel står 1 000 för 1 %, inte 1 000 XRP. Om de gäller beror på överföringen. Bekräfta därefter det validerade utfallet och ägandet.
+- sv: En försäljning använder normalt ett NFT-erbjudande och dess godkännande. Att skapa ett erbjudande är inte en slutförd betalning eller leverans. Innan godkännande, granska den exakta NFT:n, betalningstillgången, beloppet, destinationsbegränsningen, utgången och emittentens överföringsavgift. NFT-överföringsavgifter använder enheter om 0,001 %; till exempel står 1 000 för 1 %, inte 1 000 XRP. Om de gäller beror på överföringen. Bekräfta därefter det validerade utfallet och ägandet.
 
 ## `a-signer-list-assigns-weights-and-a.88fc3ebe`
 
@@ -296,7 +296,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）告诉 XRPL：你的账户愿意持有与某个特定发行方相连的发行资产。它可以包含限额和其他设置。$XRP 不使用信任线（trust line），因为它是这本账本原生的。
 - hi: ट्रस्टलाइन (trustline) XRPL को बताती है कि आपका खाता किसी विशिष्ट जारीकर्ता (issuer) से जुड़ी जारी परिसंपत्ति रखने को तैयार है। इसमें लिमिट (limit) और अन्य सेटिंग हो सकती हैं। $XRP ट्रस्टलाइन का उपयोग नहीं करता क्योंकि वह लेजर का मूल है।
 - ar: يخبر خط الثقة (trust line) شبكة XRPL أن حسابك مستعد لحيازة أصل مُصدَر مرتبط بمُصدِر (issuer) محدد. يمكن أن يتضمن حداً وإعدادات أخرى. لا يستخدم $XRP خطوط الثقة (trust line) لأنه أصلي في السجل.
-- sv: En trustline talar om för XRPL att ditt konto är villigt att hålla en emitterad tillgång kopplad till en specifik emittent. Den kan innehålla en limit och andra inställningar. $XRP använder inte trustlines eftersom det är native till ledger.
+- sv: En trustline talar om för XRPL att ditt konto är villigt att hålla en emitterad tillgång kopplad till en specifik emittent. Den kan innehålla en limit och andra inställningar. $XRP använder inte trustlines eftersom det är ledgerns native-tillgång.
 
 ## `a-xaman-payload-is-a-signing-request.d7a646f5`
 
@@ -478,7 +478,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: {s1}是只读学习材料，带有虚构示例和本页测验反馈。{s2}是供日后实现演练的另一条账本；其中的测试资产不能支付 Mainnet 的账单。{s3}承载真实资产和真实后果。Devnet 可以包含实验性变更；在那里成功并不说明 Mainnet 可用。不要在实验中复用真实秘密。实现之前，请查看{s4}以及目标修正案（amendment）的实际状态。
 - hi: {s1} काल्पनिक उदाहरणों और स्थानीय क्विज़ फ़ीडबैक वाली केवल-पढ़ने की सीखने की सामग्री हैं। {s2} बाद के कार्यान्वयन अभ्यास के लिए एक अलग लेजर है; इसके परीक्षण एसेट Mainnet के बिल नहीं चुकाते। {s3} असली परिसंपत्तियाँ और परिणाम रखता है। Devnet में प्रयोगात्मक बदलाव हो सकते हैं; वहाँ की सफलता Mainnet पर उपलब्धता स्थापित नहीं करती। प्रयोगों में असली सीक्रेट (secret) दोबारा इस्तेमाल न करें। लागू करने से पहले {s4} और वास्तविक लक्षित संशोधन (amendment) की स्थिति जाँचें।
 - ar: {s1} مادة تعليمية للقراءة فقط بأمثلة خيالية وتغذية راجعة محلية للاختبار. {s2} سجل منفصل للتدرب على التنفيذ لاحقاً؛ وأصوله التجريبية لا تدفع فواتير Mainnet. {s3} يحمل أصولاً حقيقية وعواقب. يمكن أن يتضمن Devnet تغييرات تجريبية؛ والنجاح هناك لا يثبت التوفر على Mainnet. لا تعِد استخدام الأسرار الحقيقية في التجارب. تحقق من {s4} ومن حالة التعديل (amendment) الفعلية للهدف قبل التنفيذ.
-- sv: {s1} är läsbart läromaterial med fiktiva exempel och lokal quizåterkoppling. {s2} är en separat ledger för senare implementationsövning; dess testtillgångar betalar inte Mainnet-räkningar. {s3} bär verkliga tillgångar och konsekvenser. Devnet kan innehålla experimentella ändringar; framgång där bevisar inte tillgänglighet på Mainnet. Återanvänd inte verkliga hemligheter i experiment. Kontrollera {s4} och den faktiska amendment-statusen i målnätverket före implementation.
+- sv: {s1} är skrivskyddat läromaterial med fiktiva exempel och lokal quizåterkoppling. {s2} är en separat ledger för senare implementationsövning; dess testtillgångar betalar inte Mainnet-räkningar. {s3} bär verkliga tillgångar och konsekvenser. Devnet kan innehålla experimentella ändringar; framgång där bevisar inte tillgänglighet på Mainnet. Återanvänd inte verkliga hemligheter i experiment. Kontrollera {s4} och den faktiska amendment-statusen i målnätverket före implementation.
 
 ## `ask-whether-the-task-needs-a-trust-l.0a67f2fc`
 
@@ -548,7 +548,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在后端把请求标识绑定到 O-17。收到通知时，获取载荷（payload）结果并与该记录比较。确认预期的签名者和网络。对于 SignIn，核对已绑定的证明和会话；这里没有一笔可以假装已经收到的支付交易。
 - hi: बैकएंड पर अनुरोध पहचानकर्ता को O-17 से बाँधें। सूचना पर पेलोड (payload) परिणाम लाएँ और उस रिकॉर्ड से तुलना करें। अपेक्षित साइनर (signer) और नेटवर्क की पुष्टि करें। SignIn के लिए बाउंड प्रमाण और सत्र सत्यापित करें; प्राप्त हुआ बताने के लिए कोई भुगतान लेनदेन नहीं है।
 - ar: اربط معرّف الطلب بـ O-17 في الخلفية (backend). عند الإشعار، اجلب نتيجة الحمولة (payload) وقارنها بذلك السجل. أكّد الموقّع المتوقع والشبكة. لـ SignIn تحقق من البرهان المرتبط والجلسة؛ لا توجد معاملة دفع لتدّعي أنها استُلمت.
-- sv: Bind begärans identifierare till O-17 i backend. Vid avisering, hämta payload-resultatet och jämför det med den posten. Bekräfta den förväntade signeraren och nätverket. För SignIn, verifiera det bundna beviset och sessionen; det finns ingen betalningstransaktion att låtsas ha tagits emot.
+- sv: Bind begärans identifierare till O-17 i backend. Vid avisering, hämta payload-resultatet och jämför det med den posten. Bekräfta den förväntade signeraren och nätverket. För SignIn, verifiera det bundna beviset och sessionen; det finns ingen betalningstransaktion som man kan låtsas ha mottagit.
 
 ## `blackhole-status.60b409e6`
 
@@ -772,7 +772,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 做一张失败表，包含输入、预期的用户消息、存储状态和恢复。纳入拒绝、错误的签名者/网络/资产/接收方、交付不足、请求过期、网络中断、重复回调、重启和陈旧数据。对每一项写明绝不能发生的事：没有虚假收据、没有重复授予权益、没有静默的第二笔支付。
 - hi: इनपुट, अपेक्षित उपयोगकर्ता संदेश, संग्रहीत अवस्था और रिकवरी वाली विफलता तालिका बनाएँ। अस्वीकृति, गलत साइनर (signer)/नेटवर्क/परिसंपत्ति/प्राप्तकर्ता, अपर्याप्त डिलीवरी, अनुरोध समाप्ति, नेटवर्क रुकावट, दोहरा कॉलबैक (callback), रीस्टार्ट और पुराना डेटा शामिल करें। हर एक के लिए लिखें कि क्या कभी नहीं होना चाहिए: झूठी रसीद नहीं, दोहरी हकदारी नहीं, या चुप दूसरा भुगतान नहीं।
 - ar: أنشئ جدول فشل فيه المدخل ورسالة المستخدم المتوقعة والحالة المخزَّنة والاستعادة. أدرج الرفض، والموقّع أو الشبكة أو الأصل أو المستلم الخاطئ، والتسليم غير الكافي، وانتهاء الطلب، وانقطاع الشبكة، والإشعار الراجع (callback) المكرر، وإعادة التشغيل، والبيانات القديمة. لكل منها، اذكر ما يجب ألا يحدث أبداً: لا إيصال كاذب، ولا استحقاق مكرر، ولا دفعة ثانية صامتة.
-- sv: Skapa en feltabell med indata, förväntat användarmeddelande, lagrat tillstånd och återställning. Ta med avvisning, fel signerare/nätverk/tillgång/mottagare, otillräcklig leverans, utgången begäran, nätverksavbrott, duplicerad callback, omstart och inaktuell data. För varje, ange vad som aldrig får hända: inget falskt kvitto, ingen dubbel rättighet och ingen tyst andra betalning.
+- sv: Skapa en feltabell med indata, förväntat användarmeddelande, lagrat tillstånd och återställning. Ta med avvisning, fel signerare/nätverk/tillgång/mottagare, otillräcklig leverans, utgången begäran, nätverksavbrott, duplicerad callback, omstart och inaktuell data. Ange för varje fall vad som aldrig får hända: inget falskt kvitto, ingen dubbel rättighet och ingen tyst andra betalning.
 
 ## `create-trustline.c92ac803`
 
@@ -814,7 +814,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 创建本身不会带来买家、市场价格或赎回资金。检查实际的市场深度和已公布的赎回条款；绝不要把没有支撑的价格说成有保证的价值。
 - hi: बनाने से खरीदार, बाज़ार कीमत या रिडेम्पशन (redemption) निधि नहीं बनते। वास्तविक बाज़ार गहराई और प्रकाशित रिडेम्पशन शर्तें देखें; असमर्थित कीमत को कभी गारंटीशुदा मूल्य न बताएँ।
 - ar: الإنشاء لا يخلق مشترين ولا سعراً سوقياً ولا أموال استرداد (redemption). افحص عمق السوق الفعلي وشروط الاسترداد المنشورة؛ ولا تصف أبداً سعراً غير مدعوم بأنه قيمة مضمونة.
-- sv: Skapande skapar inte köpare, ett marknadspris eller inlösenmedel. Granska faktiskt marknadsdjup och publicerade inlösenvillkor; beskriv aldrig ett ostött pris som garanterat värde.
+- sv: Skapande skapar inte köpare, ett marknadspris eller inlösenmedel. Granska faktiskt marknadsdjup och publicerade inlösenvillkor; beskriv aldrig ett pris utan stöd som garanterat värde.
 
 ## `currency-code-issuer-supply-trustlin.090f0f84`
 
@@ -1080,7 +1080,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 为第 1 课的每个账户画一个框。每个框下分别列出已启用的主密钥签名、常规密钥（regular key）和签名者列表（signer list）途径。如果公开记录回答不了某个问题，就写上未知；不要为了完成这张图去索取任何人的秘密。
 - hi: पाठ 1 के हर खाते के लिए एक बॉक्स बनाएँ। हर एक के नीचे चालू मास्टर साइनिंग (master signing), रेगुलर की (regular key) और साइनर-लिस्ट (signer list) मार्ग अलग-अलग लिखें। यदि सार्वजनिक रिकॉर्ड प्रश्न का उत्तर न दे तो अज्ञात जोड़ें; नक्शा पूरा करने के लिए किसी का सीक्रेट (secret) न माँगें।
 - ar: ارسم مربعاً لكل حساب من الدرس 1. تحت كل منها، اذكر بشكل منفصل التوقيع بالمفتاح الرئيسي (master key) المفعّل، والمفتاح العادي (regular key)، ومسار قائمة الموقّعين (signer list). أضف «غير معروف» إذا لم يجب السجل العام عن سؤال؛ ولا تطلب سر أي شخص لإكمال الخريطة.
-- sv: Rita en ruta för varje konto från lektion 1. Under varje, lista aktiverad mastersignering, regular key och signer-list-väg separat. Lägg till okänt om den publika posten inte besvarar en fråga; be inte om någons hemlighet för att slutföra kartan.
+- sv: Rita en ruta för varje konto från lektion 1. Under var och en, lista aktiverad mastersignering, regular key och signer-list-väg separat. Lägg till okänt om den publika posten inte besvarar en fråga; be inte om någons hemlighet för att slutföra kartan.
 
 ## `each-loan-sets-its-principal-interes.f5bf8de0`
 
@@ -1318,7 +1318,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 对于签名者列表（signer list）这条途径，算出任意两位权重为 1 的签名者可以达到权重门槛 2，而一位则不能。现在圈出常规密钥（regular key）途径：它是一条替代的签名途径。只要另一条单密钥途径还在，即使签名者列表要求两人签名，也不能保证每笔交易都由两个人控制。
 - hi: साइनर-लिस्ट (signer list) मार्ग के लिए गणना करें कि वेट-एक वाले कोई भी दो साइनर (signer) कोरम (quorum) दो तक पहुँचते हैं, एक नहीं। अब रेगुलर-की (regular key) मार्ग पर घेरा लगाएँ: वह वैकल्पिक साइनिंग (signing) मार्ग है। जब अलग एकल-की (single-key) मार्ग बचा हो, तो दो लोगों की साइनर लिस्ट हर लेनदेन पर दो लोगों का नियंत्रण बाध्य नहीं करती।
 - ar: لمسار قائمة الموقّعين (signer list)، احسب أن أي موقّعين بوزن واحد يبلغان النصاب (quorum) اثنين، بينما واحد لا يبلغه. الآن ضع دائرة على مسار المفتاح العادي (regular key): إنه مسار توقيع (signing) بديل. قائمة موقّعين من شخصين لا تفرض تحكم شخصين في كل معاملة ما دام مسار مفتاح واحد منفصل قائماً.
-- sv: För signer-list-vägen, räkna ut att vilka två signerare med vikt ett som helst når quorum två, medan en inte gör det. Ringa nu in regular-key-vägen: den är en alternativ signeringsväg. En signer list med två personer tvingar inte fram tvåpersonerskontroll över varje transaktion medan en separat envägsnyckel finns kvar.
+- sv: För signer-list-vägen, räkna ut att vilka två signerare med vikt ett som helst når quorum två, medan en inte gör det. Ring nu in regular-key-vägen: den är en alternativ signeringsväg. En signer list med två personer tvingar inte fram tvåpersonerskontroll över varje transaktion medan en separat väg med en enda nyckel finns kvar.
 
 ## `freeze-controls.8523f760`
 
@@ -1416,7 +1416,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 在只读账本浏览器（explorer）的账户视图中，打开发行余额或信任线（trust line）部分。找到精确的货币和对端发行方，然后比较余额、限额，以及显示出来的冻结（freeze）/授权/余额流转（rippling）字段。辨明显示的是谁的视角。如果界面上缺少某个字段，就写“未显示”，而不要假设它已禁用。如果没有合适的记录，你的学习工作表可以继续用虚构内容。
 - hi: केवल-पढ़ने वाले एक्सप्लोरर के खाता दृश्य में जारी बैलेंस या ट्रस्ट-लाइन (trust line) खंड खोलें। सटीक मुद्रा और साथी जारीकर्ता (issuer) ढूँढें, फिर बैलेंस, लिमिट (limit) और दिखे फ़्रीज़ (freeze)/ऑथराइज़ेशन (authorization)/रिपल फ़ील्ड की तुलना करें। पहचानें कि किसका दृष्टिकोण दिखाया गया है। यदि इंटरफ़ेस में कोई फ़ील्ड नहीं है, तो बंद मानने के बजाय नहीं दिखा लिखें। उपयुक्त रिकॉर्ड न हो तो आपकी सीखने की वर्कशीट काल्पनिक रह सकती है।
 - ar: في عرض حساب بمستكشف للقراءة فقط، افتح قسم الأرصدة المُصدَرة أو خط الثقة (trust line). حدّد العملة بدقة والمُصدِر (issuer) المقابل، ثم قارن الرصيد والحد وأي حقول تجميد (freeze) أو تفويض (authorization) أو تمرير (rippling) ظاهرة. حدّد المنظور المعروض. إذا غاب حقل عن الواجهة، اكتب «غير ظاهر» بدل افتراض أنه معطّل. يمكن أن تبقى ورقة التعلم خيالية إذا لم يتوفر سجل مناسب.
-- sv: I en skrivskyddad explorer-kontovy, öppna avsnittet för emitterade saldon eller trust lines. Hitta den exakta valutan och motparts-emittenten, jämför sedan saldo, limit och eventuella visade freeze-/auktoriserings-/ripple-fält. Identifiera vems perspektiv som visas. Om ett fält saknas i gränssnittet, skriv inte visat i stället för att anta att det är avstängt. Ditt lärarbetsblad kan förbli fiktivt om ingen lämplig post finns.
+- sv: I en skrivskyddad explorer-kontovy, öppna avsnittet för emitterade saldon eller trust lines. Hitta den exakta valutan och motparts-emittenten, jämför sedan saldo, limit och eventuella visade freeze-/auktoriserings-/ripple-fält. Identifiera vems perspektiv som visas. Om ett fält saknas i gränssnittet, skriv inte visat i stället för att anta att det är avstängt. Ditt övningsarbetsblad kan förbli fiktivt om ingen lämplig post finns.
 
 ## `in-this-model-a-holder-establishes-a.1894c32f`
 
@@ -1542,7 +1542,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 信任线（trust line）代币和 MPT 的发行方可以回收（clawback）首损资本，但最多只能回收到经纪人必须保留的最低额度。他们还可以冻结账户。被冻结的借款人无法还款，但仍然欠着这笔钱。
 - hi: ट्रस्ट लाइन (trust line) टोकन और MPT के जारीकर्ता फ़र्स्ट-लॉस पूँजी को क्लॉबैक कर सकते हैं, लेकिन सिर्फ़ उस न्यूनतम तक जो ब्रोकर को रखना ज़रूरी है। वे खाते फ़्रीज़ भी कर सकते हैं। फ़्रीज़ हुआ उधारकर्ता भुगतान नहीं कर सकता, लेकिन उस पर कर्ज़ बना रहता है।
 - ar: يمكن لمُصدري توكنات خطوط الثقة (trust line) ورموز MPT استرداد (clawback) رأس مال الخسارة الأولى، ولكن فقط حتى الحد الأدنى الذي يجب أن يحتفظ به الوسيط. ويمكنهم أيضاً تجميد الحسابات. المقترض المجمَّد لا يستطيع الدفع، لكنه يظل مديناً.
-- sv: Emittenter av trust line-tokens och MPT:er kan clawbacka first-loss-kapital, men bara ned till det minimum som brokern måste behålla. De kan också frysa konton. En fryst låntagare kan inte göra betalningar men är fortfarande skyldig dem.
+- sv: Emittenter av trust line-tokens och MPT:er kan återta first-loss-kapital genom clawback, men bara ned till det minimum som brokern måste behålla. De kan också frysa konton. En fryst låntagare kan inte göra betalningar men är fortfarande skyldig dem.
 
 ## `keep-backend-api-secrets-out-of-brow.f5ff651f`
 
@@ -2060,7 +2060,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 我们这家虚构的邻里俱乐部希望成员用积分预订工坊席位。整个课程都带着这同一个项目。Issuer A 这类标签是纸面上的标签，不是可用的地址。要点是在任何人创建资产之前，找出还没做出的决定。
 - hi: हमारा काल्पनिक मोहल्ला क्लब चाहता है कि सदस्य क्रेडिट से वर्कशॉप सीटें आरक्षित करें। इसी प्रोजेक्ट को पूरे पाठ्यक्रम में ले चलें। Issuer A जैसे लेबल कागज़ी लेबल हैं, उपयोग योग्य पते नहीं। उद्देश्य यह है कि कोई परिसंपत्ति बनाए उससे पहले छूटे निर्णय मिलें।
 - ar: يريد نادي الحي الخيالي أن يحجز الأعضاء مقاعد الورشة بالأرصدة. احمل هذا المشروع نفسه عبر الدورة. تسميات مثل Issuer A تسميات ورقية، وليست عناوين قابلة للاستخدام. المقصود إيجاد القرارات الناقصة قبل أن ينشئ أي شخص أصلاً.
-- sv: Vår fiktiva grannskapsklubb vill att medlemmar reserverar verkstadsplatser med krediter. För det här samma projektet genom kursen. Etiketter som Issuer A är pappersetiketter, inte användbara adresser. Poängen är att hitta saknade beslut innan någon skapar en tillgång.
+- sv: Vår fiktiva grannskapsklubb vill att medlemmar reserverar verkstadsplatser med krediter. Ta med samma projekt genom kursen. Etiketter som Issuer A är pappersetiketter, inte användbara adresser. Poängen är att hitta saknade beslut innan någon skapar en tillgång.
 
 ## `owned-trustlines.fa5a4cf5`
 
@@ -2144,7 +2144,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 把准备金（reserve）检查和代币数量分开计划。在实现真正的工具时，取得该网络当前的基础/增量准备金，以及该账户相关的所有者对象。不要把每一个可见的代币余额都乘上一个固定的 XRP 收费：信任线（trust line）和其他对象的规则有例外。
 - hi: टोकन मात्रा से अलग रिज़र्व (reserve) जाँच की योजना बनाएँ। वास्तविक उपकरण लागू करते समय नेटवर्क के वर्तमान आधार/वृद्धिशील रिज़र्व और खाते की संबंधित ओनर वस्तुएँ प्राप्त करें। हर दिखते टोकन बैलेंस को एक स्थिर XRP शुल्क से गुणा न करें: ट्रस्ट-लाइन (trust line) और अन्य वस्तु नियमों में अपवाद हैं।
 - ar: خطّط لفحص الاحتياطي (reserve) بشكل منفصل عن كمية الرمز. احصل على احتياطي الشبكة الأساسي والتزايدي الحالي وعناصر المالك ذات الصلة بالحساب عند تنفيذ أداة حقيقية. لا تضرب كل رصيد رمز ظاهر برسم XRP ثابت واحد: لقواعد خط الثقة (trust line) والعناصر الأخرى استثناءات.
-- sv: Planera reservgranskning separat från tokenmängden. Hämta nätverkets aktuella bas-/stegvisa reserver och kontots relevanta ägarobjekt när du implementerar ett verkligt verktyg. Multiplicera inte varje synligt tokensaldo med en fast XRP-avgift: regler för trust lines och andra objekt har undantag.
+- sv: Planera reservgranskning separat från tokenmängden. Hämta nätverkets aktuella bas-/stegvisa reserver och kontots relevanta ägarobjekt när du implementerar ett verkligt verktyg. Multiplicera inte varje synligt tokensaldo med ett fast XRP-belopp: regler för trust lines och andra objekt har undantag.
 
 ## `prove-mismatched-payments-cannot-unl.c94250d1`
 
@@ -2158,7 +2158,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 证明不匹配的支付不能解锁访问，重复项不能重复入账，过期和网络中断可以恢复，并且记录能在重启后保留。审阅确切的发布差异、账户权限和费用披露；演练备份/恢复和回滚（rollback）；指定支持和监控。一次顺利路径上的付款并不是完整验收。
 - hi: साबित करें कि बेमेल भुगतान पहुँच नहीं खोल सकते, डुप्लिकेट दोहरा क्रेडिट नहीं दे सकते, समाप्ति और नेटवर्क रुकावट से उबरा जा सकता है, और रिकॉर्ड रीस्टार्ट के बाद बचते हैं। सटीक रिलीज़ अंतर, खाता अथॉरिटी और फ़ीस खुलासा देखें; बैकअप/रिस्टोर और रोलबैक (rollback) का अभ्यास करें; सहायता और निगरानी तय करें। एक सफल-पथ भुगतान पूरी स्वीकृति नहीं है।
 - ar: أثبت أن المدفوعات غير المطابقة لا تتيح الوصول، وأن تكرار الطلبات لا يضيف الرصيد مرتين، وأن النظام يتعافى من انتهاء الصلاحية وانقطاع الشبكة، وأن السجلات تبقى محفوظة بعد إعادة التشغيل. راجع التغييرات الدقيقة في الإصدار وسلطة الحساب والإفصاح عن الرسوم؛ وتدرّب على النسخ الاحتياطي والاستعادة والتراجع (rollback)؛ وحدّد المسؤولين عن الدعم والمراقبة. نجاح دفعة واحدة في المسار المعتاد لا يعني اجتياز اختبارات القبول كاملة.
-- sv: Bevisa att felmatchade betalningar inte kan låsa upp åtkomst, att dubbletter inte kan kreditera två gånger, att utgång och nätverksavbrott återhämtar sig, och att poster överlever omstart. Granska den exakta release-diffen, kontobehörighet och avgiftsredovisning; öva säkerhetskopiering/återställning och rollback; tilldela support och övervakning. En betalning på den lyckliga vägen är inte full acceptans.
+- sv: Bevisa att felmatchade betalningar inte kan låsa upp åtkomst, att dubbletter inte kan kreditera två gånger, att utgång och nätverksavbrott återhämtar sig, och att poster överlever omstart. Granska den exakta release-diffen, kontobehörighet och avgiftsredovisning; öva säkerhetskopiering/återställning och rollback; tilldela support och övervakning. En betalning på den lyckade huvudvägen är inte full acceptans.
 
 ## `quorum.fdaafe2d`
 
@@ -2620,7 +2620,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 从这里开始。要能分清公开的账户地址和私密的签名秘密。如果不熟悉，请先阅读钱包基础。你只需要一个笔记本；不需要账户、资金或编程工具。
 - hi: यहीं से शुरू करें। सार्वजनिक खाता पते को निजी साइनिंग सीक्रेट (signing secret) से अलग पहचान सकें। यदि यह अपरिचित हो, तो पहले वॉलेट बेसिक्स पढ़ें। आपको केवल नोटबुक चाहिए; खाता, धन या कोडिंग उपकरण नहीं।
 - ar: ابدأ هنا. كن قادراً على تمييز عنوان حساب عام من سر توقيع (signing) خاص. إذا كان ذلك غير مألوف، اقرأ أساسيات المحفظة أولاً. تحتاج دفتراً فقط؛ لا حساب ولا أموال ولا أدوات برمجة.
-- sv: Börja här. Kunna skilja en publik kontoadress från en privat signeringshemlighet. Om det är obekant, läs Wallet Basics först. Du behöver bara ett anteckningsblock; inget konto, inga medel och inga kodverktyg.
+- sv: Börja här. Du ska kunna skilja en publik kontoadress från en privat signeringshemlighet. Om det är obekant, läs Wallet Basics först. Du behöver bara ett anteckningsblock; inget konto, inga medel och inga kodverktyg.
 
 ## `technical-references-checked-3-octob.9bab9f8c`
 
@@ -3124,7 +3124,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 写一份离开计划：通过一次有意的赎回或转让决定来处理所持余额，然后检查双方的非默认线设置。单把限额设为零，并不能证明这条线已经消失。仍可能有余额或其他状态使它继续存在。
 - hi: प्रस्थान योजना लिखें: रखे बैलेंस को जानबूझकर रिडेम्पशन (redemption) या ट्रांसफ़र निर्णय से सुलझाएँ, फिर दोनों पक्षों की गैर-डिफ़ॉल्ट लाइन सेटिंग जाँचें। अकेले लिमिट (limit) शून्य करना इस बात का प्रमाण नहीं कि लाइन गायब हो गई। बैलेंस या अन्य अवस्था उसे अभी भी रख सकती है।
 - ar: اكتب خطة مغادرة: حل الرصيد المحتفَظ به عبر قرار استرداد (redemption) أو نقل متعمد، ثم افحص إعدادات الخط غير الافتراضية على الجانبين. ضبط الحد على صفر وحده ليس برهاناً على أن الخط اختفى. قد يبقى رصيد أو حالة أخرى تبقيه موجوداً.
-- sv: Skriv en avvecklingsplan: lös det hållna saldot genom ett medvetet inlösen- eller överföringsbeslut, granska sedan icke-standardinställningar på linjen på båda sidor. Att sätta limiten till noll ensamt är inget bevis för att linjen försvann. Det kan fortfarande finnas ett saldo eller annat tillstånd som håller den kvar.
+- sv: Skriv en avvecklingsplan: hantera det innehavda saldot genom ett medvetet inlösen- eller överföringsbeslut, granska sedan icke-standardinställningar på linjen på båda sidor. Att sätta limiten till noll ensamt är inget bevis för att linjen försvann. Det kan fortfarande finnas ett saldo eller annat tillstånd som håller den kvar.
 
 ## `write-a-one-page-release-contract-us.4be7eeff`
 
@@ -3222,7 +3222,7 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: Xaman 凭证边界
 - hi: Xaman क्रेडेंशियल सीमाएँ
 - ar: حدود استخدام بيانات اعتماد Xaman
-- sv: Xaman-gränser för uppgifter
+- sv: Xaman-gränser för inloggningsuppgifter
 
 ## `xaman-flows.2d4dd6fc`
 
@@ -3404,6 +3404,6 @@ Preserved on purpose: `$XRP`, addresses, `NFTokenID`, `NFTokenPage`, `TakerGets`
 - zh-CN: 你的种子（seed）不是密码。账本背后没有重置柜台。
 - hi: आपका सीड (seed) पासवर्ड नहीं है। लेजर के पीछे कोई रीसेट डेस्क नहीं है।
 - ar: بذرتك (seed) ليست كلمة مرور. لا يوجد مكتب إعادة تعيين خلف السجل.
-- sv: Din seed är inte ett lösenord. Det finns ingen återställningsdisk bakom ledger.
+- sv: Din seed är inte ett lösenord. Det finns ingen återställningstjänst bakom ledger.
 
 Count: 243 English strings.
