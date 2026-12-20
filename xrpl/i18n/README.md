@@ -23,8 +23,8 @@ GitHub Pages cannot run server redirects for this tree. Locale URLs are real fil
 | `/xrpl/usage.html` | same | Payments, destination tags, trust lines, DEX fields, AMM slippage calculator, NFTs, quiz |
 | `/xrpl/safety.html` | same | Keys, issuer checks, phishing, signing, custody, compromise response, quiz |
 | `/xrpl/investing-reality.html` | same | Liquidity, market-cap calculator, position-to-liquidity calculator, issuer controls, quiz |
-| `/xrpl/amendments-governance.html` | same | Amendments and governance: validator voting, 80% for two weeks, permanence, amendment-blocked servers, fixes vs features, Negative UNL, misconceptions, quiz. Added 2026-11-09; its nine translations are AI drafts with no native review |
-| `/xrpl/lending-protocol.html` | same | Lending Protocol (XLS-66) and Single Asset Vaults (XLS-65), proposed and not enabled on Mainnet as of 2026-11-23: vaults and shares, shares calculator, three roles (tabs), LoanSet, payments, no collateral, first-loss capital, default cover calculator, grace period and default, step-through loan simulator, how it goes live, misconceptions, quiz. Added 2026-11-23; its nine translations are AI drafts with no native review |
+| `/xrpl/amendments-governance.html` | same | Amendments and governance: validator voting, 80% for two weeks, permanence, amendment-blocked servers, fixes vs features, Negative UNL, misconceptions, quiz. Added 2026-11-09; its translations are AI drafts with no native review |
+| `/xrpl/lending-protocol.html` | same | Lending Protocol (XLS-66) and Single Asset Vaults (XLS-65), proposed and not enabled on Mainnet as of 2026-11-23: vaults and shares, shares calculator, three roles (tabs), LoanSet, payments, no collateral, first-loss capital, default cover calculator, grace period and default, step-through loan simulator, how it goes live, misconceptions, quiz. Added 2026-11-23; its translations are AI drafts with no native review |
 | `/xrpl/builders/` | `xrpl/builders/index.html` | Builders Hub path and quiz |
 | `/xrpl/builders/*.html` | six lessons | Create a token, NFTs, trust lines, issuer control, Xaman flows, project launch. Checklists, worked examples, quizzes |
 
@@ -57,10 +57,11 @@ Generated directories, committed next to the English pages:
 - `/xrpl/zh-cn/`
 - `/xrpl/hi/`
 - `/xrpl/ar/`
+- `/xrpl/sv/`
 
 Each directory repeats the English page paths (`definitions.html`, `wallet-basics.html`, `builders/create-token.html`, and the rest). `index.html` is served as the directory URL. A locale page sets `lang`, `dir`, the translated `<title>` and description, and a self canonical URL.
 
-`xrpl/i18n/release.json` is the only release switch. English is `source` and always public. Each other language is `unapproved` or `approved`. The default is `unapproved` for all nine. Approving one language does not approve any other. The file does not publish the site.
+`xrpl/i18n/release.json` is the only release switch. English is `source` and always public. Each other language is `unapproved` or `approved`. The default is `unapproved` for all ten. Approving one language does not approve any other. The file does not publish the site.
 
 Unapproved languages stay in the selector, with ` (under review)` after the native name, and their existing lesson URLs keep working. Hiding them would make a shared draft link look finished. They are not certified: the page shows the English notice “Translation under review. This is not a certified XRPL LAYMAN translation.”, a `noindex, follow` robots tag, and no `hreflang`. `xrpl/i18n/sitemap.proposed.xml` lists only public languages. A public page lists `hreflang` for the public languages plus `x-default` (English). `xrpl/i18n/release.js` is generated from `release.json` so the browser can apply the same rule without a network request. A public page is baked with `data-xrpl-public="1"`. The runtime can add `noindex` when a language is unapproved, and it will not remove `noindex` from the page being viewed when that attribute is absent, so a stale copy cannot become indexable from `release.js` alone. A missing or empty catalog key does the same.
 
@@ -83,9 +84,9 @@ Do not translate or rewrite: `$XRP`, addresses, transaction hashes, `NFTokenID`,
 
 ## Checks
 
-- `node xrpl/i18n/check-catalogs.mjs` prints coverage for en, pt-BR, es, fr, de, ja, ko, zh-CN, hi, and ar. It fails if a key, placeholder, `$XRP`, or preserved token is missing.
+- `node xrpl/i18n/check-catalogs.mjs` prints coverage for en, pt-BR, es, fr, de, ja, ko, zh-CN, hi, ar, and sv. It fails if a key, placeholder, `$XRP`, or preserved token is missing.
 - `python3 xrpl/i18n/tools/check_behavior.py` checks quiz ids, the calculator formulas, and the en-US USD market-cap format.
-- `python3 xrpl/i18n/tools/check_release.py` checks the release gate, the nine review packets, and the CSV importer. Passing it is not native-speaker approval.
+- `python3 xrpl/i18n/tools/check_release.py` checks the release gate, the ten review packets, and the CSV importer. Passing it is not native-speaker approval.
 - `python3 xrpl/i18n/tools/needs_review.py` writes `NEEDS_REVIEW.md` for the security and finance strings. Those translations stay close to the English and still need a human XRPL review.
 - `python3 xrpl/i18n/tools/import_review.py <lang> <file.csv>` checks a returned review CSV. `--apply` writes corrections and records the reviewer’s name and date. It does not set `release.json` to `approved`. See `review-packages/REVIEWER_INSTRUCTIONS.md`.
 

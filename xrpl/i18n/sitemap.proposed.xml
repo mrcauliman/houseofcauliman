@@ -53,4 +53,50 @@ Enabling one language does not add the others. None of this publishes the site.
   <url>
     <loc>https://houseofcauliman.com/xrpl/builders/project-launch-basics.html</loc>
   </url>
+  <!-- sv -->
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/definitions.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/wallet-basics.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/usage.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/safety.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/investing-reality.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/amendments-governance.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/lending-protocol.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/builders/</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/builders/create-token.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/builders/nft-basics.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/builders/trust-lines.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/builders/issuer-control.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/builders/xaman-flows.html</loc>
+  </url>
+  <url>
+    <loc>https://houseofcauliman.com/xrpl/sv/builders/project-launch-basics.html</loc>
+  </url>
 </urlset>

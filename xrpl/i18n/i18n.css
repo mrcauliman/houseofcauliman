@@ -47,6 +47,13 @@ html .xrpl-language-row select:focus-visible{
   overflow-wrap:anywhere;
 }
 .xrpl-app-card{min-width:0}
+.compare, table{
+  max-width:100%;
+}
+.compare th, .compare td, table th, table td{
+  overflow-wrap:anywhere;
+  word-break:break-word;
+}
 html[dir="rtl"] .xrpl-dashboard-title h1,
 html[dir="rtl"] .appbar-title{
   direction:ltr;
