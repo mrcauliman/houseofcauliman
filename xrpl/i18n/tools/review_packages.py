@@ -20,7 +20,7 @@ from htmltree import parse, walk_elements  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parents[1]
 OUT = ROOT / "review-packages"
-LANGS = ["pt-BR", "es", "fr", "de", "ja", "ko", "zh-CN", "hi", "ar"]
+LANGS = ["pt-BR", "es", "fr", "de", "ja", "ko", "zh-CN", "hi", "ar", "sv"]
 NATIVE = {
     "pt-BR": "Português (Brasil)",
     "es": "Español",
@@ -31,6 +31,7 @@ NATIVE = {
     "zh-CN": "中文（简体）",
     "hi": "हिन्दी",
     "ar": "العربية",
+    "sv": "Svenska",
 }
 PAGES = [
     ("xrpl/index.html", "Dashboard", "/xrpl/"),
@@ -186,11 +187,18 @@ Nothing in this package is native-approved. The Approve, Correction, Reviewer, a
 """ + "\n".join(f"| `{term}` | {reason} |" for term, reason in GLOSSARY) + "\n"
 
 
-def main():
+def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    selected = LANGS
+    if argv:
+        unknown = [lang for lang in argv if lang not in LANGS]
+        if unknown:
+            raise SystemExit("review language must be one of: " + ", ".join(LANGS))
+        selected = argv
     english = json.loads((ROOT / "catalogs/en.json").read_text(encoding="utf-8"))
     catalogs = {
         lang: json.loads((ROOT / "catalogs" / f"{lang}.json").read_text(encoding="utf-8"))
-        for lang in LANGS
+        for lang in selected
     }
     where = page_index()
     flagged = [(key, english[key]) for key in sorted(english) if UNIVERSE.search(english[key])]
@@ -214,7 +222,7 @@ def main():
         "reviewer",
         "date",
     ]
-    for lang in LANGS:
+    for lang in selected:
         lines = [instructions(lang), "## Counts", ""]
         lines.append("| Section | Rows | Approved |")
         lines.append("| --- | ---: | ---: |")

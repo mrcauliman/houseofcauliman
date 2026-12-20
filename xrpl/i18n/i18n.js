@@ -14,7 +14,8 @@
     { id: "ko", slug: "ko", htmlLang: "ko", dir: "ltr", hreflang: "ko", native: "한국어" },
     { id: "zh-CN", slug: "zh-cn", htmlLang: "zh-CN", dir: "ltr", hreflang: "zh-CN", native: "中文（简体）" },
     { id: "hi", slug: "hi", htmlLang: "hi", dir: "ltr", hreflang: "hi", native: "हिन्दी" },
-    { id: "ar", slug: "ar", htmlLang: "ar", dir: "rtl", hreflang: "ar", native: "العربية" }
+    { id: "ar", slug: "ar", htmlLang: "ar", dir: "rtl", hreflang: "ar", native: "العربية" },
+    { id: "sv", slug: "sv", htmlLang: "sv", dir: "ltr", hreflang: "sv", native: "Svenska" }
   ];
   var BY_ID = {};
   var BY_SLUG = {};

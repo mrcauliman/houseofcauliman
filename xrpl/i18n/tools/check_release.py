@@ -262,7 +262,7 @@ def packet_decision_errors(lang, rows, english, catalog, record, importer, expec
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--expect-held", action="store_true",
-                        help="require all nine translations unapproved and no reviewer decisions")
+                        help="require all ten translations unapproved and no reviewer decisions")
     args = parser.parse_args(argv)
     errors = []
     try:
@@ -404,14 +404,14 @@ def main(argv=None):
     pt_changed = [path for path in changed if path.startswith("xrpl/pt-br/")]
     other_locales = [
         path for path in changed
-        if path.startswith("xrpl/") and path.split("/")[1] in {"es", "fr", "de", "ja", "ko", "zh-cn", "hi", "ar"}
+        if path.startswith("xrpl/") and path.split("/")[1] in {"es", "fr", "de", "ja", "ko", "zh-cn", "hi", "ar", "sv"}
     ]
     native = "Português (Brasil)"
     marked = f">{native} (under review)</option>"
     unmarked = f">{native}</option>"
     # Lesson pages bake no language selector, so they stay byte-identical.
     # Each other dashboard changes only the approved language's option label.
-    if len(other_locales) != 8 or any(not path.endswith("/index.html") for path in other_locales):
+    if len(other_locales) != 9 or any(not path.endswith("/index.html") for path in other_locales):
         errors.append(f"pt-BR approval touched {len(other_locales)} other locale files")
     for path in other_locales:
         expected = base_files[path].replace(marked, unmarked, 1)
@@ -425,7 +425,7 @@ def main(argv=None):
     english_changed = [
         path for path in changed
         if path.startswith("xrpl/") and not path.startswith("xrpl/i18n/") and path.split("/")[1] not in {
-            "pt-br", "es", "fr", "de", "ja", "ko", "zh-cn", "hi", "ar",
+            "pt-br", "es", "fr", "de", "ja", "ko", "zh-cn", "hi", "ar", "sv",
         }
     ]
     if len(english_changed) != 15:
@@ -473,10 +473,10 @@ def main(argv=None):
         print("\n".join(errors))
         return 1
     print("declared-state release consistency checks passed")
-    print("packages: 9 languages x 243 keys; decision metadata checked structurally")
+    print("packages: 10 languages x 243 keys; decision metadata checked structurally")
     print("public: " + ", ".join(lang for lang, *_rest in LANGS if declared_public(release, catalogs, lang)))
     if args.expect_held:
-        print("held-state checks passed: nine unapproved languages, zero reviewer decisions")
+        print("held-state checks passed: ten unapproved languages, zero reviewer decisions")
     print("Not proof of authentic reviewers, native competence, owner acceptance or publication authorization.")
     return 0
 
