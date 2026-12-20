@@ -97,8 +97,8 @@ HASH_RE = re.compile(r"\b[A-Fa-f0-9]{64}\b")
 SKIP_CLASS = {"lesson-number", "flow-arrow", "xrpl-app-arrow", "progress-fill", "trust-line"}
 SKIP_DYNAMIC_IDS = {"reserveCopy", "reserveValue", "impactCopy", "impactValue", "capCopy", "capValue", "ratioCopy", "ratioValue", "sharesCopy", "sharesValue", "coverCopy", "coverValue", "simProgress"}
 EARLY_SCRIPT = """(function(){
-  var KNOWN={"en":1,"pt-BR":1,"es":1,"fr":1,"de":1,"ja":1,"ko":1,"zh-CN":1,"hi":1,"ar":1};
-  var SLUGS={"pt-br":"pt-BR","es":"es","fr":"fr","de":"de","ja":"ja","ko":"ko","zh-cn":"zh-CN","hi":"hi","ar":"ar"};
+  var KNOWN={"en":1,"pt-BR":1,"es":1,"fr":1,"de":1,"ja":1,"ko":1,"zh-CN":1,"hi":1,"ar":1,"sv":1};
+  var SLUGS={"pt-br":"pt-BR","es":"es","fr":"fr","de":"de","ja":"ja","ko":"ko","zh-cn":"zh-CN","hi":"hi","ar":"ar","sv":"sv"};
   var path=location.pathname, at=path.indexOf("/xrpl/"), lang="";
   if(at>=0){
     var slug=path.slice(at+6).split("/")[0];

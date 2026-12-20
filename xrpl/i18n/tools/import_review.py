@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 I18N = ROOT / "xrpl/i18n"
 PACKAGES = I18N / "review-packages"
-LANGS = ["pt-BR", "es", "fr", "de", "ja", "ko", "zh-CN", "hi", "ar"]
+LANGS = ["pt-BR", "es", "fr", "de", "ja", "ko", "zh-CN", "hi", "ar", "sv"]
 COLUMNS = [
     "section_order",
     "risk_tier",

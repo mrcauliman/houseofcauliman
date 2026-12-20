@@ -9,7 +9,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = dirname(fileURLToPath(import.meta.url));
-const required = ["en", "pt-BR", "es", "fr", "de", "ja", "ko", "zh-CN", "hi", "ar"];
+const required = ["en", "pt-BR", "es", "fr", "de", "ja", "ko", "zh-CN", "hi", "ar", "sv"];
 const token = /\$XRP|\bXRPL LAYMAN\b|\bXRPL\b|\bXaman\b|\bTestnet\b|\bMainnet\b|\bNFTokenID\b|\bNFTokenPage\b|\bTakerGets\b|\bTakerPays\b|\bAUGUR\b|\bHouse of Cauliman\b|r[1-9A-HJ-NP-Za-km-z]{24,}|\b0\.2\b/g;
 
 function load(lang) {

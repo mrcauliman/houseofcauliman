@@ -14,7 +14,7 @@ You can review a language if you can read that language and English well enough 
 
 Return one CSV per language. The filename must be exactly the catalog id:
 
-`pt-BR.csv`, `es.csv`, `fr.csv`, `de.csv`, `ja.csv`, `ko.csv`, `zh-CN.csv`, `hi.csv`, `ar.csv`
+`pt-BR.csv`, `es.csv`, `fr.csv`, `de.csv`, `ja.csv`, `ko.csv`, `zh-CN.csv`, `hi.csv`, `ar.csv`, `sv.csv`
 
 Keep the header and every row. Do not add or remove keys. Do not edit these columns: `section_order`, `risk_tier`, `key`, `page`, `page_url`, `heading`, `purpose`, `reader_must_understand`, `english`, `translation`.
 

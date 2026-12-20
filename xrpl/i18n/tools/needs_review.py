@@ -13,7 +13,7 @@ PATTERN = re.compile(
     r"NFToken|burn|reserve|phishing|blind|multisign|Xaman|MPT|fee",
     re.I,
 )
-LANGS = ["pt-BR", "es", "fr", "de", "ja", "ko", "zh-CN", "hi", "ar"]
+LANGS = ["pt-BR", "es", "fr", "de", "ja", "ko", "zh-CN", "hi", "ar", "sv"]
 
 
 def main():
