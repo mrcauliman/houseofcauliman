@@ -204,3 +204,4 @@
 }
 
 nav>a.small{display:inline-block}.download-card a.primary{width:100%;margin-top:14px}
+.verify{padding:40px 7vw 70px;max-width:1000px;margin:auto}.verify h2{margin-bottom:24px}.verify h3{font-size:17px;margin:30px 0 8px;font-weight:600}.verify p,.verify li{font-size:14px;line-height:1.65;color:var(--muted)}.verify li{margin:8px 0}.verify-list{margin:20px 0}.verify-list dt{font-size:13px;color:#c1ccdf;margin-top:16px}.verify-list dd{margin:6px 0 0;font-family:Consolas,"Courier New",monospace;font-size:13px;color:#f5f7ff;overflow-wrap:anywhere}.verify code{font-family:Consolas,"Courier New",monospace;color:#f5f7ff;overflow-wrap:anywhere}.verify a{color:var(--blue);text-decoration:underline}@media(max-width:720px){.verify{padding:20px 24px 50px}.verify-list dd{font-size:12px}}
