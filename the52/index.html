@@ -1349,7 +1349,28 @@ function isVerifiedCard10Release(data, expected, now = Date.now()){
     ms >= expected.notBefore && ms < card10PlannedDayEnd && ms <= now;
 }
 
+// Card 013: only House release proof for the approved content can reveal the card.
+const card13ReleaseIdentity = Object.freeze({
+  metadataUri: "ipfs://QmSVChQv6eh91heY6rCtuGRoQRbZ2WRnzXi5xwbNYjyoZb",
+  gatewayImage: "https://tired-teal-sawfish.myfilebase.com/ipfs/Qmc612swbDQP98FHAVWVdwchdLYC4Uy1xdz5tdcisjLKMF",
+  houseImage: `${API}/holder/the52/13/media`,
+  notBefore: Date.parse("2026-12-20T08:00:00Z")
+});
+function isVerifiedCard13Release(data, now = Date.now()){
+  if(data?.released !== true ||
+     data.metadataUri !== card13ReleaseIdentity.metadataUri ||
+     ![card13ReleaseIdentity.houseImage, card13ReleaseIdentity.gatewayImage].includes(data.imageUrl) ||
+     !Number.isSafeInteger(data.mintedSupply) || data.mintedSupply <= 0 ||
+     typeof data.releasedAt !== "string" ||
+     !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/.test(data.releasedAt)) return false;
+  const stamp = Date.parse(data.releasedAt);
+  if(!Number.isFinite(stamp)) return false;
+  const normalized = data.releasedAt.length === 20 ? data.releasedAt.slice(0,-1) + ".000Z" : data.releasedAt;
+  return new Date(stamp).toISOString() === normalized && stamp >= card13ReleaseIdentity.notBefore && stamp <= now;
+}
+
 const cards = {
+  "13": { name:"The Chad", label:"13 THE CHAD", releaseDate:"Sunday, December 20", ordinal:"thirteenth", unlockImage:`${API}/holder/the52/13/holder-media` },
   "12": { name:"The Founder", label:"12 THE FOUNDER", releaseDate:"Sunday, December 13", ordinal:"twelfth", unlockImage:`${API}/holder/the52/12/holder-media` },
   "11": { name:"The Skeptic", label:"11 THE SKEPTIC", releaseDate:"Sunday, December 6", ordinal:"eleventh", unlockImage:`${API}/holder/the52/11/holder-media` },
   "10": { name:"EARLY EYES", label:"10 EARLY EYES", releaseDate:"Sunday, November 29", ordinal:"tenth", unlockImage:`${API}/holder/the52/10/holder-media` },
@@ -1901,6 +1922,12 @@ async function loadCardRelease(num){
     if(!response.ok) throw new Error(`Release lookup failed: ${response.status}`);
 
     const data = await response.json();
+
+    if(num === "13" && !isVerifiedCard13Release(data)){
+      collectionState.cards[num].released = false;
+      collectionState.cards[num].releaseLoaded = data?.released === false;
+      return;
+    }
 
     if(num === "10" && !isVerifiedCard10Release(data, card10ReleaseIdentity)){
       collectionState.cards[num].releaseLoaded = data?.released === false;
