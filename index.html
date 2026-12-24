@@ -880,6 +880,64 @@ html,body{
 }
 #members a.enrollment-cta:focus-visible{outline:2px solid #9dcaff;outline-offset:3px}
 </style>
+  <style id="house-bag-homeez-pair">
+    .house-project-pair {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      min-width: 0;
+    }
+    .house-project-pair > #homeez-card,
+    .house-project-pair > #xrpl-trader-card {
+      grid-column: auto;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto 1fr;
+      min-width: 0;
+      min-height: 0;
+      height: auto;
+      align-items: stretch;
+    }
+    .house-project-pair > #homeez-card .wide-card-media,
+    .house-project-pair > #xrpl-trader-card .wide-card-media {
+      grid-row: 1;
+      order: 0;
+      position: static;
+      width: 100%;
+      height: auto;
+      max-height: none;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      object-position: center;
+    }
+    .house-project-pair > #xrpl-trader-card .wide-card-media {
+      padding: 0;
+      box-sizing: border-box;
+      background: none;
+    }
+    .house-project-pair > #homeez-card .wide-card-copy,
+    .house-project-pair > #xrpl-trader-card .wide-card-copy {
+      grid-row: 2;
+      grid-column: 1;
+      height: auto;
+      max-height: none;
+      justify-content: flex-start;
+      overflow: visible;
+      padding: 18px 20px 20px;
+    }
+    .house-project-pair .bag-pair-note {
+      margin: 0;
+      color: #d7e7ff;
+      font-size: .76rem;
+      font-weight: 800;
+      line-height: 1.45;
+    }
+    @media(max-width: 760px) {
+      .house-project-pair { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+      .house-project-pair > #homeez-card .wide-card-copy,
+      .house-project-pair > #xrpl-trader-card .wide-card-copy { padding: 14px; }
+    }
+  </style>
 </head>
 <body>
   <div class="house-top">
@@ -1006,6 +1064,7 @@ html,body{
             <img class="wide-card-media" src="/assets/banners/neb-scene.webp" width="1600" height="900" alt="NEB" />
           </article>
 
+          <div class="house-project-pair" role="group" aria-label="HOMEEZ and BAG projects">
           <article class="card wide-card" id="homeez-card">
             <div class="wide-card-copy">
               <div class="topline"><span class="role">Collection</span><span class="badge live">LIVE</span></div>
@@ -1019,6 +1078,23 @@ html,body{
             </div>
             <img class="wide-card-media" src="/assets/banners/homeez-scene-v3.webp" width="1600" height="900" alt="HOMEEZ" />
           </article>
+
+          <article class="card wide-card" id="xrpl-trader-card">
+            <div class="wide-card-copy">
+              <div class="topline"><span class="role">Memecoin</span><span class="badge live">LIVE</span></div>
+              <h3 id="xrpl-trader-card-title">BAG Capital</h3>
+              <div class="verb">Hold</div>
+              <p class="copy">$BAG is a House memecoin on the XRP Ledger.</p>
+              <p class="bag-pair-note">BAG HUSTLE × HOMEEZ · Coming soon</p>
+              <div class="card-actions">
+                <a class="btn" href="https://bagxrp.com">Visit BAG Website</a>
+                <a class="btn" href="https://xmagnetic.org/swap/BAG+rNeYbfb9EDV8c7mNfUuooEEYYzMcEuDFbr_XRP+XRP?network=mainnet">$BAG AMM</a>
+                <a class="btn" href="https://x.com/BAG_XRPL">𝕏 Profile</a>
+              </div>
+            </div>
+            <img class="wide-card-media" src="/assets/banners/bag-market-hustle-pair-20261224-v3.webp" width="1672" height="941" alt="$BAG Capital Market and BAG HUSTLE coming soon" />
+          </article>
+          </div>
 
           <article class="card wide-card" id="rad-card">
             <div class="wide-card-copy">
@@ -1048,21 +1124,6 @@ html,body{
               </div>
             </div>
             <img class="wide-card-media" src="/assets/banners/the-52-scene-v3.webp" width="1600" height="900" alt="THE 52" />
-          </article>
-
-          <article class="card wide-card" id="xrpl-trader-card">
-            <div class="wide-card-copy">
-              <div class="topline"><span class="role">Platform</span><span class="badge live">LIVE</span></div>
-              <h3 id="xrpl-trader-card-title">XRPL Trader</h3>
-              <div class="verb">Compete</div>
-              <p class="copy">Simulation-only XRPL trading competition with real market data, 30-day seasons, portfolio tracking, and global rankings.</p>
-              <div class="card-actions">
-                <a class="btn" href="https://bagxrp.com">Website</a>
-                <a class="btn" href="https://xmagnetic.org/swap/BAG+rNeYbfb9EDV8c7mNfUuooEEYYzMcEuDFbr_XRP+XRP?network=mainnet">$BAG AMM</a>
-                <a class="btn" href="https://x.com/BAG_XRPL">𝕏 Profile</a>
-              </div>
-            </div>
-            <img class="wide-card-media" src="/assets/banners/xrpl-trader-scene.webp" width="1600" height="900" alt="$BAG Capital" />
           </article>
 
           <article class="card wide-card" id="xrpl-layman-card">
