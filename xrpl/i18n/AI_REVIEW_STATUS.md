@@ -15,3 +15,7 @@ Automated checks and browser results are technical evidence only. Authentic nati
 ## Swedish (`sv`) — owner publication approval 2026-12-20
 
 Mister C (owner) approved publishing Swedish (`sv`) on 2026-12-20. `release.json` now marks `sv` as `approved`. This is an owner publication decision, not native-speaker certification. No outside native reviewer is recorded. `review-packages/sv.csv` decision cells remain blank, and no `review-packages/approvals/sv.json` record was created. The other languages keep their previous `release.json` states.
+
+## All 11 languages — owner publication approval 2026-12-26
+
+Mister C (owner) ordered launching all 11 languages on 2026-12-26. `release.json` now marks `pt-BR`, `es`, `fr`, `de`, `ja`, `ko`, `zh-CN`, `hi`, `ar`, and `sv` as `approved`. English remains `source`. This is an owner publication decision, not native-speaker certification. No outside native reviewer is recorded. Review-packet decision cells remain blank, and no `review-packages/approvals/*.json` records were created.
