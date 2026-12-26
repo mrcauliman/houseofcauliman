@@ -880,63 +880,20 @@ html,body{
 }
 #members a.enrollment-cta:focus-visible{outline:2px solid #9dcaff;outline-offset:3px}
 </style>
-  <style id="house-bag-homeez-pair">
-    .house-project-pair {
-      grid-column: 1 / -1;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      min-width: 0;
-    }
-    .house-project-pair > #homeez-card,
-    .house-project-pair > #xrpl-trader-card {
-      grid-column: auto;
-      grid-template-columns: minmax(0, 1fr);
-      grid-template-rows: auto 1fr;
-      min-width: 0;
-      min-height: 0;
-      height: auto;
-      align-items: stretch;
-    }
-    .house-project-pair > #homeez-card .wide-card-media,
-    .house-project-pair > #xrpl-trader-card .wide-card-media {
-      grid-row: 1;
-      order: 0;
-      position: static;
-      width: 100%;
-      height: auto;
-      max-height: none;
-      aspect-ratio: 16 / 9;
-      object-fit: contain;
-      object-position: center;
-    }
-    .house-project-pair > #xrpl-trader-card .wide-card-media {
-      padding: 0;
-      box-sizing: border-box;
-      background: none;
-    }
-    .house-project-pair > #homeez-card .wide-card-copy,
-    .house-project-pair > #xrpl-trader-card .wide-card-copy {
-      grid-row: 2;
-      grid-column: 1;
-      height: auto;
-      max-height: none;
-      justify-content: flex-start;
-      overflow: visible;
-      padding: 18px 20px 20px;
-    }
-    .house-project-pair .bag-pair-note {
-      margin: 0;
-      color: #d7e7ff;
-      font-size: .76rem;
-      font-weight: 800;
-      line-height: 1.45;
-    }
-    @media(max-width: 760px) {
-      .house-project-pair { grid-template-columns: minmax(0, 1fr); gap: 10px; }
-      .house-project-pair > #homeez-card .wide-card-copy,
-      .house-project-pair > #xrpl-trader-card .wide-card-copy { padding: 14px; }
-    }
+  <style id="bag-capital-hustle-pair">
+    #xrpl-trader-card {grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;padding:0;gap:0;min-height:0;height:auto;overflow:hidden}
+    #xrpl-trader-card .bag-product{min-width:0;display:grid;grid-template-rows:auto 1fr;max-height:none}
+    #xrpl-trader-card .bag-product + .bag-product{border-left:1px solid rgba(87,169,255,.32)}
+    #xrpl-trader-card .bag-product-art{aspect-ratio:826/941;display:grid;place-items:center;background:#03070d;overflow:hidden}
+    #xrpl-trader-card .bag-product + .bag-product .bag-product-art{aspect-ratio:832/941}
+    #xrpl-trader-card .bag-product-art img{display:block;width:100%;height:100%;object-fit:contain}
+    #xrpl-trader-card .bag-product-copy{display:flex;flex-direction:column;gap:10px;padding:18px 20px 22px;min-width:0}
+    #xrpl-trader-card .bag-product-copy h3{margin:0}
+    #xrpl-trader-card .copy{display:block;overflow:visible;-webkit-line-clamp:unset;margin:0}
+    #xrpl-trader-card .card-actions{margin-top:auto}
+    #xrpl-trader-card .hustle-status{font-size:.65rem;font-weight:900;letter-spacing:.08em;color:#b5d6ff;border:1px solid #416f9c;border-radius:999px;padding:5px 8px;white-space:nowrap}
+    #xrpl-trader-card .topline{flex-wrap:wrap}
+    @media(max-width:760px){#xrpl-trader-card{grid-template-columns:minmax(0,1fr)}#xrpl-trader-card .bag-product + .bag-product{border-left:0;border-top:1px solid rgba(87,169,255,.32)}#xrpl-trader-card .bag-product-copy{padding:14px 16px 18px}}
   </style>
   <style id="xrpl-layman-onboard-pair">
     #xrpl-layman-card {grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;padding:0;gap:0;min-height:0;height:auto;overflow:hidden}
@@ -1080,7 +1037,6 @@ html,body{
             <img class="wide-card-media" src="/assets/banners/neb-scene.webp" width="1600" height="900" alt="NEB" />
           </article>
 
-          <div class="house-project-pair" role="group" aria-label="HOMEEZ and BAG projects">
           <article class="card wide-card" id="homeez-card">
             <div class="wide-card-copy">
               <div class="topline"><span class="role">Collection</span><span class="badge live">LIVE</span></div>
@@ -1095,22 +1051,31 @@ html,body{
             <img class="wide-card-media" src="/assets/banners/homeez-scene-v3.webp" width="1600" height="900" alt="HOMEEZ" />
           </article>
 
-          <article class="card wide-card" id="xrpl-trader-card">
-            <div class="wide-card-copy">
-              <div class="topline"><span class="role">Memecoin</span><span class="badge live">LIVE</span></div>
-              <h3 id="xrpl-trader-card-title">BAG Capital</h3>
-              <div class="verb">Hold</div>
-              <p class="copy">$BAG is a House memecoin on the XRP Ledger.</p>
-              <p class="bag-pair-note">BAG HUSTLE × HOMEEZ · Coming soon</p>
-              <div class="card-actions">
-                <a class="btn" href="https://bagxrp.com">Visit BAG Website</a>
-                <a class="btn" href="https://xmagnetic.org/swap/BAG+rNeYbfb9EDV8c7mNfUuooEEYYzMcEuDFbr_XRP+XRP?network=mainnet">$BAG AMM</a>
-                <a class="btn" href="https://x.com/BAG_XRPL">𝕏 Profile</a>
+          <article class="card wide-card" id="xrpl-trader-card" aria-label="BAG Capital and BAG HUSTLE">
+            <section class="bag-product">
+              <div class="bag-product-art"><img src="/assets/banners/bag-capital-market-20261226.webp" width="826" height="941" alt="$BAG Capital Market" loading="lazy" /></div>
+              <div class="bag-product-copy">
+                <div class="topline"><span class="role">Memecoin</span><span class="badge live">LIVE</span></div>
+                <h3 id="xrpl-trader-card-title">BAG Capital</h3>
+                <div class="verb">Hold</div>
+                <p class="copy">$BAG is a House memecoin on the XRP Ledger.</p>
+                <div class="card-actions">
+                  <a class="btn" href="https://bagxrp.com">Visit BAG Website</a>
+                  <a class="btn" href="https://xmagnetic.org/swap/BAG+rNeYbfb9EDV8c7mNfUuooEEYYzMcEuDFbr_XRP+XRP?network=mainnet">$BAG AMM</a>
+                  <a class="btn" href="https://x.com/BAG_XRPL">𝕏 Profile</a>
+                </div>
               </div>
-            </div>
-            <img class="wide-card-media" src="/assets/banners/bag-market-hustle-pair-20261224-v3.webp" width="1672" height="941" alt="$BAG Capital Market and BAG HUSTLE coming soon" />
+            </section>
+            <section class="bag-product">
+              <div class="bag-product-art"><img src="/assets/banners/bag-hustle-coming-soon-20261226.webp" width="832" height="941" alt="BAG HUSTLE coming soon" loading="lazy" /></div>
+              <div class="bag-product-copy">
+                <div class="topline"><span class="role">Game</span><span class="hustle-status">COMING SOON</span></div>
+                <h3>BAG HUSTLE</h3>
+                <div class="verb">Coming soon</div>
+                <p class="copy">BAG HUSTLE × HOMEEZ · Coming soon</p>
+              </div>
+            </section>
           </article>
-          </div>
 
           <article class="card wide-card" id="rad-card">
             <div class="wide-card-copy">
