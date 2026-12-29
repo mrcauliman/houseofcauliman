@@ -33,7 +33,19 @@ def main():
   ap = argparse.ArgumentParser()
   ap.add_argument("n", type=int, help="drop number 1..589")
   ap.add_argument("--compress", action="store_true")
+  ap.add_argument("--out-dir", default=None,
+                  help="private output directory outside the repository (required; full-size assets are never written into the public tree)")
   a = ap.parse_args()
+
+  repo = Path(__file__).resolve().parent.parent.parent
+  if not a.out_dir:
+    raise SystemExit("refused: --out-dir is required and must be outside the repository")
+  out_dir = Path(a.out_dir).expanduser().resolve()
+  try:
+    out_dir.relative_to(repo)
+    raise SystemExit(f"refused: {out_dir} is inside the repository; full-size assets must not be written to the public tree")
+  except ValueError:
+    pass
 
   if a.n < 1 or a.n > 589:
     raise SystemExit("range 1..589")
@@ -45,8 +57,8 @@ def main():
   src_mobile = base / "master_mobile.png"
   src_single = base / "master.png"
 
-  out_pc     = Path("assets") / f"drop_{d}_pc.png"
-  out_mobile = Path("assets") / f"drop_{d}_mobile.png"
+  out_pc     = out_dir / f"drop_{d}_pc.png"
+  out_mobile = out_dir / f"drop_{d}_mobile.png"
 
   # Preferred: two masters
   if src_pc.exists() and src_mobile.exists():

@@ -15,10 +15,20 @@ def main():
   ap.add_argument("end", type=int)
   ap.add_argument("--compress", action="store_true")
   ap.add_argument("--skip-missing", action="store_true", help="skip drops with no source master.png")
+  ap.add_argument("--out-dir", default=None, help="private output directory outside the repository (required)")
   args = ap.parse_args()
 
   if args.start < 1 or args.end > 589 or args.start > args.end:
     raise SystemExit("range must be within 1..589 and start<=end")
+
+  if not args.out_dir:
+    raise SystemExit("refused: --out-dir is required and must be outside the repository")
+  repo = Path(__file__).resolve().parent.parent.parent
+  try:
+    Path(args.out_dir).expanduser().resolve().relative_to(repo)
+    raise SystemExit("refused: --out-dir is inside the repository; full-size assets must not be written to the public tree")
+  except ValueError:
+    pass
 
   built = 0
   skipped = 0
@@ -32,7 +42,7 @@ def main():
         continue
       raise SystemExit(f"missing {src}")
 
-    cmd = ["python3", "tools/build_drop.py", str(n)]
+    cmd = ["python3", "tools/build_drop.py", str(n), "--out-dir", args.out_dir]
     if args.compress:
       cmd.append("--compress")
     sh(cmd)
