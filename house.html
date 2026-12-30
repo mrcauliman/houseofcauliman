@@ -49,19 +49,6 @@
     .loop div{border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center;background:rgba(255,255,255,.035);font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem;color:var(--muted)}
     .footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--soft);font-size:.78rem}
   </style>
-  <style id="xrpl-layman-onboard-pair">
-    #xrpl-layman-card{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:0;overflow:hidden}
-    #xrpl-layman-card .layman-product{min-width:0;display:flex;flex-direction:column;justify-content:space-between;padding:18px}
-    #xrpl-layman-card .layman-product + .layman-product{border-left:1px solid rgba(87,169,255,.32)}
-    #xrpl-layman-card .layman-product-art{aspect-ratio:16/9;display:grid;place-items:center;margin:0 0 14px;border-radius:16px;background:#03070d;overflow:hidden}
-    #xrpl-layman-card .layman-product-art img{display:block;width:100%;height:100%;object-fit:contain}
-    #xrpl-layman-card .onboard-product-art{background:#000}
-    #xrpl-layman-card .onboard-product-art img{width:94%;height:auto}
-    #xrpl-layman-card .onboard-status{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;border:1px solid #416f9c;border-radius:999px;padding:6px 8px;color:#b5d6ff;white-space:nowrap}
-    #xrpl-layman-card .topline{flex-wrap:wrap}
-    #xrpl-layman-card .card-actions{margin-top:auto}
-    @media(max-width:759px){#xrpl-layman-card{grid-template-columns:minmax(0,1fr)}#xrpl-layman-card .layman-product + .layman-product{border-left:0;border-top:1px solid rgba(87,169,255,.32)}#xrpl-layman-card .onboard-product-art{aspect-ratio:3/1}}
-  </style>
   <link rel="icon" href="/assets/favicons/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-title" content="HOC" />
@@ -155,26 +142,15 @@
             <a href="/neb/">Explore</a>
           </article>
 
-          <article class="card" id="xrpl-layman-card" aria-label="XRPL LAYMAN and XRPL ONBOARD">
-            <section class="layman-product">
-              <div>
-                <div class="layman-product-art"><img src="/assets/banners/xrpl-layman-scene.webp" width="1600" height="900" alt="" loading="lazy" /></div>
-                <div class="topline"><span class="role">Education</span><span class="badge utility-live">UTILITY LIVE</span></div>
-                <h3>XRPL LAYMAN</h3>
-                <div class="verb">Understand. Use. Build.</div>
-                <p class="copy">XRPL education in 11 languages. Learn wallets, trustlines, DEX, AMM, safety, and how to use XRPL.</p>
-              </div>
-              <div class="card-actions"><a href="/xrpl/">Explore</a></div>
-            </section>
-            <section class="layman-product">
-              <div>
-                <div class="layman-product-art onboard-product-art"><img src="/assets/banners/xrpl-onboard-logo.webp" width="1500" height="500" alt="" loading="lazy" /></div>
-                <div class="topline"><span class="role">Developer infrastructure</span><span class="onboard-status">IN DEVELOPMENT</span></div>
-                <h3>XRPL ONBOARD</h3>
-                <div class="verb">Powered by XRPL LAYMAN</div>
-                <p class="copy">A free, noncustodial onboarding widget and SDK for XRPL developers. Guide new users through wallets, account activation and their first transaction, with education in 11 languages.</p>
-              </div>
-            </section>
+          <article class="card">
+            <div>
+              <div class="topline"><span class="role">Education</span><span class="badge utility-live">UTILITY LIVE</span></div>
+              <img class="card-logo" src="/assets/xrpl/xrpl_layman_logo.png" alt="XRPL LAYMAN" />
+              <h3>XRPL LAYMAN</h3>
+              <div class="verb">Understand. Use. Build.</div>
+              <p class="copy">XRPL education in 11 languages. Learn wallets, trustlines, DEX, AMM, safety, and how to use XRPL.</p>
+            </div>
+            <a href="/xrpl/">Explore</a>
           </article>
 
           <article class="card">
